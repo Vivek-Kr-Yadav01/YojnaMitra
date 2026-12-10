@@ -1,0 +1,125 @@
+{
+  "entities": {
+    "UserProfile": {
+      "title": "UserProfile",
+      "description": "Private citizen profile driving deterministic eligibility matching (DPDP compliant: no Aadhaar or bank details).",
+      "type": "object",
+      "properties": {
+        "userId": { "type": "string", "description": "Owner Firebase UID" },
+        "fullName": { "type": "string", "description": "Citizen display name" },
+        "dobIso": { "type": "string", "description": "Date of birth in YYYY-MM-DD" },
+        "gender": { "type": "string", "enum": ["Male", "Female", "Transgender", ""] },
+        "state": { "type": "string", "description": "Indian State or UT" },
+        "district": { "type": "string", "description": "District name" },
+        "areaType": { "type": "string", "enum": ["Rural", "Urban", ""] },
+        "mobile": { "type": "string", "description": "Optional phone number" },
+        "preferredLanguage": { "type": "string", "enum": ["en", "hi"] },
+        "category": { "type": "string", "enum": ["General", "OBC", "SC", "ST", "EWS", ""] },
+        "minorityStatus": { "type": "boolean" },
+        "religion": { "type": "string" },
+        "hasDisability": { "type": "boolean" },
+        "disabilityPercent": { "type": "integer" },
+        "maritalStatus": { "type": "string" },
+        "singleWomanOrWidow": { "type": "boolean" },
+        "exServiceman": { "type": "boolean" },
+        "orphan": { "type": "boolean" },
+        "annualIncome": { "type": "integer", "description": "Annual household income in INR" },
+        "rationCardType": { "type": "string" },
+        "bplCard": { "type": "boolean" },
+        "landHoldingAcres": { "type": "number" },
+        "houseOwnership": { "type": "string" },
+        "highestQualification": { "type": "string" },
+        "educationStream": { "type": "string" },
+        "lastExamPercent": { "type": "number" },
+        "currentlyStudying": { "type": "boolean" },
+        "institutionType": { "type": "string" },
+        "hosteller": { "type": "boolean" },
+        "occupation": { "type": "string" },
+        "skills": { "type": "array" },
+        "experienceYears": { "type": "integer" },
+        "preferredJobSector": { "type": "string" },
+        "pregnantOrLactating": { "type": "boolean" },
+        "girlChildInFamily": { "type": "boolean" },
+        "seniorCitizenInFamily": { "type": "boolean" },
+        "consentAccepted": { "type": "boolean" },
+        "onboardingCompleted": { "type": "boolean" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()" }
+      },
+      "required": ["userId", "fullName", "preferredLanguage", "consentAccepted", "onboardingCompleted", "createdAt", "updatedAt"]
+    },
+    "SavedItem": {
+      "title": "SavedItem",
+      "description": "User-bookmarked scheme, scholarship, or job for offline and quick access.",
+      "type": "object",
+      "properties": {
+        "opportunityId": { "type": "string" },
+        "savedTitle": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()" }
+      },
+      "required": ["opportunityId", "savedTitle", "createdAt"]
+    },
+    "TrackedApplication": {
+      "title": "TrackedApplication",
+      "description": "User application tracker status, notes, and completed document checklist.",
+      "type": "object",
+      "properties": {
+        "opportunityId": { "type": "string" },
+        "status": { "type": "string", "enum": ["PLANNING", "APPLIED", "UNDER_REVIEW", "APPROVED", "REJECTED"] },
+        "notes": { "type": "string" },
+        "checkedDocumentIds": { "type": "array" },
+        "appliedOnIso": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()" }
+      },
+      "required": ["opportunityId", "status", "notes", "checkedDocumentIds", "appliedOnIso", "createdAt", "updatedAt"]
+    },
+    "CustomOpportunity": {
+      "title": "CustomOpportunity",
+      "description": "Admin-published scheme, scholarship, or job synced live to eligible users without redeploy.",
+      "type": "object",
+      "properties": {
+        "type": { "type": "string", "enum": ["GOVT_SCHEME", "SCHOLARSHIP", "JOB", "PRIVATE_SCHEME"] },
+        "level": { "type": "string", "enum": ["CENTRAL", "STATE", "PRIVATE"] },
+        "titleEn": { "type": "string" },
+        "titleHi": { "type": "string" },
+        "providerEn": { "type": "string" },
+        "providerHi": { "type": "string" },
+        "sectorTag": { "type": "string" },
+        "summaryEn": { "type": "string" },
+        "summaryHi": { "type": "string" },
+        "benefitsEn": { "type": "string" },
+        "benefitsHi": { "type": "string" },
+        "benefitAmountTextEn": { "type": "string" },
+        "benefitAmountTextHi": { "type": "string" },
+        "benefitAmountNumeric": { "type": "integer" },
+        "officialUrl": { "type": "string" },
+        "rulesJson": { "type": "string" },
+        "status": { "type": "string", "enum": ["DRAFT", "PUBLISHED", "EXPIRED"] },
+        "deadlineIso": { "type": "string" },
+        "createdBy": { "type": "string" },
+        "createdAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()" },
+        "updatedAt": { "type": "string", "format": "date-time", "description": "Server timestamp set via FieldValue.serverTimestamp()" }
+      },
+      "required": ["type", "level", "titleEn", "titleHi", "providerEn", "sectorTag", "summaryEn", "benefitsEn", "benefitAmountTextEn", "benefitAmountNumeric", "officialUrl", "rulesJson", "status", "createdBy", "createdAt", "updatedAt"]
+    }
+  },
+  "firestore": {
+    "/users/{userId}": {
+      "schema": { "$ref": "#/entities/UserProfile" },
+      "description": "Owner-isolated citizen eligibility profile"
+    },
+    "/users/{userId}/saved/{opportunityId}": {
+      "schema": { "$ref": "#/entities/SavedItem" },
+      "description": "Owner-isolated saved opportunities"
+    },
+    "/users/{userId}/applications/{opportunityId}": {
+      "schema": { "$ref": "#/entities/TrackedApplication" },
+      "description": "Owner-isolated application status pipeline and document checklist"
+    },
+    "/custom_opportunities/{opportunityId}": {
+      "schema": { "$ref": "#/entities/CustomOpportunity" },
+      "description": "Admin-published dynamic opportunities synced to all signed-in users"
+    }
+  }
+}

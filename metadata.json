@@ -1,0 +1,6 @@
+{
+  "name": "YojanaMitra",
+  "description": "Bilingual Indian scheme, scholarship, and job eligibility finder with deterministic matching, document checklists, application tracker, and grounded AI assistant.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
