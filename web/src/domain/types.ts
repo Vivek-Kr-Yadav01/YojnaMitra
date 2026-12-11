@@ -1,3 +1,5 @@
+import type { ExtractedProfilePayload } from './profileContract';
+
 export type AppLanguage = 'en' | 'hi';
 
 export type OpportunityType = 'GOVT_SCHEME' | 'SCHOLARSHIP' | 'JOB' | 'PRIVATE_SCHEME';
@@ -147,6 +149,7 @@ export interface UserProfile {
 
   consentAccepted: boolean;
   onboardingCompleted: boolean;
+  extractedProfile?: ExtractedProfilePayload;
 }
 
 export function createEmptyProfile(overrides: Partial<UserProfile> = {}): UserProfile {

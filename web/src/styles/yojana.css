@@ -84,9 +84,13 @@ body {
   min-block-size: 100dvb;
   background-color: var(--bg);
   color: var(--ink);
-  font-family: 'Mukta', system-ui, -apple-system, sans-serif;
-  line-height: 1.5;
+  font-family: 'Noto Sans Devanagari', 'Mukta', system-ui, -apple-system, sans-serif;
+  line-height: 1.55;
   -webkit-font-smoothing: antialiased;
+}
+
+html:lang(hi) body {
+  line-height: 1.65;
 }
 
 h1,
@@ -94,7 +98,7 @@ h2,
 h3,
 h4,
 .font-display {
-  font-family: 'Plus Jakarta Sans', 'Mukta', system-ui, sans-serif;
+  font-family: 'Plus Jakarta Sans', 'Noto Sans Devanagari', 'Mukta', system-ui, sans-serif;
   margin: 0;
 }
 
@@ -585,6 +589,11 @@ textarea {
   color: var(--ineligible-fg);
   font-size: 0.86rem;
   font-weight: 600;
+}
+
+.field-hint {
+  color: var(--ink-secondary);
+  font-size: 0.82rem;
 }
 
 /* Native Modal Dialogs */

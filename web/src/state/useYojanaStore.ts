@@ -6,6 +6,8 @@ import {
   buildLocalSimplifiedExplanation,
   callOptionalGeminiGrounded
 } from '../domain/mitraAi';
+import { migrateLegacyToExtracted } from '../domain/profileContract';
+import { detectDefaultLanguage } from '../i18n';
 import {
   createEmptyProfile,
   type AppLanguage,
@@ -52,7 +54,7 @@ const STORAGE_KEY = 'yojanamitra_web_state_v1';
 const DEFAULT_PERSISTED: PersistedState = {
   signedIn: false,
   userEmail: '',
-  language: 'en',
+  language: detectDefaultLanguage(),
   darkMode: false,
   profile: createEmptyProfile(),
   savedIds: [],
@@ -67,10 +69,15 @@ function loadState(): PersistedState {
     const raw = localStorage.getItem(STORAGE_KEY);
     if (!raw) return DEFAULT_PERSISTED;
     const parsed = JSON.parse(raw) as Partial<PersistedState>;
+    const hydratedProfile = createEmptyProfile(parsed.profile ?? {});
+    if (hydratedProfile.onboardingCompleted && !hydratedProfile.extractedProfile) {
+      hydratedProfile.extractedProfile = migrateLegacyToExtracted(hydratedProfile);
+    }
     return {
       ...DEFAULT_PERSISTED,
       ...parsed,
-      profile: createEmptyProfile(parsed.profile ?? {}),
+      language: parsed.language ?? detectDefaultLanguage(),
+      profile: hydratedProfile,
       savedIds: Array.isArray(parsed.savedIds) ? parsed.savedIds : [],
       applications: parsed.applications ?? {},
       customOpportunities: Array.isArray(parsed.customOpportunities)
@@ -260,6 +267,11 @@ export function useYojanaStore() {
   }, [allMatched, persisted.readNotificationIds]);
 
   const setLanguage = useCallback((language: AppLanguage) => {
+    try {
+      localStorage.setItem('yojanamitra_lang', language);
+    } catch {
+      // ignore
+    }
     setPersisted((prev) => ({
       ...prev,
       language,
@@ -292,6 +304,11 @@ export function useYojanaStore() {
 
   const saveProfile = useCallback(
     (profile: UserProfile) => {
+      try {
+        localStorage.removeItem('yojanamitra_profile_draft_v2');
+      } catch {
+        // ignore
+      }
       setPersisted((prev) => ({
         ...prev,
         profile: {
@@ -411,10 +428,13 @@ export function useYojanaStore() {
   }, []);
 
   const exportUserDataJson = useCallback(() => {
+    const structuredProfile =
+      persisted.profile.extractedProfile ?? migrateLegacyToExtracted(persisted.profile);
     const payload = {
       exportedAt: new Date().toISOString().slice(0, 10),
       notice:
         'YojanaMitra DPDP Act 2023 User Data Export. No Aadhaar or bank data is ever stored.',
+      structuredProfile,
       profile: persisted.profile,
       savedItems: persisted.savedIds,
       trackedApplications: Object.values(persisted.applications),
@@ -425,6 +445,8 @@ export function useYojanaStore() {
 
   const deleteAllUserData = useCallback(() => {
     localStorage.removeItem(STORAGE_KEY);
+    localStorage.removeItem('yojanamitra_profile_draft_v2');
+    localStorage.removeItem('yojanamitra_lang');
     setPersisted(DEFAULT_PERSISTED);
     setChatMessages([]);
     setSimplifyStates({});

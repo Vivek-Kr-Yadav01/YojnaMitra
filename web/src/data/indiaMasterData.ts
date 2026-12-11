@@ -5,12 +5,16 @@ export interface IncomeSlab {
 }
 
 export const IndiaMasterData = {
+  // All 28 States + 8 Union Territories of India (36 total, sorted alphabetically)
   states: [
+    'Andaman & Nicobar Islands',
     'Andhra Pradesh',
     'Arunachal Pradesh',
     'Assam',
     'Bihar',
+    'Chandigarh',
     'Chhattisgarh',
+    'Dadra & Nagar Haveli and Daman & Diu',
     'Delhi',
     'Goa',
     'Gujarat',
@@ -20,6 +24,8 @@ export const IndiaMasterData = {
     'Jharkhand',
     'Karnataka',
     'Kerala',
+    'Ladakh',
+    'Lakshadweep',
     'Madhya Pradesh',
     'Maharashtra',
     'Manipur',
@@ -27,6 +33,7 @@ export const IndiaMasterData = {
     'Mizoram',
     'Nagaland',
     'Odisha',
+    'Puducherry',
     'Punjab',
     'Rajasthan',
     'Sikkim',
@@ -39,42 +46,72 @@ export const IndiaMasterData = {
   ],
 
   districtsByState: {
+    'Andaman & Nicobar Islands': ['South Andaman (Port Blair)', 'North and Middle Andaman', 'Nicobar'],
+    'Andhra Pradesh': ['Visakhapatnam', 'Vijayawada (NTR)', 'Guntur', 'Tirupati', 'Kurnool', 'Kakinada'],
+    'Arunachal Pradesh': ['Itanagar Capital Complex', 'Tawang', 'Papum Pare', 'East Siang', 'Changlang'],
+    Assam: ['Kamrup Metro (Guwahati)', 'Dibrugarh', 'Silchar (Cachar)', 'Jorhat', 'Nagaon', 'Tinsukia'],
+    Bihar: ['Patna', 'Gaya', 'Muzaffarpur', 'Bhagalpur', 'Darbhanga', 'Purnia', 'Nalanda'],
+    Chandigarh: ['Chandigarh'],
+    Chhattisgarh: ['Raipur', 'Bilaspur', 'Durg', 'Korba', 'Bastar (Jagdalpur)', 'Rajnandgaon'],
+    'Dadra & Nagar Haveli and Daman & Diu': ['Dadra & Nagar Haveli (Silvassa)', 'Daman', 'Diu'],
+    Delhi: ['New Delhi', 'Central Delhi', 'South Delhi', 'East Delhi', 'West Delhi', 'North Delhi'],
+    Goa: ['North Goa (Panaji)', 'South Goa (Margao)'],
+    Gujarat: ['Ahmedabad', 'Surat', 'Vadodara', 'Rajkot', 'Gandhinagar', 'Bhavnagar', 'Jamnagar'],
+    Haryana: ['Gurugram', 'Faridabad', 'Panipat', 'Ambala', 'Hisar', 'Rohtak', 'Karnal'],
+    'Himachal Pradesh': ['Shimla', 'Kangra', 'Mandi', 'Solan', 'Kullu', 'Hamirpur'],
+    'Jammu & Kashmir': ['Srinagar', 'Jammu', 'Anantnag', 'Baramulla', 'Udhampur', 'Kathua'],
+    Jharkhand: ['Ranchi', 'East Singhbhum (Jamshedpur)', 'Dhanbad', 'Bokaro', 'Hazaribagh', 'Deoghar'],
+    Karnataka: ['Bengaluru Urban', 'Mysuru', 'Hubballi-Dharwad', 'Mangaluru (Dakshina Kannada)', 'Belagavi'],
+    Kerala: ['Thiruvananthapuram', 'Ernakulam (Kochi)', 'Kozhikode', 'Thrissur', 'Kollam', 'Kannur'],
+    Ladakh: ['Leh', 'Kargil'],
+    Lakshadweep: ['Kavaratti', 'Agatti', 'Minicoy'],
+    'Madhya Pradesh': ['Bhopal', 'Indore', 'Jabalpur', 'Gwalior', 'Ujjain', 'Sagar', 'Rewa'],
+    Maharashtra: ['Mumbai', 'Pune', 'Nagpur', 'Nashik', 'Thane', 'Chhatrapati Sambhajinagar', 'Kolhapur'],
+    Manipur: ['Imphal West', 'Imphal East', 'Thoubal', 'Churachandpur', 'Bishnupur'],
+    Meghalaya: ['East Khasi Hills (Shillong)', 'West Garo Hills (Tura)', 'Ri-Bhoi', 'Jaintia Hills'],
+    Mizoram: ['Aizawl', 'Lunglei', 'Champhai', 'Kolasib'],
+    Nagaland: ['Kohima', 'Dimapur', 'Mokokchung', 'Mon'],
+    Odisha: ['Khordha (Bhubaneswar)', 'Cuttack', 'Puri', 'Sambalpur', 'Sundargarh (Rourkela)', 'Ganjam'],
+    Puducherry: ['Puducherry', 'Karaikal', 'Mahe', 'Yanam'],
+    Punjab: ['Ludhiana', 'Amritsar', 'Jalandhar', 'Patiala', 'SAS Nagar (Mohali)', 'Bathinda'],
+    Rajasthan: ['Jaipur', 'Jodhpur', 'Udaipur', 'Kota', 'Ajmer', 'Bikaner', 'Alwar'],
+    Sikkim: ['Gangtok (East Sikkim)', 'Namchi (South Sikkim)', 'Gyalshing', 'Mangan'],
+    'Tamil Nadu': ['Chennai', 'Coimbatore', 'Madurai', 'Tiruchirappalli', 'Salem', 'Tirunelveli'],
+    Telangana: ['Hyderabad', 'Warangal', 'Nizamabad', 'Karimnagar', 'Rangareddy', 'Khammam'],
+    Tripura: ['West Tripura (Agartala)', 'Gomati', 'Dhalai', 'North Tripura'],
     'Uttar Pradesh': [
       'Lucknow',
       'Varanasi',
       'Kanpur Nagar',
       'Prayagraj',
       'Agra',
-      'Noida (Gautam Buddha Nagar)',
-      'Gorakhpur'
+      'Gautam Buddha Nagar (Noida)',
+      'Gorakhpur',
+      'Meerut'
     ],
-    Maharashtra: ['Mumbai', 'Pune', 'Nagpur', 'Nashik', 'Thane', 'Aurangabad', 'Kolhapur'],
-    Bihar: ['Patna', 'Gaya', 'Muzaffarpur', 'Bhagalpur', 'Darbhanga', 'Purnia'],
-    Karnataka: ['Bengaluru Urban', 'Mysuru', 'Hubballi-Dharwad', 'Mangaluru', 'Belagavi'],
-    'Tamil Nadu': ['Chennai', 'Coimbatore', 'Madurai', 'Tiruchirappalli', 'Salem'],
-    Gujarat: ['Ahmedabad', 'Surat', 'Vadodara', 'Rajkot', 'Gandhinagar'],
-    Rajasthan: ['Jaipur', 'Jodhpur', 'Udaipur', 'Kota', 'Ajmer'],
-    'Madhya Pradesh': ['Bhopal', 'Indore', 'Jabalpur', 'Gwalior', 'Ujjain'],
-    'West Bengal': ['Kolkata', 'Howrah', 'Darjeeling', 'Siliguri', 'Durgapur'],
-    Delhi: [
-      'New Delhi',
-      'Central Delhi',
-      'South Delhi',
-      'East Delhi',
-      'West Delhi',
-      'North Delhi'
-    ],
-    Telangana: ['Hyderabad', 'Warangal', 'Nizamabad', 'Karimnagar'],
-    Kerala: ['Thiruvananthapuram', 'Kochi (Ernakulam)', 'Kozhikode', 'Thrissur'],
-    Punjab: ['Ludhiana', 'Amritsar', 'Jalandhar', 'Patiala', 'SAS Nagar (Mohali)'],
-    Haryana: ['Gurugram', 'Faridabad', 'Panipat', 'Ambala', 'Hisar'],
-    Odisha: ['Bhubaneswar (Khordha)', 'Cuttack', 'Puri', 'Sambalpur'],
-    Assam: ['Kamrup Metro (Guwahati)', 'Dibrugarh', 'Silchar', 'Jorhat']
+    Uttarakhand: ['Dehradun', 'Haridwar', 'Nainital', 'Udham Singh Nagar', 'Almora', 'Pauri Garhwal'],
+    'West Bengal': ['Kolkata', 'Howrah', 'Darjeeling', 'Siliguri', 'Paschim Bardhaman (Durgapur)', 'North 24 Parganas']
   } as Record<string, string[]>,
 
   districtsFor(state: string): string[] {
-    return this.districtsByState[state] ?? ['State Capital / Headquarters', 'Other District'];
+    return this.districtsByState[state] ?? ['District Headquarters', 'Other District'];
   },
+
+  streamSuggestions: [
+    'B.Tech CSE',
+    'B.Tech / Engineering',
+    'B.Sc Maths',
+    'B.Sc Biology / Nursing',
+    'B.Com / Accounting',
+    'B.A. / Arts & Humanities',
+    'B.Ed / Teaching',
+    'MBBS / Medical',
+    'ITI Electrician / Fitter',
+    'Polytechnic Diploma',
+    'Class 12 Science (PCM/PCB)',
+    'Class 12 Commerce',
+    'Class 12 Arts'
+  ],
 
   genders: ['Male', 'Female', 'Transgender'],
   areaTypes: ['Rural', 'Urban'],

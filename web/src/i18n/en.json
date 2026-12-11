@@ -1,0 +1,455 @@
+{
+  "common": {
+    "appName": "YojanaMitra",
+    "langToggleEn": "English",
+    "langToggleHi": "हिन्दी",
+    "back": "Back",
+    "next": "Next",
+    "skip": "Skip",
+    "saveLater": "Save & continue later",
+    "savedDraft": "Progress saved in your browser. You can resume anytime.",
+    "edit": "Edit",
+    "submit": "Save & View Matches",
+    "requiredLegend": "* Required fields",
+    "requiredTag": "Required",
+    "optionalTag": "Optional",
+    "yes": "Yes",
+    "no": "No",
+    "notSure": "Not sure",
+    "selectOption": "Select an option",
+    "stepOf": "Step {{current}} of {{total}}",
+    "progressLabel": "Profile completion progress",
+    "yearsSuffix": "yrs",
+    "other": "Other"
+  },
+  "header": {
+    "setupTitle": "Citizen Details Extraction",
+    "editTitle": "Update Citizen Profile"
+  },
+  "privacy": {
+    "bannerTitle": "Privacy & Data Minimization (DPDP Act 2023)",
+    "bannerBody": "Sensitive details like caste category, religion, disability, and family income are collected ONLY for deterministic eligibility matching with government schemes and jobs. You can skip optional fields, and we never ask for Aadhaar numbers or bank account numbers.",
+    "fieldWhy": {
+      "personal": "Date of birth and gender determine age limits, maternity schemes, and women/senior citizen quotas.",
+      "social": "Caste category, minority status, and special statuses unlock reserved scholarships, fee waivers, and relaxation rules. Optional fields can be skipped.",
+      "location": "State, district, urban/rural area, and domicile unlock state-specific schemes and local quotas.",
+      "education": "Qualifications, current study status, and certifications match scholarships, apprenticeships, and exam eligibility.",
+      "income": "Family income, employment status, and EPFO/govt flags determine BPL/EWS benefits and income-capped subsidies.",
+      "household": "Household size, daughters, ration card, and house/land details match housing (PMAY), LPG, and farmer schemes.",
+      "extras": "Physical measurements and exam attempts are strictly optional and used only for police, defence, forest, and UPSC/state exam matching."
+    },
+    "consentLabel": "I understand that YojanaMitra uses these details solely to check my eligibility for schemes and jobs, and never shares or sells my data.",
+    "consentError": "Please accept the privacy consent before submitting."
+  },
+  "steps": {
+    "personal": {
+      "title": "1. Personal Basics",
+      "subtitle": "Core identity details used to compute exact age and general eligibility."
+    },
+    "social": {
+      "title": "2. Category & Social Status",
+      "subtitle": "Unlocks reserved scholarships, category relaxations, and special welfare pensions."
+    },
+    "location": {
+      "title": "3. Location & Domicile",
+      "subtitle": "Matches central, state, district, and rural/urban schemes."
+    },
+    "education": {
+      "title": "4. Education & Certifications",
+      "subtitle": "Matches pre/post-matric scholarships, college grants, and govt/private jobs."
+    },
+    "employment": {
+      "title": "5. Employment & Income",
+      "subtitle": "Checks income ceilings, worker welfare, and employment-linked schemes."
+    },
+    "household": {
+      "title": "6. Household & Assets",
+      "subtitle": "Matches housing, LPG, ration, farmer, and girl-child family benefits."
+    },
+    "extras": {
+      "title": "7. Job-Specific Extras",
+      "subtitle": "Optional — only needed for police, defence, forest, or attempt-limited govt exams."
+    },
+    "review": {
+      "title": "8. Review & Submit",
+      "subtitle": "Verify your details across all 7 sections. Tap Edit on any section to make changes."
+    }
+  },
+  "fields": {
+    "fullName": {
+      "label": "Full Name",
+      "placeholder": "e.g., Ananya Verma",
+      "helper": "Used only to personalize your dashboard."
+    },
+    "dob": {
+      "label": "Date of Birth",
+      "helper": "Used to compute exact age for scheme and job cutoffs.",
+      "ageDisplay": "Computed age: {{age}} years"
+    },
+    "gender": {
+      "label": "Gender"
+    },
+    "maritalStatus": {
+      "label": "Marital Status"
+    },
+    "nationality": {
+      "label": "Nationality / Citizenship"
+    },
+    "religion": {
+      "label": "Religion",
+      "helper": "Optional — used only for notified minority welfare schemes."
+    },
+    "hasDisability": {
+      "label": "Person with Disability (Divyangjan)?"
+    },
+    "disabilityType": {
+      "label": "Disability Type"
+    },
+    "disabilityPercent": {
+      "label": "Disability Percentage (0–100%)",
+      "placeholder": "e.g., 45",
+      "benchmarkMet": "40%+ benchmark disability (eligible for PwD reservations & UDID benefits)",
+      "benchmarkNotMet": "Below 40% benchmark disability threshold"
+    },
+    "casteCategory": {
+      "label": "Caste / Social Category"
+    },
+    "obcListType": {
+      "label": "OBC List Type"
+    },
+    "obcCreamyLayer": {
+      "label": "Do you belong to OBC Creamy Layer?",
+      "helper": "Non-Creamy Layer (No) is required for most OBC reservations."
+    },
+    "minorityStatus": {
+      "label": "Do you belong to a notified Minority Community?"
+    },
+    "minorityCommunity": {
+      "label": "Which Minority Community?"
+    },
+    "specialStatus": {
+      "label": "Special Status (select all that apply)"
+    },
+    "state": {
+      "label": "Current State / Union Territory"
+    },
+    "district": {
+      "label": "Current District"
+    },
+    "areaType": {
+      "label": "Area Type"
+    },
+    "domicileSameAsCurrent": {
+      "label": "Domicile / permanent resident state is the same as current state"
+    },
+    "domicileState": {
+      "label": "Domicile / Resident State"
+    },
+    "highestQualification": {
+      "label": "Highest Qualification"
+    },
+    "stream": {
+      "label": "Stream / Subject",
+      "placeholder": "e.g., B.Tech CSE, B.Sc Maths, B.Ed, Arts"
+    },
+    "scoreMode": {
+      "label": "Score Format",
+      "percentage": "Percentage (%)",
+      "cgpa": "CGPA (out of 10)"
+    },
+    "scoreValue": {
+      "labelPercentage": "Marks Percentage (0–100%)",
+      "labelCgpa": "CGPA (0–10)",
+      "placeholderPercentage": "e.g., 78.5",
+      "placeholderCgpa": "e.g., 8.4"
+    },
+    "passingYear": {
+      "label": "Passing Year",
+      "placeholder": "e.g., 2024"
+    },
+    "currentlyStudying": {
+      "label": "Currently Studying?"
+    },
+    "currentCourse": {
+      "label": "Current Course Name",
+      "placeholder": "e.g., B.Tech Computer Science, Class 12"
+    },
+    "currentStudyYear": {
+      "label": "Current Year / Class",
+      "placeholder": "e.g., 2nd Year / Class 11"
+    },
+    "certifications": {
+      "label": "Certifications / Registrations"
+    },
+    "otherCertification": {
+      "label": "Other Certification (specify)",
+      "placeholder": "e.g., CCC, Tally, ITI Wireman"
+    },
+    "employmentStatus": {
+      "label": "Employment Status"
+    },
+    "occupationSector": {
+      "label": "Occupation / Sector",
+      "placeholder": "e.g., Software, Agriculture, Retail, Tailoring"
+    },
+    "annualIncome": {
+      "label": "Annual Family Income (₹)",
+      "placeholder": "e.g., 180000",
+      "helper": "You can type digits (English or Hindi ०-९) or tap a quick slab below.",
+      "formatted": "Entered: {{formatted}}"
+    },
+    "workExperienceYears": {
+      "label": "Work Experience (Years)",
+      "placeholder": "e.g., 2"
+    },
+    "workExperienceField": {
+      "label": "Work Experience Field",
+      "placeholder": "e.g., Accounting, Electrical, Farming"
+    },
+    "inEpfoEsic": {
+      "label": "Already enrolled in EPFO / ESIC?"
+    },
+    "isGovtEmployee": {
+      "label": "Are you a Government employee?"
+    },
+    "familySize": {
+      "label": "Total Family Size",
+      "placeholder": "e.g., 4"
+    },
+    "dependentsCount": {
+      "label": "Number of Dependents",
+      "placeholder": "e.g., 2"
+    },
+    "childrenCount": {
+      "label": "Number of Children",
+      "placeholder": "e.g., 2"
+    },
+    "daughtersCount": {
+      "label": "Number of Daughters",
+      "placeholder": "e.g., 1"
+    },
+    "ownsHouse": {
+      "label": "Does your family own a house?"
+    },
+    "ownsPuccaHouse": {
+      "label": "Is it a Pucca (permanent concrete/brick) house?"
+    },
+    "rationCardType": {
+      "label": "Ration Card Type"
+    },
+    "ownsLand": {
+      "label": "Does your family own agricultural land?"
+    },
+    "landSize": {
+      "label": "Land Area",
+      "placeholder": "e.g., 2.5"
+    },
+    "landUnit": {
+      "label": "Land Unit"
+    },
+    "hasLpg": {
+      "label": "Has LPG Gas Connection?"
+    },
+    "hasBankAccount": {
+      "label": "Has Bank Account (for DBT)?"
+    },
+    "extrasToggle": {
+      "title": "Only needed for police / defence / forest jobs",
+      "subtitle": "Tap to expand physical standards, exam attempts, and language skills (optional)."
+    },
+    "heightCm": {
+      "label": "Height (cm)",
+      "placeholder": "e.g., 172"
+    },
+    "weightKg": {
+      "label": "Weight (kg)",
+      "placeholder": "e.g., 65"
+    },
+    "chestNormalCm": {
+      "label": "Chest Normal (cm)",
+      "placeholder": "e.g., 82"
+    },
+    "chestExpandedCm": {
+      "label": "Chest Expanded (cm)",
+      "placeholder": "e.g., 87"
+    },
+    "vision": {
+      "label": "Vision",
+      "placeholder": "e.g., 6/6, 6/9"
+    },
+    "wearsSpectacles": {
+      "label": "Wears Spectacles?"
+    },
+    "physicalFitnessMet": {
+      "label": "Physical fitness / medical standard met?"
+    },
+    "attemptExamName": {
+      "label": "Exam Name (if attempt-limited)",
+      "placeholder": "e.g., UPSC CSE, SSC CGL"
+    },
+    "attemptsUsed": {
+      "label": "Attempts Already Used",
+      "placeholder": "e.g., 1"
+    },
+    "languagesKnown": {
+      "label": "Languages Known"
+    },
+    "canReadWriteLocalLang": {
+      "label": "Can read & write the local state language?"
+    }
+  },
+  "options": {
+    "gender": {
+      "male": "Male",
+      "female": "Female",
+      "transgender": "Transgender",
+      "prefer_not_to_say": "Prefer not to say"
+    },
+    "marital_status": {
+      "unmarried": "Unmarried",
+      "married": "Married",
+      "widowed": "Widowed",
+      "divorced": "Divorced",
+      "separated": "Separated"
+    },
+    "nationality": {
+      "indian": "Indian",
+      "oci": "OCI / PIO",
+      "other": "Other"
+    },
+    "religion": {
+      "none": "Prefer not to say",
+      "hindu": "Hindu",
+      "muslim": "Muslim",
+      "christian": "Christian",
+      "sikh": "Sikh",
+      "buddhist": "Buddhist",
+      "jain": "Jain",
+      "parsi": "Parsi (Zoroastrian)",
+      "other": "Other"
+    },
+    "disability_type": {
+      "locomotor": "Locomotor / Orthopaedic",
+      "visual": "Visual Impairment / Blindness",
+      "hearing": "Hearing Impairment",
+      "speech": "Speech & Language",
+      "intellectual": "Intellectual / Learning",
+      "multiple": "Multiple Disabilities",
+      "other": "Other Specified Disability"
+    },
+    "caste": {
+      "general": "General",
+      "ews": "EWS",
+      "obc": "OBC",
+      "sc": "SC",
+      "st": "ST"
+    },
+    "obc_list": {
+      "central": "Central List",
+      "state": "State List"
+    },
+    "minority_community": {
+      "muslim": "Muslim",
+      "christian": "Christian",
+      "sikh": "Sikh",
+      "buddhist": "Buddhist",
+      "jain": "Jain",
+      "parsi": "Parsi"
+    },
+    "special_status": {
+      "ex_serviceman": "Ex-serviceman",
+      "widow": "Widow",
+      "orphan": "Orphan",
+      "single_mother": "Single mother",
+      "transgender": "Transgender",
+      "freedom_fighter_dependent": "Freedom fighter's dependent",
+      "bpl_card_holder": "BPL card holder",
+      "none": "None"
+    },
+    "area_type": {
+      "urban": "Urban",
+      "rural": "Rural"
+    },
+    "qualification": {
+      "8th": "8th Pass",
+      "10th": "10th Pass",
+      "12th": "12th Pass",
+      "iti": "ITI",
+      "diploma": "Diploma",
+      "graduate": "Graduate",
+      "post_graduate": "Post-graduate",
+      "phd": "PhD"
+    },
+    "certifications": {
+      "ctet": "CTET",
+      "state_tet": "State TET",
+      "net": "UGC-NET / CSIR-NET",
+      "gate": "GATE",
+      "nursing_reg": "Nursing Registration",
+      "ccc": "NIELIT CCC",
+      "apprenticeship": "NAPS / NATS Apprenticeship",
+      "driving_license": "Commercial Driving License",
+      "other": "Other"
+    },
+    "employment_status": {
+      "student": "Student",
+      "unemployed": "Unemployed",
+      "employed": "Employed",
+      "self_employed": "Self-employed",
+      "farmer": "Farmer",
+      "unorganised_worker": "Unorganised worker"
+    },
+    "ration_card": {
+      "aay": "AAY (Antyodaya)",
+      "phh": "Priority Household (PHH)",
+      "other": "Other (APL / State)",
+      "none": "None"
+    },
+    "land_unit": {
+      "acre": "Acre",
+      "hectare": "Hectare",
+      "bigha": "Bigha"
+    },
+    "languages": {
+      "hindi": "Hindi",
+      "english": "English",
+      "urdu": "Urdu",
+      "bengali": "Bengali",
+      "tamil": "Tamil",
+      "telugu": "Telugu",
+      "marathi": "Marathi",
+      "gujarati": "Gujarati",
+      "kannada": "Kannada",
+      "malayalam": "Malayalam",
+      "punjabi": "Punjabi",
+      "odia": "Odia",
+      "assamese": "Assamese"
+    }
+  },
+  "validation": {
+    "dobRequired": "Please enter your date of birth.",
+    "dobInvalid": "Enter a valid date of birth (not in the future, age 5–110 years).",
+    "genderRequired": "Please select your gender.",
+    "stateRequired": "Please select your current state or Union Territory.",
+    "districtRequired": "Please select your district.",
+    "casteRequired": "Please select your caste category.",
+    "obcListRequired": "Please choose Central or State OBC list.",
+    "disabilityPercentRange": "Disability percentage must be between 0 and 100.",
+    "qualificationRequired": "Please select your highest qualification.",
+    "percentageRange": "Percentage must be between 0 and 100.",
+    "cgpaRange": "CGPA must be between 0 and 10.",
+    "passingYearInvalid": "Passing year must be between 1960 and {{maxYear}}.",
+    "courseRequired": "Please enter your current course name.",
+    "incomeRequired": "Please enter your annual family income.",
+    "incomeInvalid": "Annual family income must be 0 or higher.",
+    "landSizeInvalid": "Please enter a valid positive land area.",
+    "daughtersExceedChildren": "Number of daughters cannot exceed total children.",
+    "dependentsExceedFamily": "Number of dependents should be less than family size."
+  },
+  "review": {
+    "jsonPreviewTitle": "Structured 7-Section Profile JSON",
+    "copyJson": "Copy JSON",
+    "copied": "JSON copied to clipboard!",
+    "notProvided": "Not provided"
+  }
+}

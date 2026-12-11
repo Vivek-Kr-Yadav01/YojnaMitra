@@ -1,0 +1,455 @@
+{
+  "common": {
+    "appName": "योजनामित्र",
+    "langToggleEn": "English",
+    "langToggleHi": "हिन्दी",
+    "back": "पीछे",
+    "next": "आगे बढ़ें",
+    "skip": "छोड़ें",
+    "saveLater": "सहेजें और बाद में जारी रखें",
+    "savedDraft": "आपकी जानकारी ब्राउज़र में सहेजी गई है। आप कभी भी यहीं से जारी रख सकते हैं।",
+    "edit": "बदलें",
+    "submit": "सहेजें और योजनाएँ देखें",
+    "requiredLegend": "* आवश्यक जानकारी",
+    "requiredTag": "आवश्यक",
+    "optionalTag": "वैकल्पिक",
+    "yes": "हाँ",
+    "no": "नहीं",
+    "notSure": "पक्का नहीं",
+    "selectOption": "विकल्प चुनें",
+    "stepOf": "चरण {{current}} / {{total}}",
+    "progressLabel": "प्रोफ़ाइल पूर्णता प्रगति",
+    "yearsSuffix": "वर्ष",
+    "other": "अन्य"
+  },
+  "header": {
+    "setupTitle": "नागरिक विवरण फ़ॉर्म",
+    "editTitle": "प्रोफ़ाइल अपडेट करें"
+  },
+  "privacy": {
+    "bannerTitle": "गोपनीयता सुरक्षा (DPDP Act 2023)",
+    "bannerBody": "जाति श्रेणी, धर्म, दिव्यांगता और पारिवारिक आय जैसी जानकारी केवल सरकारी योजनाओं और नौकरियों की पात्रता जांचने के लिए ली जाती है। आप वैकल्पिक फ़ील्ड छोड़ सकते हैं — हम कभी आधार नंबर या बैंक खाता नंबर नहीं माँगते।",
+    "fieldWhy": {
+      "personal": "जन्म तिथि और लिंग से आयु सीमा, मातृत्व सहायता और महिला/वरिष्ठ नागरिक योजनाओं की पात्रता तय होती है।",
+      "social": "जाति श्रेणी, अल्पसंख्यक स्थिति और विशेष श्रेणी से आरक्षित छात्रवृत्ति, शुल्क छूट और आयु छूट मिलती है।",
+      "location": "राज्य, ज़िला, शहरी/ग्रामीण और निवास राज्य से आपके क्षेत्र की स्थानीय और राज्य योजनाएँ मिलती हैं।",
+      "education": "शिक्षा, वर्तमान पढ़ाई और प्रमाणपत्रों से छात्रवृत्ति, अप्रेंटिसशिप और सरकारी परीक्षा पात्रता पता चलती है।",
+      "income": "पारिवारिक आय, कामकाज और EPFO/सरकारी नौकरी से आय-सीमा वाली योजनाओं और बीपीएल लाभों की जांच होती है।",
+      "household": "परिवार के सदस्य, बेटियाँ, राशन कार्ड और घर/ज़मीन से आवास (PMAY), उज्ज्वला और किसान योजनाएँ मिलती हैं।",
+      "extras": "शारीरिक माप और परीक्षा प्रयास पूरी तरह वैकल्पिक हैं और केवल पुलिस, रक्षा, वन और UPSC जैसी भर्तियों के लिए हैं।"
+    },
+    "consentLabel": "मैं सहमत हूँ कि योजनामित्र मेरी जानकारी का उपयोग केवल योजनाओं और नौकरियों की पात्रता जांचने के लिए करेगा और मेरा डेटा साझा या बिक्री नहीं करेगा।",
+    "consentError": "आगे बढ़ने के लिए कृपया गोपनीयता सहमति पर टिक करें।"
+  },
+  "steps": {
+    "personal": {
+      "title": "1. व्यक्तिगत जानकारी",
+      "subtitle": "सटीक आयु और सामान्य पात्रता जांचने के लिए बुनियादी विवरण।"
+    },
+    "social": {
+      "title": "2. जाति श्रेणी और सामाजिक स्थिति",
+      "subtitle": "आरक्षित छात्रवृत्ति, आयु छूट और विशेष पेंशन अनलॉक करने के लिए।"
+    },
+    "location": {
+      "title": "3. स्थान और निवास (डोमिसाइल)",
+      "subtitle": "केंद्र, राज्य, ज़िला और ग्रामीण/शहरी योजनाओं के मिलान के लिए।"
+    },
+    "education": {
+      "title": "4. शिक्षा और प्रमाणपत्र",
+      "subtitle": "छात्रवृत्ति, कॉलेज अनुदान और सरकारी/निजी नौकरियों के मिलान के लिए।"
+    },
+    "employment": {
+      "title": "5. कामकाज और पारिवारिक आय",
+      "subtitle": "आय सीमा, कामगार कल्याण और रोज़गार योजनाओं की जांच के लिए।"
+    },
+    "household": {
+      "title": "6. परिवार और संपत्ति",
+      "subtitle": "आवास, गैस, राशन, किसान और बालिका योजनाओं के मिलान के लिए।"
+    },
+    "extras": {
+      "title": "7. नौकरी-विशेष जानकारी",
+      "subtitle": "वैकल्पिक — केवल पुलिस, सेना, वन या प्रयास-सीमा वाली परीक्षाओं के लिए।"
+    },
+    "review": {
+      "title": "8. समीक्षा और सबमिट",
+      "subtitle": "सभी 7 भागों की जानकारी जांचें। किसी भी भाग को बदलने के लिए 'बदलें' दबाएँ।"
+    }
+  },
+  "fields": {
+    "fullName": {
+      "label": "पूरा नाम",
+      "placeholder": "जैसे: अनन्या वर्मा",
+      "helper": "यह केवल आपके डैशबोर्ड पर नाम दिखाने के लिए है।"
+    },
+    "dob": {
+      "label": "जन्म तिथि",
+      "helper": "योजनाओं और भर्तियों की सही आयु सीमा जांचने के लिए।",
+      "ageDisplay": "गणना की गई आयु: {{age}} वर्ष"
+    },
+    "gender": {
+      "label": "लिंग"
+    },
+    "maritalStatus": {
+      "label": "वैवाहिक स्थिति"
+    },
+    "nationality": {
+      "label": "नागरिकता"
+    },
+    "religion": {
+      "label": "धर्म",
+      "helper": "वैकल्पिक — केवल अल्पसंख्यक कल्याण योजनाओं के लिए।"
+    },
+    "hasDisability": {
+      "label": "क्या आप दिव्यांगजन हैं?"
+    },
+    "disabilityType": {
+      "label": "दिव्यांगता का प्रकार"
+    },
+    "disabilityPercent": {
+      "label": "दिव्यांगता प्रतिशत (0–100%)",
+      "placeholder": "जैसे: 45",
+      "benchmarkMet": "40%+ बेंचमार्क दिव्यांगता (दिव्यांग आरक्षण व UDID लाभ के लिए पात्र)",
+      "benchmarkNotMet": "40% बेंचमार्क सीमा से कम"
+    },
+    "casteCategory": {
+      "label": "जाति श्रेणी"
+    },
+    "obcListType": {
+      "label": "OBC सूची का प्रकार"
+    },
+    "obcCreamyLayer": {
+      "label": "क्या आप क्रीमी लेयर (Creamy Layer) में आते हैं?",
+      "helper": "अधिकांश OBC आरक्षण के लिए नॉन-क्रीमी लेयर (नहीं) आवश्यक है।"
+    },
+    "minorityStatus": {
+      "label": "क्या आप अधिसूचित अल्पसंख्यक समुदाय से हैं?"
+    },
+    "minorityCommunity": {
+      "label": "कौन-सा अल्पसंख्यक समुदाय?"
+    },
+    "specialStatus": {
+      "label": "विशेष स्थिति (जो लागू हों वे चुनें)"
+    },
+    "state": {
+      "label": "वर्तमान राज्य / केंद्र शासित प्रदेश"
+    },
+    "district": {
+      "label": "वर्तमान ज़िला"
+    },
+    "areaType": {
+      "label": "क्षेत्र का प्रकार"
+    },
+    "domicileSameAsCurrent": {
+      "label": "निवास प्रमाण (डोमिसाइल) राज्य वर्तमान राज्य के समान है"
+    },
+    "domicileState": {
+      "label": "अधिवास / निवास राज्य"
+    },
+    "highestQualification": {
+      "label": "उच्चतम शिक्षा"
+    },
+    "stream": {
+      "label": "विषय / स्ट्रीम",
+      "placeholder": "जैसे: B.Tech CSE, B.Sc Maths, B.Ed, कला"
+    },
+    "scoreMode": {
+      "label": "अंक का प्रकार",
+      "percentage": "प्रतिशत (%)",
+      "cgpa": "CGPA (10 में से)"
+    },
+    "scoreValue": {
+      "labelPercentage": "पिछली परीक्षा के अंक (0–100%)",
+      "labelCgpa": "CGPA (0–10)",
+      "placeholderPercentage": "जैसे: 78.5",
+      "placeholderCgpa": "जैसे: 8.4"
+    },
+    "passingYear": {
+      "label": "उत्तीर्ण होने का वर्ष",
+      "placeholder": "जैसे: 2024"
+    },
+    "currentlyStudying": {
+      "label": "क्या वर्तमान में पढ़ाई कर रहे हैं?"
+    },
+    "currentCourse": {
+      "label": "वर्तमान कोर्स / कक्षा का नाम",
+      "placeholder": "जैसे: B.Tech कंप्यूटर साइंस, कक्षा 12"
+    },
+    "currentStudyYear": {
+      "label": "वर्तमान वर्ष / कक्षा",
+      "placeholder": "जैसे: दूसरा वर्ष / कक्षा 11"
+    },
+    "certifications": {
+      "label": "प्रमाणपत्र / पंजीकरण"
+    },
+    "otherCertification": {
+      "label": "अन्य प्रमाणपत्र (लिखें)",
+      "placeholder": "जैसे: CCC, टैली, ITI वायरमैन"
+    },
+    "employmentStatus": {
+      "label": "रोज़गार स्थिति"
+    },
+    "occupationSector": {
+      "label": "व्यवसाय / क्षेत्र",
+      "placeholder": "जैसे: खेती, सिलाई, दुकान, सॉफ्टवेयर"
+    },
+    "annualIncome": {
+      "label": "वार्षिक पारिवारिक आय (₹)",
+      "placeholder": "जैसे: 180000",
+      "helper": "आप अंग्रेज़ी या हिन्दी अंक (०-९) लिख सकते हैं या नीचे से स्लैब चुन सकते हैं।",
+      "formatted": "दर्ज आय: {{formatted}}"
+    },
+    "workExperienceYears": {
+      "label": "कार्य अनुभव (वर्ष)",
+      "placeholder": "जैसे: 2"
+    },
+    "workExperienceField": {
+      "label": "कार्य अनुभव का क्षेत्र",
+      "placeholder": "जैसे: लेखा, बिजली काम, खेती"
+    },
+    "inEpfoEsic": {
+      "label": "क्या पहले से EPFO / ESIC में पंजीकृत हैं?"
+    },
+    "isGovtEmployee": {
+      "label": "क्या आप सरकारी कर्मचारी हैं?"
+    },
+    "familySize": {
+      "label": "परिवार में कुल सदस्य",
+      "placeholder": "जैसे: 4"
+    },
+    "dependentsCount": {
+      "label": "आश्रित सदस्यों की संख्या",
+      "placeholder": "जैसे: 2"
+    },
+    "childrenCount": {
+      "label": "कुल बच्चों की संख्या",
+      "placeholder": "जैसे: 2"
+    },
+    "daughtersCount": {
+      "label": "बेटियों की संख्या",
+      "placeholder": "जैसे: 1"
+    },
+    "ownsHouse": {
+      "label": "क्या परिवार का अपना मकान है?"
+    },
+    "ownsPuccaHouse": {
+      "label": "क्या यह पक्का मकान है?"
+    },
+    "rationCardType": {
+      "label": "राशन कार्ड का प्रकार"
+    },
+    "ownsLand": {
+      "label": "क्या परिवार के पास कृषि भूमि है?"
+    },
+    "landSize": {
+      "label": "भूमि का क्षेत्रफल",
+      "placeholder": "जैसे: 2.5"
+    },
+    "landUnit": {
+      "label": "इकाई"
+    },
+    "hasLpg": {
+      "label": "क्या एलपीजी गैस कनेक्शन है?"
+    },
+    "hasBankAccount": {
+      "label": "क्या बैंक खाता है (DBT हेतु)?"
+    },
+    "extrasToggle": {
+      "title": "केवल पुलिस / रक्षा / वन विभाग की नौकरियों के लिए ज़रूरी",
+      "subtitle": "शारीरिक माप, परीक्षा प्रयास और भाषा कौशल भरने के लिए खोलें (वैकल्पिक)।"
+    },
+    "heightCm": {
+      "label": "लंबाई (सेमी / cm)",
+      "placeholder": "जैसे: 172"
+    },
+    "weightKg": {
+      "label": "वज़न (किग्रा / kg)",
+      "placeholder": "जैसे: 65"
+    },
+    "chestNormalCm": {
+      "label": "सीना सामान्य (सेमी)",
+      "placeholder": "जैसे: 82"
+    },
+    "chestExpandedCm": {
+      "label": "सीना फुलाकर (सेमी)",
+      "placeholder": "जैसे: 87"
+    },
+    "vision": {
+      "label": "दृष्टि (Vision)",
+      "placeholder": "जैसे: 6/6, 6/9"
+    },
+    "wearsSpectacles": {
+      "label": "क्या चश्मा लगाते हैं?"
+    },
+    "physicalFitnessMet": {
+      "label": "क्या शारीरिक / मेडिकल मानक पूरे हैं?"
+    },
+    "attemptExamName": {
+      "label": "परीक्षा का नाम (यदि प्रयास सीमित हों)",
+      "placeholder": "जैसे: UPSC CSE, SSC CGL"
+    },
+    "attemptsUsed": {
+      "label": "अब तक दिए गए प्रयास",
+      "placeholder": "जैसे: 1"
+    },
+    "languagesKnown": {
+      "label": "कौन-सी भाषाएँ आती हैं"
+    },
+    "canReadWriteLocalLang": {
+      "label": "क्या राज्य की स्थानीय भाषा पढ़ और लिख सकते हैं?"
+    }
+  },
+  "options": {
+    "gender": {
+      "male": "पुरुष",
+      "female": "महिला",
+      "transgender": "ट्रांसजेंडर",
+      "prefer_not_to_say": "बताना नहीं चाहते"
+    },
+    "marital_status": {
+      "unmarried": "अविवाहित",
+      "married": "विवाहित",
+      "widowed": "विधवा / विधुर",
+      "divorced": "तलाकशुदा",
+      "separated": "अलग रहते हैं"
+    },
+    "nationality": {
+      "indian": "भारतीय",
+      "oci": "OCI / PIO",
+      "other": "अन्य"
+    },
+    "religion": {
+      "none": "बताना नहीं चाहते",
+      "hindu": "हिन्दू",
+      "muslim": "मुस्लिम",
+      "christian": "ईसाई",
+      "sikh": "सिख",
+      "buddhist": "बौद्ध",
+      "jain": "जैन",
+      "parsi": "पारसी",
+      "other": "अन्य"
+    },
+    "disability_type": {
+      "locomotor": "अस्थि / चलने-फिरने में समस्या",
+      "visual": "दृष्टि बाधित",
+      "hearing": "श्रवण बाधित",
+      "speech": "वाक् एवं भाषा बाधित",
+      "intellectual": "बौद्धिक दिव्यांगता",
+      "multiple": "बहु-दिव्यांगता",
+      "other": "अन्य निर्दिष्ट दिव्यांगता"
+    },
+    "caste": {
+      "general": "सामान्य (General)",
+      "ews": "आर्थिक रूप से कमजोर (EWS)",
+      "obc": "अन्य पिछड़ा वर्ग (OBC)",
+      "sc": "अनुसूचित जाति (SC)",
+      "st": "अनुसूचित जनजाति (ST)"
+    },
+    "obc_list": {
+      "central": "केंद्रीय सूची (Central)",
+      "state": "राज्य सूची (State)"
+    },
+    "minority_community": {
+      "muslim": "मुस्लिम",
+      "christian": "ईसाई",
+      "sikh": "सिख",
+      "buddhist": "बौद्ध",
+      "jain": "जैन",
+      "parsi": "पारसी"
+    },
+    "special_status": {
+      "ex_serviceman": "पूर्व सैनिक",
+      "widow": "विधवा",
+      "orphan": "अनाथ",
+      "single_mother": "एकल माता",
+      "transgender": "ट्रांसजेंडर",
+      "freedom_fighter_dependent": "स्वतंत्रता सेनानी आश्रित",
+      "bpl_card_holder": "बीपीएल कार्ड धारक",
+      "none": "कोई नहीं"
+    },
+    "area_type": {
+      "urban": "शहरी",
+      "rural": "ग्रामीण"
+    },
+    "qualification": {
+      "8th": "8वीं पास",
+      "10th": "10वीं पास",
+      "12th": "12वीं पास",
+      "iti": "आईटीआई (ITI)",
+      "diploma": "डिप्लोमा",
+      "graduate": "स्नातक (Graduate)",
+      "post_graduate": "स्नातकोत्तर (PG)",
+      "phd": "पीएचडी (PhD)"
+    },
+    "certifications": {
+      "ctet": "CTET",
+      "state_tet": "राज्य TET",
+      "net": "UGC-NET / CSIR-NET",
+      "gate": "GATE",
+      "nursing_reg": "नर्सिंग पंजीकरण",
+      "ccc": "NIELIT CCC",
+      "apprenticeship": "NAPS / NATS अप्रेंटिसशिप",
+      "driving_license": "कमर्शियल ड्राइविंग लाइसेंस",
+      "other": "अन्य"
+    },
+    "employment_status": {
+      "student": "छात्र / छात्रा",
+      "unemployed": "बेरोज़गार",
+      "employed": "नौकरीपेशा",
+      "self_employed": "स्व-रोज़गार",
+      "farmer": "किसान",
+      "unorganised_worker": "असंगठित कामगार"
+    },
+    "ration_card": {
+      "aay": "अंत्योदय (AAY)",
+      "phh": "प्राथमिकता परिवार (PHH)",
+      "other": "अन्य (APL / राज्य)",
+      "none": "कोई नहीं"
+    },
+    "land_unit": {
+      "acre": "एकड़",
+      "hectare": "हेक्टेयर",
+      "bigha": "बीघा"
+    },
+    "languages": {
+      "hindi": "हिन्दी",
+      "english": "अंग्रेज़ी",
+      "urdu": "उर्दू",
+      "bengali": "बंगाली",
+      "tamil": "तमिल",
+      "telugu": "तेलुगू",
+      "marathi": "मराठी",
+      "gujarati": "गुजराती",
+      "kannada": "कन्नड़",
+      "malayalam": "मलयालम",
+      "punjabi": "पंजाबी",
+      "odia": "ओडिया",
+      "assamese": "असमिया"
+    }
+  },
+  "validation": {
+    "dobRequired": "कृपया अपनी जन्म तिथि दर्ज करें।",
+    "dobInvalid": "सही जन्म तिथि लिखें (भविष्य की तारीख नहीं, आयु 5–110 वर्ष होनी चाहिए)।",
+    "genderRequired": "कृपया अपना लिंग चुनें।",
+    "stateRequired": "कृपया अपना राज्य या केंद्र शासित प्रदेश चुनें।",
+    "districtRequired": "कृपया अपना ज़िला चुनें।",
+    "casteRequired": "कृपया अपनी जाति श्रेणी चुनें।",
+    "obcListRequired": "कृपया OBC सूची (केंद्रीय या राज्य) चुनें।",
+    "disabilityPercentRange": "दिव्यांगता प्रतिशत 0 से 100 के बीच होना चाहिए।",
+    "qualificationRequired": "कृपया अपनी उच्चतम शिक्षा चुनें।",
+    "percentageRange": "प्रतिशत 0 से 100 के बीच होना चाहिए।",
+    "cgpaRange": "CGPA 0 से 10 के बीच होना चाहिए।",
+    "passingYearInvalid": "उत्तीर्ण वर्ष 1960 से {{maxYear}} के बीच होना चाहिए।",
+    "courseRequired": "कृपया वर्तमान कोर्स या कक्षा का नाम लिखें।",
+    "incomeRequired": "कृपया वार्षिक पारिवारिक आय दर्ज करें।",
+    "incomeInvalid": "वार्षिक पारिवारिक आय 0 या उससे अधिक होनी चाहिए।",
+    "landSizeInvalid": "कृपया सही भूमि क्षेत्रफल दर्ज करें।",
+    "daughtersExceedChildren": "बेटियों की संख्या कुल बच्चों से अधिक नहीं हो सकती।",
+    "dependentsExceedFamily": "आश्रितों की संख्या कुल परिवार सदस्यों से कम होनी चाहिए।"
+  },
+  "review": {
+    "jsonPreviewTitle": "7-भागों वाला प्रोफ़ाइल JSON डेटा",
+    "copyJson": "JSON कॉपी करें",
+    "copied": "JSON कॉपी हो गया!",
+    "notProvided": "जानकारी नहीं दी गई"
+  }
+}

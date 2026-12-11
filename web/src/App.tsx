@@ -40,13 +40,28 @@ export function App() {
 
   if (!persisted.profile.onboardingCompleted) {
     return (
-      <ProfileWizardScreen
-        initialProfile={persisted.profile}
-        language={lang}
-        isFirstTimeOnboarding
-        onLanguageChange={store.setLanguage}
-        onSaveProfile={(updated) => store.saveProfile(updated)}
-      />
+      <>
+        <ProfileWizardScreen
+          initialProfile={persisted.profile}
+          language={lang}
+          isFirstTimeOnboarding
+          onLanguageChange={store.setLanguage}
+          onSaveProfile={(updated) => store.saveProfile(updated)}
+          onSaveLater={() => {
+            store.showToast(
+              lang === 'hi'
+                ? 'प्रगति ब्राउज़र में सहेजी गई। आप कभी भी यहीं से जारी रख सकते हैं।'
+                : 'Progress saved in your browser. You can resume anytime.'
+            );
+            store.signOut();
+          }}
+        />
+        {store.toast && (
+          <div className="toast-banner" role="status" aria-live="polite">
+            {store.toast}
+          </div>
+        )}
+      </>
     );
   }
 
@@ -86,17 +101,33 @@ export function App() {
 
   if (subScreen === 'edit_profile') {
     return (
-      <ProfileWizardScreen
-        initialProfile={persisted.profile}
-        language={lang}
-        isFirstTimeOnboarding={false}
-        onLanguageChange={store.setLanguage}
-        onSaveProfile={(updated) => {
-          store.saveProfile(updated);
-          setSubScreen('none');
-        }}
-        onCancel={() => setSubScreen('none')}
-      />
+      <>
+        <ProfileWizardScreen
+          initialProfile={persisted.profile}
+          language={lang}
+          isFirstTimeOnboarding={false}
+          onLanguageChange={store.setLanguage}
+          onSaveProfile={(updated) => {
+            store.saveProfile(updated);
+            setSubScreen('none');
+            setMainTab('discover');
+          }}
+          onSaveLater={() => {
+            store.showToast(
+              lang === 'hi'
+                ? 'प्रगति ब्राउज़र में सहेजी गई। आप कभी भी यहीं से जारी रख सकते हैं।'
+                : 'Progress saved in your browser. You can resume anytime.'
+            );
+            setSubScreen('none');
+          }}
+          onCancel={() => setSubScreen('none')}
+        />
+        {store.toast && (
+          <div className="toast-banner" role="status" aria-live="polite">
+            {store.toast}
+          </div>
+        )}
+      </>
     );
   }
 

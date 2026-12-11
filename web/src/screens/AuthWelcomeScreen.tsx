@@ -218,8 +218,8 @@ export function AuthWelcomeScreen({
           <UserCheck size={20} aria-hidden="true" />
           {AppStrings.t(
             language,
-            'Start with My Profile (5 Quick Steps)',
-            'अपनी प्रोफ़ाइल बनाएँ (5 आसान चरण)'
+            'Start with My Profile (7 Quick Steps)',
+            'अपनी प्रोफ़ाइल बनाएँ (7 आसान चरण)'
           )}
         </button>
 
