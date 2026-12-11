@@ -6,12 +6,14 @@ export function AuthWelcomeScreen({
   language,
   onSelectLanguage,
   onContinueCitizen,
-  onUseQuickDemo
+  onUseQuickDemo,
+  onBrowseJobsGuest
 }: {
   language: AppLanguage;
   onSelectLanguage: (lang: AppLanguage) => void;
   onContinueCitizen: () => void;
   onUseQuickDemo: (profile: UserProfile) => void;
+  onBrowseJobsGuest?: () => void;
 }) {
   const demoProfiles: Array<{ label: string; sub: string; profile: UserProfile }> = [
     {
@@ -266,6 +268,23 @@ export function AuthWelcomeScreen({
             ))}
           </div>
         </div>
+
+        {onBrowseJobsGuest && (
+          <div style={{ width: '100%', textAlign: 'center' }}>
+            <button
+              type="button"
+              className="btn-secondary touch-44"
+              onClick={onBrowseJobsGuest}
+              style={{ width: '100%', justifyContent: 'center' }}
+            >
+              {AppStrings.t(
+                language,
+                'Browse Personalised Jobs Finder (UPSC / SSC / Bank / State)',
+                'व्यक्तिगत सरकारी नौकरी खोजक खोलें (UPSC / SSC / बैंक / राज्य)'
+              )}
+            </button>
+          </div>
+        )}
 
         <p
           style={{

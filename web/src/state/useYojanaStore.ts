@@ -447,6 +447,8 @@ export function useYojanaStore() {
     localStorage.removeItem(STORAGE_KEY);
     localStorage.removeItem('yojanamitra_profile_draft_v2');
     localStorage.removeItem('yojanamitra_lang');
+    localStorage.removeItem('yojanamitra_jobs_tracker_v1');
+    localStorage.removeItem('yojanamitra_jobs_cache_v1');
     setPersisted(DEFAULT_PERSISTED);
     setChatMessages([]);
     setSimplifyStates({});

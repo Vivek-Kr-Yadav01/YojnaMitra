@@ -1,0 +1,39 @@
+{
+  "generated_at": "2026-12-12T02:30:00+05:30",
+  "schema_version": "1.0",
+  "archived_jobs": [
+    {
+      "id": "ssc_mts_2026_expired",
+      "notification_number": "SSC-MTS-2026",
+      "title": {
+        "en": "SSC Multi-Tasking Staff (MTS) & Havaldar 2026",
+        "hi": "SSC मल्टी-टास्किंग स्टाफ (MTS) एवं हवलदार 2026"
+      },
+      "organisation": "Staff Selection Commission (SSC)",
+      "department": "Central Govt Offices / CBIC / CBN",
+      "source_site": "ssc.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": 9583,
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-07-01",
+      "application_start": "2026-07-02",
+      "last_date": "2026-08-03",
+      "application_mode": "online",
+      "application_fee": { "general": 100, "sc": 0, "st": 0, "pwd": 0, "female": 0 },
+      "salary_or_pay_level": { "text_en": "Pay Level 1 (~₹27,000 / month)", "min_monthly_inr": 27000 },
+      "official_notification_url": "https://ssc.gov.in",
+      "official_apply_url": "https://ssc.gov.in",
+      "source_page_url": "https://ssc.gov.in",
+      "last_verified_at": "2026-08-04T06:00:00+05:30",
+      "status": "expired",
+      "eligibility": {
+        "age": { "min_age": 18, "max_age": 25, "age_as_on_date": "2026-08-01", "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5 } },
+        "qualification": { "minimum_level": "10th" },
+        "gender": "any",
+        "eligibility_confidence": "structured"
+      }
+    }
+  ]
+}

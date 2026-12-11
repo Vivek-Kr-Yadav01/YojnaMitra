@@ -1,0 +1,4 @@
+{
+  "notes": "Add manually curated official job postings here. The daily ingestion workflow merges these entries with live adapter output and validates them against data/jobs.schema.json.",
+  "jobs": []
+}

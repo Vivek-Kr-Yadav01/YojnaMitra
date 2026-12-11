@@ -20,3 +20,5 @@ debug.keystore
 *-debug.log
 web/node_modules/
 web/dist/
+web/*.tsbuildinfo
+scripts/ingest/.cache/

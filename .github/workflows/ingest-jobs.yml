@@ -1,0 +1,108 @@
+name: Daily Govt Job Feed Ingestion & Pages Deploy
+
+on:
+  schedule:
+    # Runs daily at 01:00 UTC (06:30 AM IST)
+    - cron: '0 1 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  issues: write
+
+jobs:
+  ingest-and-deploy:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout main repository
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+
+      - name: Setup Node.js 22
+        uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+
+      - name: Cache polite HTTP responses between daily runs
+        uses: actions/cache@v4
+        with:
+          path: scripts/ingest/.cache
+          key: ingest-http-cache-${{ github.run_id }}
+          restore-keys: |
+            ingest-http-cache-
+
+      - name: Run ingestion tests & pipeline
+        run: |
+          node --test scripts/ingest/ingest.test.mjs
+          node scripts/ingest/run.mjs
+
+      - name: Open GitHub issue if any source failed 3 runs in a row
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('node:fs');
+            const failFile = 'data/failing-sources.json';
+            if (!fs.existsSync(failFile)) return;
+            const parsed = JSON.parse(fs.readFileSync(failFile, 'utf8'));
+            const streak = parsed.failing_three_runs || [];
+            if (streak.length === 0) return;
+
+            const { data: openIssues } = await github.rest.issues.listForRepo({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              state: 'open',
+              labels: 'ingestion-failure'
+            });
+
+            const body = [
+              `The following official/aggregator recruitment sources failed 3 or more consecutive runs (${parsed.updated_at}):`,
+              '',
+              ...streak.map((s) => `- **${s.sourceId}**: \`${s.error}\` (${s.consecutiveFailures} consecutive failures)`),
+              '',
+              'Inspect `data/source-health.json` or add temporary entries manually in `data/manual-jobs.json`.'
+            ].join('\n');
+
+            if (openIssues.length === 0) {
+              await github.rest.issues.create({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                title: `[Ingestion Alert] ${streak.length} recruitment source(s) failing >=3 runs`,
+                labels: ['ingestion-failure'],
+                body
+              });
+            } else {
+              await github.rest.issues.createComment({
+                owner: context.repo.owner,
+                repo: context.repo.repo,
+                issue_number: openIssues[0].number,
+                body
+              });
+            }
+
+      - name: Commit updated data files back to main
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "github-actions[bot]@users.noreply.github.com"
+          git add data/jobs.json data/jobs-archive.json data/source-health.json data/failing-sources.json web/public/data/jobs.json web/public/data/jobs-archive.json
+          if ! git diff --staged --quiet; then
+            git commit -m "chore(data): daily job feed update & lifecycle archive"
+            git push origin HEAD:main
+          else
+            echo "No data changes to commit."
+          fi
+
+      - name: Install web dependencies, run tests & build static bundle
+        working-directory: web
+        run: |
+          npm ci
+          npm test
+          npm run build
+
+      - name: Deploy dist/ to gh-pages branch
+        uses: peaceiris/actions-gh-pages@v4
+        with:
+          github_token: ${{ secrets.GITHUB_TOKEN }}
+          publish_branch: gh-pages
+          publish_dir: web/dist
+          keep_files: false

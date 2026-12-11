@@ -1,8 +1,10 @@
-import { CheckSquare, Compass, Sparkles, User } from 'lucide-react';
+import { Briefcase, CheckSquare, Compass, Sparkles, User } from 'lucide-react';
 import { useState } from 'react';
 import { AppStrings } from './data/appStrings';
+import { tr } from './i18n';
 import { AuthWelcomeScreen } from './screens/AuthWelcomeScreen';
 import { HomeDashboardScreen } from './screens/HomeDashboardScreen';
+import { JobFinderScreen } from './screens/JobFinderScreen';
 import { MitraChatScreen } from './screens/MitraChatScreen';
 import { OpportunityDetailScreen } from './screens/OpportunityDetailScreen';
 import { ProfileWizardScreen } from './screens/ProfileWizardScreen';
@@ -15,17 +17,95 @@ import {
 import { TrackerAndSavedScreen } from './screens/TrackerAndSavedScreen';
 import { useYojanaStore } from './state/useYojanaStore';
 
-type MainTab = 'discover' | 'tracker' | 'mitra' | 'profile';
+type MainTab = 'discover' | 'jobs' | 'tracker' | 'mitra' | 'profile';
 type SubScreen = 'none' | 'detail' | 'edit_profile' | 'notifications' | 'rule_tester' | 'admin_studio';
+
+function getInitialDeepLinkedJobId(): string | null {
+  if (typeof window === 'undefined') return null;
+  const params = new URLSearchParams(window.location.search);
+  return params.get('job');
+}
 
 export function App() {
   const store = useYojanaStore();
-  const [mainTab, setMainTab] = useState<MainTab>('discover');
+  const [deepLinkedJobId] = useState<string | null>(getInitialDeepLinkedJobId);
+  const [mainTab, setMainTab] = useState<MainTab>(() => (deepLinkedJobId ? 'jobs' : 'discover'));
+  const [guestJobsMode, setGuestJobsMode] = useState<boolean>(() => Boolean(deepLinkedJobId));
   const [subScreen, setSubScreen] = useState<SubScreen>('none');
+  const [wizardInitialStep, setWizardInitialStep] = useState<number>(0);
   const [selectedOppId, setSelectedOppId] = useState<string | null>(null);
 
   const { persisted } = store;
   const lang = persisted.language;
+
+  const openProfileWizardAt = (stepIdx = 0) => {
+    setWizardInitialStep(stepIdx);
+    setSubScreen('edit_profile');
+  };
+
+  if (subScreen === 'edit_profile') {
+    return (
+      <>
+        <ProfileWizardScreen
+          initialProfile={persisted.profile}
+          language={lang}
+          isFirstTimeOnboarding={!persisted.profile.onboardingCompleted}
+          initialStep={wizardInitialStep}
+          onLanguageChange={store.setLanguage}
+          onSaveProfile={(updated) => {
+            if (!persisted.signedIn) {
+              store.signInCitizen(updated.fullName || 'Citizen', '', updated);
+            } else {
+              store.saveProfile(updated);
+            }
+            setGuestJobsMode(false);
+            setSubScreen('none');
+            setMainTab((prev) => (prev === 'jobs' ? 'jobs' : 'discover'));
+          }}
+          onSaveLater={() => {
+            store.showToast(
+              lang === 'hi'
+                ? 'प्रगति ब्राउज़र में सहेजी गई। आप कभी भी यहीं से जारी रख सकते हैं।'
+                : 'Progress saved in your browser. You can resume anytime.'
+            );
+            setSubScreen('none');
+          }}
+          onCancel={() => setSubScreen('none')}
+        />
+        {store.toast && (
+          <div className="toast-banner" role="status" aria-live="polite">
+            {store.toast}
+          </div>
+        )}
+      </>
+    );
+  }
+
+  if (guestJobsMode && (!persisted.signedIn || !persisted.profile.onboardingCompleted)) {
+    return (
+      <>
+        <main className="app-main" style={{ marginInlineStart: 0 }}>
+          <JobFinderScreen
+            language={lang}
+            profile={persisted.profile}
+            initialJobId={deepLinkedJobId}
+            onSelectLanguage={store.setLanguage}
+            onEditProfile={(stepIdx) => openProfileWizardAt(stepIdx ?? 0)}
+            onDeleteAllData={() => {
+              store.deleteAllUserData();
+              setGuestJobsMode(false);
+            }}
+            onToast={store.showToast}
+          />
+        </main>
+        {store.toast && (
+          <div className="toast-banner" role="status" aria-live="polite">
+            {store.toast}
+          </div>
+        )}
+      </>
+    );
+  }
 
   if (!persisted.signedIn) {
     return (
@@ -34,6 +114,10 @@ export function App() {
         onSelectLanguage={store.setLanguage}
         onContinueCitizen={() => store.signInCitizen('Citizen', '')}
         onUseQuickDemo={(preset) => store.signInCitizen(preset.fullName, '', preset)}
+        onBrowseJobsGuest={() => {
+          setGuestJobsMode(true);
+          setMainTab('jobs');
+        }}
       />
     );
   }
@@ -99,38 +183,6 @@ export function App() {
     }
   }
 
-  if (subScreen === 'edit_profile') {
-    return (
-      <>
-        <ProfileWizardScreen
-          initialProfile={persisted.profile}
-          language={lang}
-          isFirstTimeOnboarding={false}
-          onLanguageChange={store.setLanguage}
-          onSaveProfile={(updated) => {
-            store.saveProfile(updated);
-            setSubScreen('none');
-            setMainTab('discover');
-          }}
-          onSaveLater={() => {
-            store.showToast(
-              lang === 'hi'
-                ? 'प्रगति ब्राउज़र में सहेजी गई। आप कभी भी यहीं से जारी रख सकते हैं।'
-                : 'Progress saved in your browser. You can resume anytime.'
-            );
-            setSubScreen('none');
-          }}
-          onCancel={() => setSubScreen('none')}
-        />
-        {store.toast && (
-          <div className="toast-banner" role="status" aria-live="polite">
-            {store.toast}
-          </div>
-        )}
-      </>
-    );
-  }
-
   if (subScreen === 'notifications') {
     return (
       <NotificationsScreen
@@ -176,6 +228,7 @@ export function App() {
 
   const navItems: Array<{ id: MainTab; label: string; Icon: typeof Compass }> = [
     { id: 'discover', label: AppStrings.navHome(lang), Icon: Compass },
+    { id: 'jobs', label: tr(lang, 'jobFinder.navTab'), Icon: Briefcase },
     { id: 'tracker', label: AppStrings.navApplications(lang), Icon: CheckSquare },
     { id: 'mitra', label: AppStrings.navMitraAi(lang), Icon: Sparkles },
     { id: 'profile', label: AppStrings.navMore(lang), Icon: User }
@@ -255,9 +308,21 @@ export function App() {
               setSubScreen('detail');
             }}
             onToggleSave={store.toggleSaved}
-            onEditProfileClick={() => setSubScreen('edit_profile')}
+            onEditProfileClick={() => openProfileWizardAt(0)}
             onNotificationsClick={() => setSubScreen('notifications')}
             onOpenMitraAi={() => setMainTab('mitra')}
+          />
+        )}
+
+        {mainTab === 'jobs' && (
+          <JobFinderScreen
+            language={lang}
+            profile={persisted.profile}
+            initialJobId={deepLinkedJobId}
+            onSelectLanguage={store.setLanguage}
+            onEditProfile={(stepIdx) => openProfileWizardAt(stepIdx ?? 0)}
+            onDeleteAllData={store.deleteAllUserData}
+            onToast={store.showToast}
           />
         )}
 

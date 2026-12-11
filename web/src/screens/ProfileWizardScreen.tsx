@@ -68,6 +68,7 @@ export function ProfileWizardScreen({
   initialProfile,
   language,
   isFirstTimeOnboarding,
+  initialStep = 0,
   onLanguageChange,
   onSaveProfile,
   onSaveLater,
@@ -76,16 +77,18 @@ export function ProfileWizardScreen({
   initialProfile: UserProfile;
   language: AppLanguage;
   isFirstTimeOnboarding: boolean;
+  initialStep?: number;
   onLanguageChange: (lang: AppLanguage) => void;
   onSaveProfile: (profile: UserProfile) => void;
   onSaveLater?: () => void;
   onCancel?: () => void;
 }) {
-  const [step, setStep] = useState(0);
+  const safeInitialStep = Math.max(0, Math.min(TOTAL_STEPS - 1, initialStep));
+  const [step, setStep] = useState(safeInitialStep);
   const [data, setData] = useState<ExtractedProfilePayload>(() =>
     loadInitialExtracted(initialProfile, language)
   );
-  const [extrasExpanded, setExtrasExpanded] = useState(false);
+  const [extrasExpanded, setExtrasExpanded] = useState(safeInitialStep === 6);
   const [errors, setErrors] = useState<Record<string, string>>({});
   const [copiedJson, setCopiedJson] = useState(false);
   const headingRef = useRef<HTMLHeadingElement>(null);

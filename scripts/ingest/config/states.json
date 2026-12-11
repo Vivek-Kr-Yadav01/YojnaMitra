@@ -1,0 +1,114 @@
+{
+  "states": [
+    {
+      "id": "uppsc",
+      "state": "Uttar Pradesh",
+      "organisation": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "department": "UP State Civil & Allied Services",
+      "site": "uppsc.up.nic.in",
+      "url": "https://uppsc.up.nic.in/Notifications",
+      "applyUrl": "https://uppsc.up.nic.in",
+      "postType": "government",
+      "enabled": true
+    },
+    {
+      "id": "upsssc",
+      "state": "Uttar Pradesh",
+      "organisation": "UP Subordinate Services Selection Commission (UPSSSC)",
+      "department": "Group B & C State Services, UP",
+      "site": "upsssc.gov.in",
+      "url": "https://upsssc.gov.in/Default.aspx",
+      "applyUrl": "https://upsssc.gov.in",
+      "postType": "government",
+      "enabled": true
+    },
+    {
+      "id": "uppbpb",
+      "state": "Uttar Pradesh",
+      "organisation": "UP Police Recruitment & Promotion Board (UPPRPB)",
+      "department": "Uttar Pradesh Police",
+      "site": "uppbpb.gov.in",
+      "url": "https://uppbpb.gov.in",
+      "applyUrl": "https://uppbpb.gov.in",
+      "postType": "police",
+      "enabled": true
+    },
+    {
+      "id": "bpsc",
+      "state": "Bihar",
+      "organisation": "Bihar Public Service Commission (BPSC)",
+      "department": "State Civil Services & Teaching, Bihar",
+      "site": "bpsc.bih.nic.in",
+      "url": "https://www.bpsc.bih.nic.in",
+      "applyUrl": "https://onlinebpsc.bihar.gov.in",
+      "postType": "government",
+      "enabled": true
+    },
+    {
+      "id": "rpsc",
+      "state": "Rajasthan",
+      "organisation": "Rajasthan Public Service Commission (RPSC)",
+      "department": "Rajasthan State Services",
+      "site": "rpsc.rajasthan.gov.in",
+      "url": "https://rpsc.rajasthan.gov.in/advertisements",
+      "applyUrl": "https://sso.rajasthan.gov.in",
+      "postType": "government",
+      "enabled": false
+    },
+    {
+      "id": "mppsc",
+      "state": "Madhya Pradesh",
+      "organisation": "Madhya Pradesh Public Service Commission (MPPSC)",
+      "department": "MP State Services",
+      "site": "mppsc.mp.gov.in",
+      "url": "https://mppsc.mp.gov.in/Advertisement",
+      "applyUrl": "https://mppsc.mp.gov.in",
+      "postType": "government",
+      "enabled": false
+    },
+    {
+      "id": "mpsc",
+      "state": "Maharashtra",
+      "organisation": "Maharashtra Public Service Commission (MPSC)",
+      "department": "Maharashtra State Services",
+      "site": "mpsc.gov.in",
+      "url": "https://mpsc.gov.in/adv_notification/8",
+      "applyUrl": "https://mpsconline.gov.in",
+      "postType": "government",
+      "enabled": false
+    },
+    {
+      "id": "dsssb",
+      "state": "Delhi",
+      "organisation": "Delhi Subordinate Services Selection Board (DSSSB)",
+      "department": "GNCT Delhi Departments & Directorate of Education",
+      "site": "dsssb.delhi.gov.in",
+      "url": "https://dsssb.delhi.gov.in/current-vacancies",
+      "applyUrl": "https://dsssbonline.nic.in",
+      "postType": "government",
+      "enabled": false
+    },
+    {
+      "id": "tnpsc",
+      "state": "Tamil Nadu",
+      "organisation": "Tamil Nadu Public Service Commission (TNPSC)",
+      "department": "Tamil Nadu State Services",
+      "site": "tnpsc.gov.in",
+      "url": "https://www.tnpsc.gov.in/English/Notification.aspx",
+      "applyUrl": "https://apply.tnpscexams.in",
+      "postType": "government",
+      "enabled": false
+    },
+    {
+      "id": "kpsc_ka",
+      "state": "Karnataka",
+      "organisation": "Karnataka Public Service Commission (KPSC)",
+      "department": "Karnataka State Services",
+      "site": "kpsc.kar.nic.in",
+      "url": "https://kpsc.kar.nic.in",
+      "applyUrl": "https://kpsc.kar.nic.in",
+      "postType": "government",
+      "enabled": false
+    }
+  ]
+}
