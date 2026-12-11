@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://vivek-kr-yadav01.github.io/YojnaMitra/data/jobs.schema.json",
+  "title": "YojanaMitra Job Notification",
+  "type": "object",
+  "required": [
+    "id",
+    "title",
+    "organisation",
+    "department",
+    "source_site",
+    "source_type",
+    "post_type",
+    "level",
+    "job_location_states",
+    "application_mode",
+    "application_fee",
+    "salary_or_pay_level",
+    "official_notification_url",
+    "official_apply_url",
+    "source_page_url",
+    "last_verified_at",
+    "status",
+    "eligibility"
+  ],
+  "properties": {
+    "id": { "type": "string", "minLength": 2 },
+    "notification_number": { "type": ["string", "null"] },
+    "title": {
+      "type": "object",
+      "required": ["en"],
+      "properties": {
+        "en": { "type": "string", "minLength": 3 },
+        "hi": { "type": ["string", "null"] }
+      }
+    },
+    "organisation": { "type": "string", "minLength": 2 },
+    "department": { "type": "string" },
+    "source_site": { "type": "string", "minLength": 3 },
+    "source_type": { "type": "string", "enum": ["official", "aggregator"] },
+    "post_type": {
+      "type": "string",
+      "enum": [
+        "government",
+        "private",
+        "apprenticeship",
+        "internship",
+        "defence",
+        "teaching",
+        "bank",
+        "railway",
+        "police",
+        "other"
+      ]
+    },
+    "level": { "type": "string", "enum": ["central", "state", "private"] },
+    "vacancies": { "type": ["integer", "null"], "minimum": 0 },
+    "vacancies_text": { "type": ["string", "null"] },
+    "job_location_states": {
+      "type": "array",
+      "minItems": 1,
+      "items": { "type": "string" }
+    },
+    "notification_date": { "type": ["string", "null"] },
+    "application_start": { "type": ["string", "null"] },
+    "last_date": { "type": ["string", "null"] },
+    "exam_date": { "type": ["string", "null"] },
+    "application_mode": { "type": "string", "enum": ["online", "offline", "both"] },
+    "application_fee": {
+      "type": "object",
+      "properties": {
+        "general": { "type": ["number", "null"] },
+        "ews": { "type": ["number", "null"] },
+        "obc": { "type": ["number", "null"] },
+        "sc": { "type": ["number", "null"] },
+        "st": { "type": ["number", "null"] },
+        "pwd": { "type": ["number", "null"] },
+        "female": { "type": ["number", "null"] },
+        "ex_serviceman": { "type": ["number", "null"] },
+        "note_en": { "type": ["string", "null"] },
+        "note_hi": { "type": ["string", "null"] }
+      }
+    },
+    "salary_or_pay_level": {
+      "type": "object",
+      "required": ["text_en"],
+      "properties": {
+        "text_en": { "type": "string" },
+        "text_hi": { "type": ["string", "null"] },
+        "min_monthly_inr": { "type": ["number", "null"] },
+        "max_monthly_inr": { "type": ["number", "null"] }
+      }
+    },
+    "official_notification_url": { "type": "string", "pattern": "^https://" },
+    "official_apply_url": { "type": "string", "pattern": "^https://" },
+    "source_page_url": { "type": "string", "pattern": "^https://" },
+    "last_verified_at": { "type": "string" },
+    "status": { "type": "string", "enum": ["open", "closing_soon", "expired", "upcoming"] },
+    "helpline": {
+      "type": ["object", "null"],
+      "properties": {
+        "phone": { "type": ["string", "null"] },
+        "email": { "type": ["string", "null"] }
+      }
+    },
+    "apply_steps": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["step", "en"],
+        "properties": {
+          "step": { "type": "integer" },
+          "en": { "type": "string" },
+          "hi": { "type": ["string", "null"] }
+        }
+      }
+    },
+    "eligibility": {
+      "type": "object",
+      "required": ["eligibility_confidence"],
+      "properties": {
+        "age": {
+          "type": "object",
+          "properties": {
+            "min_age": { "type": ["number", "null"] },
+            "max_age": { "type": ["number", "null"] },
+            "age_as_on_date": { "type": ["string", "null"] },
+            "relaxations": {
+              "type": "object",
+              "properties": {
+                "obc_ncl": { "type": "number" },
+                "sc": { "type": "number" },
+                "st": { "type": "number" },
+                "ews": { "type": "number" },
+                "pwd": { "type": "object" },
+                "ex_serviceman": { "type": "number" },
+                "widow_divorced_women": { "type": "number" },
+                "domicile_state_relaxation": { "type": ["object", "null"] }
+              }
+            }
+          }
+        },
+        "qualification": {
+          "type": "object",
+          "properties": {
+            "minimum_level": {
+              "type": ["string", "null"],
+              "enum": ["8th", "10th", "12th", "iti", "diploma", "graduate", "post_graduate", "phd", null]
+            },
+            "allowed_streams": { "type": "array", "items": { "type": "string" } },
+            "minimum_percentage": { "type": ["number", "null"] },
+            "cgpa_conversion_formula": { "type": ["object", "null"] },
+            "required_certifications": { "type": "array", "items": { "type": "string" } },
+            "final_year_allowed": { "type": "boolean" }
+          }
+        },
+        "gender": { "type": "string", "enum": ["any", "male", "female", "transgender"] },
+        "marital_status_allowed": { "type": "array", "items": { "type": "string" } },
+        "nationality_allowed": { "type": "array", "items": { "type": "string" } },
+        "category_reservation": { "type": ["object", "null"] },
+        "domicile_state_required": { "type": ["string", "null"] },
+        "domicile_required_for_category_relaxation": { "type": "boolean" },
+        "area_type_required": { "type": ["string", "null"], "enum": ["urban", "rural", null] },
+        "physical_standards": { "type": ["object", "null"] },
+        "attempts_limit": { "type": ["object", "null"] },
+        "languages_required": { "type": "array", "items": { "type": "string" } },
+        "local_language_required": { "type": "boolean" },
+        "other_conditions": { "type": "object" },
+        "documents_required": { "type": "array", "items": { "type": "string" } },
+        "eligibility_confidence": { "type": "string", "enum": ["structured", "needs_manual_review"] }
+      }
+    }
+  }
+}

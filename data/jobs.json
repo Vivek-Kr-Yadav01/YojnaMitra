@@ -1,0 +1,1662 @@
+{
+  "generated_at": "2026-12-12T02:30:00+05:30",
+  "schema_version": "1.0",
+  "sources_checked": 22,
+  "total_jobs": 24,
+  "jobs": [
+    {
+      "id": "upsc_cse_2027",
+      "notification_number": "CSE-05/2027-EXAM",
+      "title": {
+        "en": "UPSC Civil Services Examination (IAS / IPS / IFS)",
+        "hi": "यूपीएससी सिविल सेवा परीक्षा (IAS / IPS / IFS)"
+      },
+      "organisation": "Union Public Service Commission (UPSC)",
+      "department": "Department of Personnel & Training",
+      "source_site": "upsc.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": 1056,
+      "vacancies_text": "1,056 (Approx.)",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-12-01",
+      "application_start": "2026-12-02",
+      "last_date": "2027-02-18",
+      "exam_date": "2027-05-23",
+      "application_mode": "online",
+      "application_fee": {
+        "general": 100,
+        "ews": 100,
+        "obc": 100,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0,
+        "female": 0,
+        "ex_serviceman": 100,
+        "note_en": "Fee ₹100 for Gen/EWS/OBC male; ₹0 for Female, SC, ST, and PwBD.",
+        "note_hi": "सामान्य/EWS/OBC पुरुष के लिए ₹100; महिला, SC, ST और दिव्यांग हेतु ₹0।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "Pay Level 10–18 (₹56,100 – ₹2,50,000 + allowances)",
+        "text_hi": "पे लेवल 10–18 (₹56,100 – ₹2,50,000 + भत्ते)",
+        "min_monthly_inr": 85000,
+        "max_monthly_inr": 250000
+      },
+      "official_notification_url": "https://upsc.gov.in/examinations",
+      "official_apply_url": "https://upsconline.nic.in",
+      "source_page_url": "https://upsc.gov.in/examinations",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "helpline": { "phone": "011-23385271", "email": "feedback-upsc@gov.in" },
+      "apply_steps": [
+        { "step": 1, "en": "Complete One Time Registration (OTR) at upsconline.nic.in.", "hi": "upsconline.nic.in पर वन-टाइम रजिस्ट्रेशन (OTR) पूरा करें।" },
+        { "step": 2, "en": "Fill Part-I & Part-II Civil Services Prelims application form.", "hi": "सिविल सेवा प्रारंभिक परीक्षा फॉर्म भाग-1 व भाग-2 भरें।" },
+        { "step": 3, "en": "Pay ₹100 fee (if applicable) and download confirmation slip.", "hi": "शुल्क (यदि लागू हो) जमा कर रसीद डाउनलोड करें।" }
+      ],
+      "eligibility": {
+        "age": {
+          "min_age": 21,
+          "max_age": 32,
+          "age_as_on_date": "2027-08-01",
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": { "default": 10 },
+            "ex_serviceman": 5,
+            "widow_divorced_women": 0
+          }
+        },
+        "qualification": {
+          "minimum_level": "graduate",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": true
+        },
+        "gender": "any",
+        "marital_status_allowed": [],
+        "nationality_allowed": ["indian"],
+        "category_reservation": null,
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "area_type_required": null,
+        "physical_standards": null,
+        "attempts_limit": {
+          "exam_name": "UPSC CSE",
+          "general": 6,
+          "ews": 6,
+          "obc": 9,
+          "sc": null,
+          "st": null,
+          "pwd_general": 9
+        },
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Final-year degree candidates can appear in Prelims if proof of passing is submitted before Mains.",
+          "hi": "अंतिम वर्ष के छात्र प्रारंभिक परीक्षा दे सकते हैं बशर्ते मुख्य परीक्षा से पहले डिग्री उत्तीर्ण प्रमाण दें।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste", "doc_udid"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "ssc_cgl_2026",
+      "notification_number": "SSC-CGL-2026",
+      "title": {
+        "en": "SSC Combined Graduate Level (CGL) Group B & C",
+        "hi": "SSC संयुक्त स्नातक स्तरीय (CGL) ग्रुप B व C भर्ती"
+      },
+      "organisation": "Staff Selection Commission (SSC)",
+      "department": "Central Ministries / Income Tax / CBI / MEA",
+      "source_site": "ssc.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": 17727,
+      "vacancies_text": "17,727",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-11-20",
+      "application_start": "2026-11-21",
+      "last_date": "2026-12-18",
+      "exam_date": "2027-02-10",
+      "application_mode": "online",
+      "application_fee": {
+        "general": 100,
+        "ews": 100,
+        "obc": 100,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0,
+        "female": 0,
+        "ex_serviceman": 0,
+        "note_en": "₹100 for Gen/OBC/EWS male; free for Women, SC, ST, PwD & ESM.",
+        "note_hi": "सामान्य/OBC/EWS पुरुष ₹100; महिला, SC, ST, दिव्यांग व पूर्व सैनिक निःशुल्क।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "Pay Level 4–8 (₹45,000 – ₹85,000 / month gross)",
+        "text_hi": "पे लेवल 4–8 (₹45,000 – ₹85,000 / माह सकल)",
+        "min_monthly_inr": 45000,
+        "max_monthly_inr": 85000
+      },
+      "official_notification_url": "https://ssc.gov.in",
+      "official_apply_url": "https://ssc.gov.in",
+      "source_page_url": "https://ssc.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "closing_soon",
+      "helpline": { "phone": "011-24363343", "email": null },
+      "apply_steps": [
+        { "step": 1, "en": "Create or log in with SSC OTR at ssc.gov.in.", "hi": "ssc.gov.in पर SSC OTR से लॉगिन करें।" },
+        { "step": 2, "en": "Capture live webcam photo and upload signature.", "hi": "लाइव वेबकैम फोटो और हस्ताक्षर अपलोड करें।" },
+        { "step": 3, "en": "Select exam cities and submit fee.", "hi": "परीक्षा शहर चुनें और शुल्क जमा करें।" }
+      ],
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 32,
+          "age_as_on_date": "2027-01-01",
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": { "default": 10 },
+            "ex_serviceman": 3,
+            "widow_divorced_women": 3
+          }
+        },
+        "qualification": {
+          "minimum_level": "graduate",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "marital_status_allowed": [],
+        "nationality_allowed": ["indian"],
+        "category_reservation": null,
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "area_type_required": null,
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Post-wise upper age varies between 27, 30, and 32 years; check post table in notification.",
+          "hi": "पद के अनुसार अधिकतम आयु 27, 30 या 32 वर्ष है; अधिसूचना तालिका देखें।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "ssc_chsl_2026",
+      "notification_number": "SSC-CHSL-10+2-2026",
+      "title": {
+        "en": "SSC CHSL (LDC / JSA / Data Entry Operator)",
+        "hi": "SSC CHSL (12वीं पास क्लर्क / DEO भर्ती)"
+      },
+      "organisation": "Staff Selection Commission (SSC)",
+      "department": "Central Secretariat & Ministries",
+      "source_site": "ssc.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": 3712,
+      "vacancies_text": "3,712",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-11-28",
+      "application_start": "2026-11-28",
+      "last_date": "2027-01-05",
+      "exam_date": "2027-03-15",
+      "application_mode": "online",
+      "application_fee": {
+        "general": 100,
+        "ews": 100,
+        "obc": 100,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0,
+        "female": 0,
+        "ex_serviceman": 0
+      },
+      "salary_or_pay_level": {
+        "text_en": "Pay Level 2–5 (₹30,000 – ₹55,000 / month)",
+        "text_hi": "पे लेवल 2–5 (₹30,000 – ₹55,000 / माह)",
+        "min_monthly_inr": 30000,
+        "max_monthly_inr": 55000
+      },
+      "official_notification_url": "https://ssc.gov.in",
+      "official_apply_url": "https://ssc.gov.in",
+      "source_page_url": "https://ssc.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 27,
+          "age_as_on_date": "2027-01-01",
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": { "default": 10 },
+            "ex_serviceman": 3,
+            "widow_divorced_women": 8
+          }
+        },
+        "qualification": {
+          "minimum_level": "12th",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "marital_status_allowed": [],
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Skill / typing test required after Tier-II (35 wpm English or 30 wpm Hindi).",
+          "hi": "टियर-II के बाद टाइपिंग टेस्ट (अंग्रेज़ी 35 wpm या हिन्दी 30 wpm) आवश्यक।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "ibps_po_2026",
+      "notification_number": "CRP-PO/MT-XVI",
+      "title": {
+        "en": "IBPS PO / Management Trainee (11 Public Sector Banks)",
+        "hi": "IBPS PO / मैनेजमेंट ट्रेनी (11 सरकारी बैंक)"
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": 4455,
+      "vacancies_text": "4,455",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-11-25",
+      "application_start": "2026-11-26",
+      "last_date": "2026-12-27",
+      "exam_date": "2027-02-08",
+      "application_mode": "online",
+      "application_fee": {
+        "general": 850,
+        "ews": 850,
+        "obc": 850,
+        "sc": 175,
+        "st": 175,
+        "pwd": 175,
+        "female": 850,
+        "ex_serviceman": 850,
+        "note_en": "₹850 for Gen/EWS/OBC; ₹175 for SC/ST/PwBD.",
+        "note_hi": "सामान्य/EWS/OBC ₹850; SC/ST/दिव्यांग ₹175।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "₹65,000 – ₹72,000 / month + Bank Leased Accommodation",
+        "text_hi": "₹65,000 – ₹72,000 / माह + बैंक आवास भत्ता",
+        "min_monthly_inr": 65000,
+        "max_monthly_inr": 72000
+      },
+      "official_notification_url": "https://www.ibps.in",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 20,
+          "max_age": 30,
+          "age_as_on_date": "2026-12-01",
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": { "default": 10 },
+            "ex_serviceman": 5,
+            "widow_divorced_women": 0
+          }
+        },
+        "qualification": {
+          "minimum_level": "graduate",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "marital_status_allowed": [],
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Degree result must be declared on or before closing date.",
+          "hi": "आवेदन की अंतिम तिथि तक स्नातक परीक्षा परिणाम घोषित होना आवश्यक है।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "sbi_clerk_2026",
+      "notification_number": "CRPD/CR/2026-27/18",
+      "title": {
+        "en": "SBI Junior Associate (Customer Support & Sales / Clerk)",
+        "hi": "भारतीय स्टेट बैंक (SBI) क्लर्क / जूनियर एसोसिएट भर्ती"
+      },
+      "organisation": "State Bank of India (SBI)",
+      "department": "Central Recruitment & Promotion Dept.",
+      "source_site": "sbi.co.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": 13735,
+      "vacancies_text": "13,735",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-12-05",
+      "application_start": "2026-12-06",
+      "last_date": "2027-01-07",
+      "exam_date": "2027-02-22",
+      "application_mode": "online",
+      "application_fee": {
+        "general": 750,
+        "ews": 750,
+        "obc": 750,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0,
+        "female": 750,
+        "ex_serviceman": 0
+      },
+      "salary_or_pay_level": {
+        "text_en": "₹46,000 / month starting gross (Metro)",
+        "text_hi": "₹46,000 / माह प्रारंभिक सकल वेतन",
+        "min_monthly_inr": 42000,
+        "max_monthly_inr": 48000
+      },
+      "official_notification_url": "https://sbi.co.in/web/careers",
+      "official_apply_url": "https://sbi.co.in/web/careers",
+      "source_page_url": "https://sbi.co.in/web/careers",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 20,
+          "max_age": 28,
+          "age_as_on_date": "2026-04-01",
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": { "default": 10 },
+            "ex_serviceman": 3,
+            "widow_divorced_women": 7
+          }
+        },
+        "qualification": {
+          "minimum_level": "graduate",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": true
+        },
+        "gender": "any",
+        "marital_status_allowed": [],
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": true,
+        "other_conditions": {
+          "en": "Candidate must be able to read, write, and understand the specified local language of the applied state.",
+          "hi": "जिस राज्य के लिए आवेदन करें, उसकी स्थानीय भाषा पढ़ना, लिखना व समझना आवश्यक है।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "rbi_grade_b_2026",
+      "notification_number": "RBI/2026-27/GR-B",
+      "title": {
+        "en": "RBI Officer Grade 'B' (General / DEPR / DSIM)",
+        "hi": "भारतीय रिज़र्व बैंक (RBI) ग्रेड 'B' अधिकारी भर्ती"
+      },
+      "organisation": "Reserve Bank of India (RBI)",
+      "department": "RBI Services Board",
+      "source_site": "rbi.org.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": 120,
+      "vacancies_text": "120",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-12-03",
+      "application_start": "2026-12-04",
+      "last_date": "2027-01-12",
+      "exam_date": "2027-03-08",
+      "application_mode": "online",
+      "application_fee": {
+        "general": 850,
+        "ews": 850,
+        "obc": 850,
+        "sc": 100,
+        "st": 100,
+        "pwd": 100
+      },
+      "salary_or_pay_level": {
+        "text_en": "₹1,50,000 / month gross (incl. allowances)",
+        "text_hi": "₹1,50,000 / माह सकल वेतन (भत्तों सहित)",
+        "min_monthly_inr": 140000,
+        "max_monthly_inr": 160000
+      },
+      "official_notification_url": "https://opportunities.rbi.org.in",
+      "official_apply_url": "https://opportunities.rbi.org.in",
+      "source_page_url": "https://opportunities.rbi.org.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 21,
+          "max_age": 30,
+          "age_as_on_date": "2027-01-01",
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": { "default": 10 },
+            "ex_serviceman": 5,
+            "widow_divorced_women": 0
+          }
+        },
+        "qualification": {
+          "minimum_level": "graduate",
+          "allowed_streams": [],
+          "minimum_percentage": 60,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "marital_status_allowed": [],
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "physical_standards": null,
+        "attempts_limit": {
+          "exam_name": "RBI Grade B",
+          "general": 6,
+          "ews": 6,
+          "obc": null,
+          "sc": null,
+          "st": null
+        },
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Minimum 60% in Graduation (50% for SC/ST/PwBD). Convert CGPA strictly per university formula.",
+          "hi": "स्नातक में न्यूनतम 60% अंक (SC/ST/दिव्यांग हेतु 50%) आवश्यक; CGPA विश्वविद्यालय नियम से बदलें।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "nabard_grade_a_2026",
+      "notification_number": "NABARD-RDBS-2026",
+      "title": {
+        "en": "NABARD Assistant Manager Grade 'A' (RDBS)",
+        "hi": "नाबार्ड (NABARD) असिस्टेंट मैनेजर ग्रेड 'A' भर्ती"
+      },
+      "organisation": "National Bank for Agriculture and Rural Development (NABARD)",
+      "department": "Rural Development Banking Service",
+      "source_site": "nabard.org",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": 102,
+      "vacancies_text": "102",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-12-02",
+      "application_start": "2026-12-03",
+      "last_date": "2027-01-04",
+      "exam_date": "2027-02-14",
+      "application_mode": "online",
+      "application_fee": { "general": 800, "ews": 800, "obc": 800, "sc": 150, "st": 150, "pwd": 150 },
+      "salary_or_pay_level": {
+        "text_en": "₹1,00,000 / month gross emoluments",
+        "text_hi": "₹1,00,000 / माह कुल वेतन",
+        "min_monthly_inr": 95000,
+        "max_monthly_inr": 105000
+      },
+      "official_notification_url": "https://www.nabard.org/careers-notices1.aspx?cid=693&id=26",
+      "official_apply_url": "https://www.nabard.org",
+      "source_page_url": "https://www.nabard.org",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 21,
+          "max_age": 30,
+          "age_as_on_date": "2027-01-01",
+          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "ews": 0, "pwd": { "default": 10 }, "ex_serviceman": 5 }
+        },
+        "qualification": {
+          "minimum_level": "graduate",
+          "allowed_streams": [],
+          "minimum_percentage": 60,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Bachelor's degree with minimum 60% marks (55% for SC/ST/PwBD).",
+          "hi": "स्नातक में न्यूनतम 60% अंक (SC/ST/दिव्यांग हेतु 55%)।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "rrb_ntpc_2026",
+      "notification_number": "CEN-05/2026-NTPC",
+      "title": {
+        "en": "RRB NTPC (Station Master, Goods Manager & Ticket Clerk)",
+        "hi": "रेलवे RRB NTPC (स्टेशन मास्टर व क्लर्क भर्ती)"
+      },
+      "organisation": "Railway Recruitment Boards (Indian Railways)",
+      "department": "Ministry of Railways",
+      "source_site": "rrbapply.gov.in",
+      "source_type": "official",
+      "post_type": "railway",
+      "level": "central",
+      "vacancies": 11558,
+      "vacancies_text": "11,558",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-11-18",
+      "application_start": "2026-11-19",
+      "last_date": "2026-12-16",
+      "exam_date": "2027-02-20",
+      "application_mode": "online",
+      "application_fee": {
+        "general": 500,
+        "ews": 250,
+        "obc": 500,
+        "sc": 250,
+        "st": 250,
+        "pwd": 250,
+        "female": 250,
+        "ex_serviceman": 250,
+        "note_en": "₹400 refunded for Gen/OBC and ₹250 full refund for SC/ST/EBC/Female after CBT-1.",
+        "note_hi": "CBT-1 में उपस्थित होने पर सामान्य/OBC को ₹400 व SC/ST/EBC/महिला को ₹250 रिफंड।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "₹32,000 – ₹60,000 / month (Pay Level 2–6)",
+        "text_hi": "₹32,000 – ₹60,000 / माह (लेवल 2–6)",
+        "min_monthly_inr": 32000,
+        "max_monthly_inr": 60000
+      },
+      "official_notification_url": "https://www.rrbapply.gov.in",
+      "official_apply_url": "https://www.rrbapply.gov.in",
+      "source_page_url": "https://www.rrbapply.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "closing_soon",
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 33,
+          "age_as_on_date": "2027-01-01",
+          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "ews": 0, "pwd": { "default": 10 }, "ex_serviceman": 3, "widow_divorced_women": 5 }
+        },
+        "qualification": {
+          "minimum_level": "12th",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "12th pass posts age 18–30; Graduate level posts (Station Master, Goods Manager) age 18–33.",
+          "hi": "12वीं स्तर पदों हेतु आयु 18–30 वर्ष; स्नातक स्तर पदों हेतु 18–33 वर्ष।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "rrb_alp_iti_2026",
+      "notification_number": "CEN-01/2026-ALP",
+      "title": {
+        "en": "Indian Railways Assistant Loco Pilot (ALP) & Technician",
+        "hi": "भारतीय रेलवे असिस्टेंट लोको पायलट (ALP) भर्ती"
+      },
+      "organisation": "Indian Railways (RRB)",
+      "department": "Ministry of Railways",
+      "source_site": "indianrailways.gov.in",
+      "source_type": "official",
+      "post_type": "railway",
+      "level": "central",
+      "vacancies": 9970,
+      "vacancies_text": "9,970",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-12-01",
+      "application_start": "2026-12-02",
+      "last_date": "2027-01-15",
+      "application_mode": "online",
+      "application_fee": { "general": 500, "ews": 250, "obc": 500, "sc": 250, "st": 250, "pwd": 250, "female": 250 },
+      "salary_or_pay_level": {
+        "text_en": "Pay Level 2 (₹35,000 – ₹50,000 / month incl. running allowance)",
+        "text_hi": "पे लेवल 2 (₹35,000 – ₹50,000 / माह रनिंग भत्ते सहित)",
+        "min_monthly_inr": 35000,
+        "max_monthly_inr": 50000
+      },
+      "official_notification_url": "https://www.rrbapply.gov.in",
+      "official_apply_url": "https://www.rrbapply.gov.in",
+      "source_page_url": "https://indianrailways.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 30,
+          "age_as_on_date": "2027-07-01",
+          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "ews": 0, "pwd": { "default": 0 }, "ex_serviceman": 3 }
+        },
+        "qualification": {
+          "minimum_level": "iti",
+          "allowed_streams": ["iti", "diploma", "engineering", "fitter", "electrician", "mechanical", "electronics"],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "physical_standards": {
+          "vision_required": "6/6 without glasses (A-1 medical standard)",
+          "medical_standard_required": true
+        },
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Matriculation + ITI in relevant trade OR 3-year Diploma / Degree in Engineering; A-1 vision standard required.",
+          "hi": "10वीं + संबंधित ट्रेड में ITI या इंजीनियरिंग डिप्लोमा/डिग्री; बिना चश्मे 6/6 दृष्टि आवश्यक।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "india_post_gds_2026",
+      "notification_number": "GDS-17/2026-DOP",
+      "title": {
+        "en": "India Post Gramin Dak Sevak (GDS / BPM / ABPM)",
+        "hi": "भारतीय डाक ग्रामीण डाक सेवक (GDS) भर्ती"
+      },
+      "organisation": "Department of Posts (India Post)",
+      "department": "Ministry of Communications",
+      "source_site": "indiapost.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": 21413,
+      "vacancies_text": "21,413",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-12-04",
+      "application_start": "2026-12-05",
+      "last_date": "2027-01-10",
+      "application_mode": "online",
+      "application_fee": { "general": 100, "ews": 100, "obc": 100, "sc": 0, "st": 0, "pwd": 0, "female": 0 },
+      "salary_or_pay_level": {
+        "text_en": "₹10,000 – ₹29,380 / month TRCA slab",
+        "text_hi": "₹10,000 – ₹29,380 / माह वेतन",
+        "min_monthly_inr": 10000,
+        "max_monthly_inr": 29380
+      },
+      "official_notification_url": "https://indiapostgdsonline.gov.in",
+      "official_apply_url": "https://indiapostgdsonline.gov.in",
+      "source_page_url": "https://www.indiapost.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 40,
+          "age_as_on_date": "2027-01-10",
+          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "ews": 0, "pwd": { "default": 10 } }
+        },
+        "qualification": {
+          "minimum_level": "10th",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": true,
+        "other_conditions": {
+          "en": "Merit-based selection on 10th marks (no written exam); local language studied up to 10th + cycling/computer knowledge.",
+          "hi": "10वीं अंकों की मेरिट से चयन (कोई परीक्षा नहीं); 10वीं तक स्थानीय भाषा व साइकिल चलाना आवश्यक।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "army_agniveer_gd_2026",
+      "notification_number": "AGNIVEER-CEE-2026-ARMY",
+      "title": {
+        "en": "Indian Army Agniveer (General Duty / Technical / Clerk)",
+        "hi": "भारतीय सेना अग्निवीर (GD / टेक्निकल / क्लर्क भर्ती)"
+      },
+      "organisation": "Indian Army",
+      "department": "Ministry of Defence",
+      "source_site": "joinindianarmy.nic.in",
+      "source_type": "official",
+      "post_type": "defence",
+      "level": "central",
+      "vacancies": 25000,
+      "vacancies_text": "25,000+ (All India AROs)",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-11-30",
+      "application_start": "2026-12-01",
+      "last_date": "2027-01-20",
+      "application_mode": "online",
+      "application_fee": { "general": 250, "ews": 250, "obc": 250, "sc": 250, "st": 250 },
+      "salary_or_pay_level": {
+        "text_en": "₹30,000 – ₹40,000 / month + ₹10.04 Lakh Seva Nidhi after 4 yrs",
+        "text_hi": "₹30,000 – ₹40,000 / माह + 4 वर्ष बाद ₹10.04 लाख सेवा निधि",
+        "min_monthly_inr": 30000,
+        "max_monthly_inr": 40000
+      },
+      "official_notification_url": "https://joinindianarmy.nic.in",
+      "official_apply_url": "https://joinindianarmy.nic.in",
+      "source_page_url": "https://joinindianarmy.nic.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 17.5,
+          "max_age": 21,
+          "age_as_on_date": "2027-04-01",
+          "relaxations": { "obc_ncl": 0, "sc": 0, "st": 0, "ews": 0, "pwd": { "default": 0 } }
+        },
+        "qualification": {
+          "minimum_level": "10th",
+          "allowed_streams": [],
+          "minimum_percentage": 45,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "marital_status_allowed": ["unmarried"],
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "physical_standards": {
+          "min_height_cm_male": 169,
+          "min_height_cm_female": 162,
+          "min_weight_kg_male": 50,
+          "min_chest_normal_cm_male": 77,
+          "min_chest_expanded_cm_male": 82,
+          "vision_required": "6/6",
+          "medical_standard_required": true
+        },
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Unmarried Indian citizens; minimum 45% aggregate in 10th (33% per subject). Regional height relaxations apply.",
+          "hi": "अविवाहित भारतीय नागरिक; 10वीं में न्यूनतम 45% अंक व शारीरिक मानक आवश्यक।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_domicile"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "navy_ssr_2026",
+      "notification_number": "AGNIVEER-SSR-01/2027",
+      "title": {
+        "en": "Indian Navy Agniveer (SSR — Senior Secondary Recruit)",
+        "hi": "भारतीय नौसेना अग्निवीर (SSR) भर्ती"
+      },
+      "organisation": "Indian Navy",
+      "department": "Ministry of Defence",
+      "source_site": "joinindiannavy.gov.in",
+      "source_type": "official",
+      "post_type": "defence",
+      "level": "central",
+      "vacancies": 3000,
+      "vacancies_text": "3,000+",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-12-06",
+      "application_start": "2026-12-08",
+      "last_date": "2027-01-14",
+      "application_mode": "online",
+      "application_fee": { "general": 550, "ews": 550, "obc": 550, "sc": 550, "st": 550 },
+      "salary_or_pay_level": {
+        "text_en": "₹30,000 – ₹40,000 / month + Seva Nidhi package",
+        "text_hi": "₹30,000 – ₹40,000 / माह + सेवा निधि पैकेज",
+        "min_monthly_inr": 30000,
+        "max_monthly_inr": 40000
+      },
+      "official_notification_url": "https://www.joinindiannavy.gov.in",
+      "official_apply_url": "https://agniveernavy.cdac.in",
+      "source_page_url": "https://www.joinindiannavy.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": { "min_age": 17.5, "max_age": 21, "age_as_on_date": "2027-05-01", "relaxations": {} },
+        "qualification": {
+          "minimum_level": "12th",
+          "allowed_streams": ["science", "pcm", "engineering"],
+          "minimum_percentage": 50,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "marital_status_allowed": ["unmarried"],
+        "nationality_allowed": ["indian"],
+        "physical_standards": {
+          "min_height_cm_male": 157,
+          "min_height_cm_female": 152,
+          "min_chest_expanded_cm_male": 5,
+          "medical_standard_required": true
+        },
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "10+2 passed with Maths & Physics and one of Chemistry/Biology/Computer Science.",
+          "hi": "गणित और भौतिकी के साथ 12वीं विज्ञान उत्तीर्ण।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_domicile"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "iaf_agniveervayu_2026",
+      "notification_number": "IAF-INTAKE-01/2027",
+      "title": {
+        "en": "Indian Air Force Agniveer Vayu (Intake 01/2027)",
+        "hi": "भारतीय वायुसेना अग्निवीर वायु भर्ती (01/2027)"
+      },
+      "organisation": "Indian Air Force (CASB)",
+      "department": "Ministry of Defence",
+      "source_site": "agnipathvayu.cdac.in",
+      "source_type": "official",
+      "post_type": "defence",
+      "level": "central",
+      "vacancies": 3500,
+      "vacancies_text": "3,500 (Approx.)",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-12-01",
+      "application_start": "2026-12-03",
+      "last_date": "2027-01-18",
+      "application_mode": "online",
+      "application_fee": { "general": 550, "ews": 550, "obc": 550, "sc": 550, "st": 550 },
+      "salary_or_pay_level": {
+        "text_en": "₹30,000 – ₹40,000 / month + Seva Nidhi",
+        "text_hi": "₹30,000 – ₹40,000 / माह + सेवा निधि",
+        "min_monthly_inr": 30000,
+        "max_monthly_inr": 40000
+      },
+      "official_notification_url": "https://agnipathvayu.cdac.in",
+      "official_apply_url": "https://agnipathvayu.cdac.in",
+      "source_page_url": "https://agnipathvayu.cdac.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": { "min_age": 17.5, "max_age": 21, "age_as_on_date": "2027-01-01", "relaxations": {} },
+        "qualification": {
+          "minimum_level": "12th",
+          "allowed_streams": [],
+          "minimum_percentage": 50,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "marital_status_allowed": ["unmarried"],
+        "nationality_allowed": ["indian"],
+        "physical_standards": {
+          "min_height_cm_male": 152.5,
+          "min_height_cm_female": 152,
+          "vision_required": "6/6",
+          "medical_standard_required": true
+        },
+        "attempts_limit": null,
+        "languages_required": ["english"],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "10+2 with 50% aggregate and 50% in English (or 3-year Engineering Diploma / 2-year Vocational).",
+          "hi": "12वीं में कुल 50% व अंग्रेज़ी में 50% अंक (या 3-वर्षीय इंजीनियरिंग डिप्लोमा)।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "drdo_ceptam_tech_2026",
+      "notification_number": "CEPTAM-11/DRTC",
+      "title": {
+        "en": "DRDO CEPTAM Senior Technical Assistant (STA-B) & Technician-A",
+        "hi": "DRDO CEPTAM सीनियर टेक्निकल असिस्टेंट व टेक्नीशियन भर्ती"
+      },
+      "organisation": "Defence Research and Development Organisation (DRDO)",
+      "department": "Ministry of Defence",
+      "source_site": "drdo.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": 1901,
+      "vacancies_text": "1,901",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-11-29",
+      "application_start": "2026-12-01",
+      "last_date": "2027-01-09",
+      "application_mode": "online",
+      "application_fee": { "general": 100, "ews": 100, "obc": 100, "sc": 0, "st": 0, "pwd": 0, "female": 0, "ex_serviceman": 0 },
+      "salary_or_pay_level": {
+        "text_en": "Pay Level 2–6 (₹30,000 – ₹62,000 / month)",
+        "text_hi": "पे लेवल 2–6 (₹30,000 – ₹62,000 / माह)",
+        "min_monthly_inr": 30000,
+        "max_monthly_inr": 62000
+      },
+      "official_notification_url": "https://www.drdo.gov.in/drdo/careers",
+      "official_apply_url": "https://www.drdo.gov.in/drdo/careers",
+      "source_page_url": "https://www.drdo.gov.in/drdo/careers",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 28,
+          "age_as_on_date": "2027-01-09",
+          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "pwd": { "default": 10 }, "ex_serviceman": 3 }
+        },
+        "qualification": {
+          "minimum_level": "iti",
+          "allowed_streams": ["iti", "diploma", "science", "engineering", "vocational"],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "ITI for Technician-A; B.Sc or 3-year Engineering Diploma for STA-B.",
+          "hi": "टेक्नीशियन-A हेतु ITI; STA-B हेतु B.Sc या 3-वर्षीय इंजीनियरिंग डिप्लोमा।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "isro_scientist_sc_2026",
+      "notification_number": "ISRO:ICRB:02:2026",
+      "title": {
+        "en": "ISRO Scientist / Engineer 'SC' (CSE / ECE / Mechanical)",
+        "hi": "इसरो (ISRO) वैज्ञानिक / इंजीनियर 'SC' भर्ती"
+      },
+      "organisation": "Indian Space Research Organisation (ISRO)",
+      "department": "Department of Space",
+      "source_site": "isro.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": 303,
+      "vacancies_text": "303",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-12-03",
+      "application_start": "2026-12-04",
+      "last_date": "2027-01-16",
+      "application_mode": "online",
+      "application_fee": { "general": 250, "ews": 250, "obc": 250, "sc": 0, "st": 0, "pwd": 0, "female": 0 },
+      "salary_or_pay_level": {
+        "text_en": "Pay Level 10 (₹56,100 basic, ~₹95,000 / month gross)",
+        "text_hi": "पे लेवल 10 (~₹95,000 / माह सकल वेतन)",
+        "min_monthly_inr": 90000,
+        "max_monthly_inr": 100000
+      },
+      "official_notification_url": "https://www.isro.gov.in/Careers.html",
+      "official_apply_url": "https://www.isro.gov.in/Careers.html",
+      "source_page_url": "https://www.isro.gov.in/Careers.html",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 28,
+          "age_as_on_date": "2027-01-16",
+          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "pwd": { "default": 10 }, "ex_serviceman": 5 }
+        },
+        "qualification": {
+          "minimum_level": "graduate",
+          "allowed_streams": ["engineering", "b.tech", "b.e.", "cse", "ece", "mechanical"],
+          "minimum_percentage": 65,
+          "cgpa_conversion_formula": {
+            "multiplier": 10,
+            "offset": 0,
+            "label_en": "ISRO accepts CGPA >= 6.84/10 (equivalent to 65%)",
+            "label_hi": "ISRO में न्यूनतम CGPA 6.84/10 मान्य है"
+          },
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "BE/B.Tech in First Class with minimum 65% marks or CGPA 6.84/10.",
+          "hi": "BE/B.Tech में न्यूनतम 65% अंक या CGPA 6.84/10 आवश्यक।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "uppsc_pcs_2027",
+      "notification_number": "A-1/E-1/2027",
+      "title": {
+        "en": "UPPSC Combined State / Upper Subordinate Services (PCS)",
+        "hi": "UPPSC सम्मिलित राज्य / प्रवर अधीनस्थ सेवा (PCS) परीक्षा"
+      },
+      "organisation": "Uttar Pradesh Public Service Commission (UPPSC)",
+      "department": "Government of Uttar Pradesh",
+      "source_site": "uppsc.up.nic.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "state",
+      "vacancies": 220,
+      "vacancies_text": "220",
+      "job_location_states": ["Uttar Pradesh"],
+      "notification_date": "2026-12-01",
+      "application_start": "2026-12-02",
+      "last_date": "2027-01-19",
+      "application_mode": "online",
+      "application_fee": { "general": 125, "ews": 125, "obc": 125, "sc": 65, "st": 65, "pwd": 25, "ex_serviceman": 65 },
+      "salary_or_pay_level": {
+        "text_en": "Pay Level 10 (₹56,100 – ₹1,77,500)",
+        "text_hi": "पे लेवल 10 (₹56,100 – ₹1,77,500)",
+        "min_monthly_inr": 65000,
+        "max_monthly_inr": 177500
+      },
+      "official_notification_url": "https://uppsc.up.nic.in",
+      "official_apply_url": "https://uppsc.up.nic.in",
+      "source_page_url": "https://uppsc.up.nic.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 21,
+          "max_age": 40,
+          "age_as_on_date": "2027-07-01",
+          "relaxations": {
+            "obc_ncl": 5,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": { "default": 15 },
+            "ex_serviceman": 5
+          }
+        },
+        "qualification": {
+          "minimum_level": "graduate",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": true,
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Out-of-state candidates can apply under General category; UP domicile required for OBC/SC/ST/EWS reservation & age relaxation.",
+          "hi": "अन्य राज्यों के अभ्यर्थी सामान्य वर्ग में आवेदन कर सकते हैं; आरक्षण हेतु यूपी निवास आवश्यक।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_domicile", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "upsssc_lekhpal_2026",
+      "notification_number": "UPSSSC-09-Exam/2026",
+      "title": {
+        "en": "UPSSSC Rajasva Lekhpal & Junior Assistant Recruitment",
+        "hi": "UPSSSC राजस्व लेखपाल एवं कनिष्ठ सहायक भर्ती"
+      },
+      "organisation": "UP Subordinate Services Selection Commission (UPSSSC)",
+      "department": "Revenue Board, Govt. of Uttar Pradesh",
+      "source_site": "upsssc.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "state",
+      "vacancies": 4700,
+      "vacancies_text": "4,700",
+      "job_location_states": ["Uttar Pradesh"],
+      "notification_date": "2026-11-26",
+      "application_start": "2026-11-28",
+      "last_date": "2026-12-26",
+      "application_mode": "online",
+      "application_fee": { "general": 25, "ews": 25, "obc": 25, "sc": 25, "st": 25, "pwd": 25 },
+      "salary_or_pay_level": {
+        "text_en": "Pay Level 3 (₹21,700 – ₹69,100)",
+        "text_hi": "पे लेवल 3 (₹21,700 – ₹69,100)",
+        "min_monthly_inr": 28000,
+        "max_monthly_inr": 69100
+      },
+      "official_notification_url": "https://upsssc.gov.in",
+      "official_apply_url": "https://upsssc.gov.in",
+      "source_page_url": "https://upsssc.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 40,
+          "age_as_on_date": "2027-07-01",
+          "relaxations": { "obc_ncl": 5, "sc": 5, "st": 5, "pwd": { "default": 15 }, "ex_serviceman": 3 }
+        },
+        "qualification": {
+          "minimum_level": "12th",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": ["ccc"],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": "Uttar Pradesh",
+        "domicile_required_for_category_relaxation": true,
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": ["hindi"],
+        "local_language_required": true,
+        "other_conditions": {
+          "en": "Valid UPSSSC PET scorecard + 12th pass + NIELIT CCC computer certificate required.",
+          "hi": "UPSSSC PET स्कोरकार्ड + 12वीं पास + NIELIT CCC कंप्यूटर प्रमाण पत्र आवश्यक।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_domicile"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "up_police_constable_2026",
+      "notification_number": "PRPB-1-150/2026",
+      "title": {
+        "en": "UP Police Constable & PAC Civil Police Recruitment",
+        "hi": "उत्तर प्रदेश पुलिस कांस्टेबल एवं पीएसी भर्ती"
+      },
+      "organisation": "UP Police Recruitment & Promotion Board (UPPRPB)",
+      "department": "Home (Police) Dept, Govt. of Uttar Pradesh",
+      "source_site": "uppbpb.gov.in",
+      "source_type": "official",
+      "post_type": "police",
+      "level": "state",
+      "vacancies": 19220,
+      "vacancies_text": "19,220",
+      "job_location_states": ["Uttar Pradesh"],
+      "notification_date": "2026-12-01",
+      "application_start": "2026-12-02",
+      "last_date": "2027-01-11",
+      "application_mode": "online",
+      "application_fee": { "general": 400, "ews": 400, "obc": 400, "sc": 400, "st": 400 },
+      "salary_or_pay_level": {
+        "text_en": "Pay Level 3 (₹21,700 basic, ~₹32,000 / month)",
+        "text_hi": "पे लेवल 3 (~₹32,000 / माह वेतन)",
+        "min_monthly_inr": 30000,
+        "max_monthly_inr": 36000
+      },
+      "official_notification_url": "https://uppbpb.gov.in",
+      "official_apply_url": "https://uppbpb.gov.in",
+      "source_page_url": "https://uppbpb.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 22,
+          "age_as_on_date": "2027-07-01",
+          "relaxations": {
+            "obc_ncl": 5,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "ex_serviceman": 3,
+            "domicile_state_relaxation": { "state": "Uttar Pradesh", "years": 0 }
+          }
+        },
+        "qualification": {
+          "minimum_level": "12th",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": true,
+        "physical_standards": {
+          "min_height_cm_male": 168,
+          "min_height_cm_female": 152,
+          "min_weight_kg_female": 40,
+          "min_chest_normal_cm_male": 79,
+          "min_chest_expanded_cm_male": 84,
+          "medical_standard_required": true
+        },
+        "attempts_limit": null,
+        "languages_required": ["hindi"],
+        "local_language_required": true,
+        "other_conditions": {
+          "en": "Female max age is 25 yrs. Height 168 cm (Male), 152 cm (Female); Chest 79–84 cm (Male).",
+          "hi": "महिला अधिकतम आयु 25 वर्ष। लंबाई पुरुष 168 सेमी, महिला 152 सेमी; सीना 79–84 सेमी।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_domicile", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "bpsc_tre_teacher_2026",
+      "notification_number": "BPSC-TRE-4.0/2026",
+      "title": {
+        "en": "BPSC School Teacher Recruitment (PRT / TGT / PGT)",
+        "hi": "BPSC बिहार विद्यालय अध्यापक भर्ती (TRE 4.0)"
+      },
+      "organisation": "Bihar Public Service Commission (BPSC)",
+      "department": "Education Department, Govt. of Bihar",
+      "source_site": "bpsc.bih.nic.in",
+      "source_type": "official",
+      "post_type": "teaching",
+      "level": "state",
+      "vacancies": 26500,
+      "vacancies_text": "26,500",
+      "job_location_states": ["Bihar"],
+      "notification_date": "2026-12-02",
+      "application_start": "2026-12-04",
+      "last_date": "2027-01-08",
+      "application_mode": "online",
+      "application_fee": { "general": 750, "ews": 750, "obc": 750, "sc": 200, "st": 200, "pwd": 200, "female": 200 },
+      "salary_or_pay_level": {
+        "text_en": "₹25,000 – ₹32,000 basic (~₹40,000 – ₹52,000 / month gross)",
+        "text_hi": "₹40,000 – ₹52,000 / माह कुल वेतन",
+        "min_monthly_inr": 40000,
+        "max_monthly_inr": 52000
+      },
+      "official_notification_url": "https://www.bpsc.bih.nic.in",
+      "official_apply_url": "https://onlinebpsc.bihar.gov.in",
+      "source_page_url": "https://www.bpsc.bih.nic.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 37,
+          "age_as_on_date": "2027-08-01",
+          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "pwd": { "default": 10 }, "widow_divorced_women": 3 }
+        },
+        "qualification": {
+          "minimum_level": "graduate",
+          "allowed_streams": [],
+          "minimum_percentage": 50,
+          "cgpa_conversion_formula": null,
+          "required_certifications": ["ctet"],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": true,
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Requires B.Ed / D.El.Ed along with CTET or Bihar STET qualification.",
+          "hi": "B.Ed / D.El.Ed के साथ CTET या बिहार STET उत्तीर्ण होना आवश्यक।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "pm_internship_2026",
+      "notification_number": "MCA-PMIS-2026-B2",
+      "title": {
+        "en": "PM Internship Scheme (12-Month Paid Corporate Internship)",
+        "hi": "प्रधानमंत्री इंटर्नशिप योजना (12 माह सवेतन इंटर्नशिप)"
+      },
+      "organisation": "Ministry of Corporate Affairs (MCA)",
+      "department": "Top 500 Indian Companies",
+      "source_site": "pminternship.mca.gov.in",
+      "source_type": "official",
+      "post_type": "internship",
+      "level": "central",
+      "vacancies": 100000,
+      "vacancies_text": "1,00,000+",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-11-22",
+      "application_start": "2026-11-22",
+      "last_date": "2026-12-31",
+      "application_mode": "online",
+      "application_fee": { "general": 0, "ews": 0, "obc": 0, "sc": 0, "st": 0, "pwd": 0 },
+      "salary_or_pay_level": {
+        "text_en": "₹5,000 / month stipend + ₹6,000 one-time grant",
+        "text_hi": "₹5,000 / माह स्टाइपेंड + ₹6,000 एकमुश्त अनुदान",
+        "min_monthly_inr": 5000,
+        "max_monthly_inr": 5500
+      },
+      "official_notification_url": "https://pminternship.mca.gov.in",
+      "official_apply_url": "https://pminternship.mca.gov.in",
+      "source_page_url": "https://pminternship.mca.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 21,
+          "max_age": 24,
+          "age_as_on_date": "2026-12-31",
+          "relaxations": { "obc_ncl": 0, "sc": 0, "st": 0, "pwd": { "default": 0 } }
+        },
+        "qualification": {
+          "minimum_level": "10th",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Family annual income must not exceed ₹8 lakh; not in full-time employment or education; no immediate family member is a permanent govt employee.",
+          "hi": "पारिवारिक आय ₹8 लाख से अधिक न हो; पूर्णकालिक नौकरी/पढ़ाई या परिवार में सरकारी नौकरी न हो।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_bank"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "naps_apprenticeship_2026",
+      "notification_number": "NAPS-2026-PSU",
+      "title": {
+        "en": "National Apprenticeship Promotion Scheme (NAPS / NATS)",
+        "hi": "राष्ट्रीय प्रशिक्षुता योजना (NAPS / NATS अप्रेंटिसशिप)"
+      },
+      "organisation": "Ministry of Skill Development & Entrepreneurship",
+      "department": "DGT / Apprenticeship India",
+      "source_site": "apprenticeshipindia.gov.in",
+      "source_type": "official",
+      "post_type": "apprenticeship",
+      "level": "central",
+      "vacancies": 50000,
+      "vacancies_text": "50,000+ active seats",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-11-15",
+      "application_start": "2026-11-15",
+      "last_date": "2027-03-31",
+      "application_mode": "online",
+      "application_fee": { "general": 0, "ews": 0, "obc": 0, "sc": 0, "st": 0, "pwd": 0 },
+      "salary_or_pay_level": {
+        "text_en": "₹7,000 – ₹15,000 / month stipend",
+        "text_hi": "₹7,000 – ₹15,000 / माह स्टाइपेंड",
+        "min_monthly_inr": 7000,
+        "max_monthly_inr": 15000
+      },
+      "official_notification_url": "https://www.apprenticeshipindia.gov.in",
+      "official_apply_url": "https://www.apprenticeshipindia.gov.in",
+      "source_page_url": "https://www.apprenticeshipindia.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 28,
+          "age_as_on_date": "2027-01-01",
+          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "pwd": { "default": 10 } }
+        },
+        "qualification": {
+          "minimum_level": "10th",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Paid on-the-job training across Railways, PSUs, Banks, and private factories.",
+          "hi": "रेलवे, पीएसयू, बैंक व निजी कंपनियों में सवेतन प्रशिक्षण।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_bank"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "ncs_tech_fresher_2026",
+      "notification_number": "NCS-IT-2026-Q4",
+      "title": {
+        "en": "Graduate Engineer / Tech Fresher Hiring (National Career Service)",
+        "hi": "ग्रेजुएट इंजीनियर / टेक फ्रेशर भर्ती (NCS पोर्टल)"
+      },
+      "organisation": "National Career Service & Verified IT Employers",
+      "department": "Ministry of Labour & Employment",
+      "source_site": "ncs.gov.in",
+      "source_type": "official",
+      "post_type": "private",
+      "level": "private",
+      "vacancies": 2500,
+      "vacancies_text": "2,500+",
+      "job_location_states": ["Karnataka", "Maharashtra", "Telangana", "Uttar Pradesh", "Tamil Nadu", "Delhi"],
+      "notification_date": "2026-12-01",
+      "application_start": "2026-12-01",
+      "last_date": "2026-12-29",
+      "application_mode": "online",
+      "application_fee": { "general": 0, "ews": 0, "obc": 0, "sc": 0, "st": 0, "pwd": 0 },
+      "salary_or_pay_level": {
+        "text_en": "₹3.5 – ₹7.5 LPA (₹29,000 – ₹62,500 / month)",
+        "text_hi": "₹3.5 – ₹7.5 लाख वार्षिक पैकेज",
+        "min_monthly_inr": 29000,
+        "max_monthly_inr": 62500
+      },
+      "official_notification_url": "https://www.ncs.gov.in",
+      "official_apply_url": "https://www.ncs.gov.in",
+      "source_page_url": "https://www.ncs.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": { "min_age": 20, "max_age": 30, "age_as_on_date": "2026-12-29", "relaxations": {} },
+        "qualification": {
+          "minimum_level": "diploma",
+          "allowed_streams": ["engineering", "science", "vocational", "b.tech", "b.sc", "cse", "bca", "mca"],
+          "minimum_percentage": 60,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": true
+        },
+        "gender": "any",
+        "nationality_allowed": ["indian"],
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": ["english"],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Never pay any interview or placement fee for private sector jobs on NCS.",
+          "hi": "निजी नौकरी के इंटरव्यू के लिए कभी कोई शुल्क न दें।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet"],
+        "eligibility_confidence": "structured"
+      }
+    },
+    {
+      "id": "nta_ugc_net_manual_2026",
+      "notification_number": "NTA-NET-DEC-2026",
+      "title": {
+        "en": "NTA UGC-NET & Junior Research Fellowship (Assistant Professor)",
+        "hi": "NTA UGC-NET एवं JRF (सहायक प्रोफेसर पात्रता)"
+      },
+      "organisation": "National Testing Agency (NTA)",
+      "department": "Ministry of Education",
+      "source_site": "nta.ac.in",
+      "source_type": "official",
+      "post_type": "teaching",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "Qualifying Eligibility Exam (JRF + Asst. Prof)",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-12-05",
+      "application_start": "2026-12-06",
+      "last_date": "2027-01-10",
+      "application_mode": "online",
+      "application_fee": { "general": 1150, "ews": 600, "obc": 600, "sc": 325, "st": 325, "pwd": 325 },
+      "salary_or_pay_level": {
+        "text_en": "JRF Fellowship ₹37,000 – ₹42,000 / month + HRA",
+        "text_hi": "JRF फेलोशिप ₹37,000 – ₹42,000 / माह + HRA",
+        "min_monthly_inr": 37000,
+        "max_monthly_inr": 42000
+      },
+      "official_notification_url": "https://ugcnet.nta.ac.in",
+      "official_apply_url": "https://ugcnet.nta.ac.in",
+      "source_page_url": "https://www.nta.ac.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "age": { "min_age": null, "max_age": 30, "age_as_on_date": "2027-01-01", "relaxations": { "obc_ncl": 5, "sc": 5, "st": 5, "pwd": { "default": 5 } } },
+        "qualification": { "minimum_level": "post_graduate", "allowed_streams": [], "minimum_percentage": 55, "final_year_allowed": true },
+        "gender": "any",
+        "other_conditions": {
+          "en": "Subject-wise exemptions and Assistant Professor no-upper-age rules are inside the official Information Bulletin PDF.",
+          "hi": "विषयवार छूट व सहायक प्रोफेसर आयु नियम आधिकारिक PDF बुलेटिन में देखें।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "rozgar_mela_psu_manual_2026",
+      "notification_number": "ROZGAR-MELA-2026-12",
+      "title": {
+        "en": "Rozgar Mela Central Ministries & PSU Multi-Department Drive",
+        "hi": "रोज़गार मेला केंद्रीय मंत्रालय एवं PSU भर्ती अभियान"
+      },
+      "organisation": "Ministry of Personnel / Rozgar Mela",
+      "department": "Multiple Central Ministries",
+      "source_site": "rozgarmela.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "Department-wise notifications",
+      "job_location_states": ["all_india"],
+      "notification_date": "2026-12-08",
+      "application_start": "2026-12-08",
+      "last_date": "2027-01-25",
+      "application_mode": "both",
+      "application_fee": { "note_en": "Varies by participating ministry.", "note_hi": "संबंधित मंत्रालय के अनुसार।" },
+      "salary_or_pay_level": {
+        "text_en": "As per 7th CPC Pay Matrix (Level 1–7)",
+        "text_hi": "7वें वेतन आयोग (लेवल 1–7) के अनुसार",
+        "min_monthly_inr": 25000,
+        "max_monthly_inr": 75000
+      },
+      "official_notification_url": "https://rozgarmela.gov.in",
+      "official_apply_url": "https://rozgarmela.gov.in",
+      "source_page_url": "https://rozgarmela.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "open",
+      "eligibility": {
+        "other_conditions": {
+          "en": "Multi-department drive: verify exact post rules in the linked official department notice.",
+          "hi": "विभिन्न विभागों की भर्ती: संबंधित विभाग की आधिकारिक सूचना अवश्य पढ़ें।"
+        },
+        "documents_required": ["doc_identity", "doc_marksheet"],
+        "eligibility_confidence": "needs_manual_review"
+      }
+    }
+  ]
+}
