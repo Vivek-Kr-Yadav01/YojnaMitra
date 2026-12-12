@@ -1,6 +1,7 @@
 {
-  "generated_at": "2026-12-12T02:30:00+05:30",
+  "generated_at": "2026-12-12T15:13:11.704Z",
   "schema_version": "1.0",
+  "total_archived": 1,
   "archived_jobs": [
     {
       "id": "ssc_mts_2026_expired",
@@ -16,21 +17,43 @@
       "post_type": "government",
       "level": "central",
       "vacancies": 9583,
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-07-01",
       "application_start": "2026-07-02",
       "last_date": "2026-08-03",
       "application_mode": "online",
-      "application_fee": { "general": 100, "sc": 0, "st": 0, "pwd": 0, "female": 0 },
-      "salary_or_pay_level": { "text_en": "Pay Level 1 (~₹27,000 / month)", "min_monthly_inr": 27000 },
+      "application_fee": {
+        "general": 100,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0,
+        "female": 0
+      },
+      "salary_or_pay_level": {
+        "text_en": "Pay Level 1 (~₹27,000 / month)",
+        "min_monthly_inr": 27000
+      },
       "official_notification_url": "https://ssc.gov.in",
       "official_apply_url": "https://ssc.gov.in",
       "source_page_url": "https://ssc.gov.in",
       "last_verified_at": "2026-08-04T06:00:00+05:30",
       "status": "expired",
       "eligibility": {
-        "age": { "min_age": 18, "max_age": 25, "age_as_on_date": "2026-08-01", "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5 } },
-        "qualification": { "minimum_level": "10th" },
+        "age": {
+          "min_age": 18,
+          "max_age": 25,
+          "age_as_on_date": "2026-08-01",
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5
+          }
+        },
+        "qualification": {
+          "minimum_level": "10th"
+        },
         "gender": "any",
         "eligibility_confidence": "structured"
       }

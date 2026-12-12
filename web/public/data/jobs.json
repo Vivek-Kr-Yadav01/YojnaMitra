@@ -1,9 +1,1953 @@
 {
-  "generated_at": "2026-12-12T02:30:00+05:30",
+  "generated_at": "2026-12-12T15:13:11.704Z",
   "schema_version": "1.0",
-  "sources_checked": 22,
-  "total_jobs": 24,
+  "sources_checked": 28,
+  "total_jobs": 60,
   "jobs": [
+    {
+      "id": "ncs_registration_flowchart",
+      "notification_number": null,
+      "title": {
+        "en": "Registration Flowchart",
+        "hi": null
+      },
+      "organisation": "National Career Service (NCS), MoLE",
+      "department": "Ministry of Labour & Employment",
+      "source_site": "ncs.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.ncs.gov.in/assets/pdf/Jobseeker%20registration%20flowchart%201.pdf",
+      "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
+      "source_page_url": "https://www.ncs.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ncs.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ncs_find_international_jobs_e_migrate",
+      "notification_number": null,
+      "title": {
+        "en": "Find International Jobs E-migrate",
+        "hi": null
+      },
+      "organisation": "National Career Service (NCS), MoLE",
+      "department": "Ministry of Labour & Employment",
+      "source_site": "ncs.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.ncs.gov.in/e-migrate",
+      "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
+      "source_page_url": "https://www.ncs.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ncs.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ncs_find_career_center",
+      "notification_number": null,
+      "title": {
+        "en": "Find Career Center",
+        "hi": null
+      },
+      "organisation": "National Career Service (NCS), MoLE",
+      "department": "Ministry of Labour & Employment",
+      "source_site": "ncs.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.ncs.gov.in/career-center",
+      "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
+      "source_page_url": "https://www.ncs.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ncs.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ncs_employer_registration_flowchart",
+      "notification_number": null,
+      "title": {
+        "en": "Employer Registration Flowchart",
+        "hi": null
+      },
+      "organisation": "National Career Service (NCS), MoLE",
+      "department": "Ministry of Labour & Employment",
+      "source_site": "ncs.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.ncs.gov.in/assets/pdf/Employer%20registration%20flowchart%201.pdf",
+      "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
+      "source_page_url": "https://www.ncs.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ncs.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ncs_indian_staffing_federation_isf_registration_flow",
+      "notification_number": null,
+      "title": {
+        "en": "Indian Staffing Federation (ISF Registration Flow)",
+        "hi": null
+      },
+      "organisation": "National Career Service (NCS), MoLE",
+      "department": "Ministry of Labour & Employment",
+      "source_site": "ncs.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.ncs.gov.in/assets/pdf/Indian%20Staffing%20Federation%20(ISF%20Registration%20Flow).pdf",
+      "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
+      "source_page_url": "https://www.ncs.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ncs.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ncs_list_of_model_career_center",
+      "notification_number": null,
+      "title": {
+        "en": "List of Model Career Center",
+        "hi": null
+      },
+      "organisation": "National Career Service (NCS), MoLE",
+      "department": "Ministry of Labour & Employment",
+      "source_site": "ncs.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551880912.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-08-12T16%3A19%3A41Z&amp;se=2028-08-12T16%3A24%3A41Z&amp;sr=b&amp;sp=r&amp;sig=mJKe5wHm8M9qExCLEUcuWTncDPnrlUP%2F4u8oKl85HuY%3D",
+      "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
+      "source_page_url": "https://www.ncs.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ncs.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ncs_international_resources",
+      "notification_number": null,
+      "title": {
+        "en": "International Resources",
+        "hi": null
+      },
+      "organisation": "National Career Service (NCS), MoLE",
+      "department": "Ministry of Labour & Employment",
+      "source_site": "ncs.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.ncs.gov.in/internationalResources",
+      "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
+      "source_page_url": "https://www.ncs.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ncs.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ncs_career_schemes",
+      "notification_number": null,
+      "title": {
+        "en": "Career Schemes",
+        "hi": null
+      },
+      "organisation": "National Career Service (NCS), MoLE",
+      "department": "Ministry of Labour & Employment",
+      "source_site": "ncs.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.ncs.gov.in/careerSchemes",
+      "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
+      "source_page_url": "https://www.ncs.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ncs.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ncs_internships",
+      "notification_number": null,
+      "title": {
+        "en": "Internships",
+        "hi": null
+      },
+      "organisation": "National Career Service (NCS), MoLE",
+      "department": "Ministry of Labour & Employment",
+      "source_site": "ncs.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.ncs.gov.in/Pmis-jobList",
+      "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
+      "source_page_url": "https://www.ncs.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ncs.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ncs_career_guidance",
+      "notification_number": null,
+      "title": {
+        "en": "Career Guidance",
+        "hi": null
+      },
+      "organisation": "National Career Service (NCS), MoLE",
+      "department": "Ministry of Labour & Employment",
+      "source_site": "ncs.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.ncs.gov.in/career-counsellors",
+      "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
+      "source_page_url": "https://www.ncs.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ncs.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_result_status_of_online_preliminary_examination_for_crp_",
+      "notification_number": null,
+      "title": {
+        "en": "Result Status of Online Preliminary Examination for CRP-RRBs-XV-Officer Scale-I",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "http://ibpsreg.ibps.in/rrbxvaug26/resopcla_dec26/login.php?appid=6755cebf3df3eeb9aeb3ee39c0173a02",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_result_status_of_online_main_examination_for_crp_spl_xvi",
+      "notification_number": null,
+      "title": {
+        "en": "Result Status of Online Main Examination for CRP-SPL-XVI",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "http://ibpsreg.ibps.in/crpspxvimy26/rstfa_dece26/login.php?appid=1bd91b91e0149ce2829532bed6e2e499",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_rcf_recruitment_of_various_posts_registration_from_05_de",
+      "notification_number": null,
+      "title": {
+        "en": "RCF Recruitment of Various Posts Registration From 05-Dec-2026",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/rcfvpjul26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_ippb_recruitment_of_cyber_security_experts_registration_",
+      "notification_number": null,
+      "title": {
+        "en": "IPPB Recruitment of Cyber Security Experts Registration From 05-Dec-2026",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/ippbcsenov26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_dpa_recruitment_of_aee_and_atm_registration_from_05_dec_",
+      "notification_number": null,
+      "title": {
+        "en": "DPA Recruitment of AEE and ATM Registration From 05-Dec-2026",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/dpaaaesep26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_rbi_recruitment_for_the_post_of_officers_registration_fr",
+      "notification_number": null,
+      "title": {
+        "en": "RBI Recruitment for the Post of Officers Registration From 04-Dec-2026",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/rbiocsgaug26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_psb_lateral_recruitment_of_specialist_officers_registrat",
+      "notification_number": null,
+      "title": {
+        "en": "PSB Lateral Recruitment of Specialist Officers Registration From 01-Dec-2026",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/psbltoct26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_sbi_recruitment_of_sco_rajbhasha_adhikari_jmgs_i_registr",
+      "notification_number": null,
+      "title": {
+        "en": "SBI Recruitment of SCO (Rajbhasha Adhikari (JMGS-I)) Registration From 30-Nov-2026",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/sbirajmoct26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_sbi_recruitment_of_specialist_cadre_officers_manager_sec",
+      "notification_number": null,
+      "title": {
+        "en": "SBI Recruitment of Specialist Cadre Officers (Manager (Security) / Deputy Manager (Security)) Registration From 04-Nov-2026",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/sbirscooct26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_home_recruitment_exams",
+      "notification_number": null,
+      "title": {
+        "en": "HOME RECRUITMENT EXAMS",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.ibps.in/index.php/home",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "isro_advt_no_isro_icrb_03_emc_2026_dated_27_08_2026_schedule_",
+      "notification_number": null,
+      "title": {
+        "en": "Advt No. ISRO:ICRB:03(EMC):2026 dated 27-08-2026: Schedule of Interview for the post of Scientist Engineer 'SC' Mechanical Read More",
+        "hi": null
+      },
+      "organisation": "Indian Space Research Organisation (ISRO)",
+      "department": "Department of Space",
+      "source_site": "isro.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
+      "official_apply_url": "https://www.isro.gov.in/Careers.html",
+      "source_page_url": "https://www.isro.gov.in/Careers.html",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from isro.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "isro_extension_of_time_for_receipt_of_applications_to_the_pos",
+      "notification_number": null,
+      "title": {
+        "en": "Extension of time for receipt of applications to the post of Accounts Officer (Finance) - Advt No. A.26012/1/2023-I (Vol.II) Dated 26.10.2026 Read More",
+        "hi": null
+      },
+      "organisation": "Indian Space Research Organisation (ISRO)",
+      "department": "Department of Space",
+      "source_site": "isro.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.isro.gov.in/DOSRecruitment11.html",
+      "official_apply_url": "https://www.isro.gov.in/Careers.html",
+      "source_page_url": "https://www.isro.gov.in/Careers.html",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from isro.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "isro_advt_no_istrac_02_2026_dated_27_06_2026_download_skill_t",
+      "notification_number": null,
+      "title": {
+        "en": "Advt No.ISTRAC:02:2026 dated 27.06.2026 - Download Skill Test Admit Card for shortlisted candidates Read More",
+        "hi": null
+      },
+      "organisation": "Indian Space Research Organisation (ISRO)",
+      "department": "Department of Space",
+      "source_site": "isro.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
+      "official_apply_url": "https://www.isro.gov.in/Careers.html",
+      "source_page_url": "https://www.isro.gov.in/Careers.html",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from isro.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "isro_advt_no_isro_icrb_02_emc_cepo_2026_dated_28_07_2026_resu",
+      "notification_number": null,
+      "title": {
+        "en": "Advt No.ISRO:ICRB:02(EMC-CEPO):2026 dated 28.07.2026 - Results of the interviews for CEPO posts Read More",
+        "hi": null
+      },
+      "organisation": "Indian Space Research Organisation (ISRO)",
+      "department": "Department of Space",
+      "source_site": "isro.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.isro.gov.in/ICRB_Recruitment12.html",
+      "official_apply_url": "https://www.isro.gov.in/Careers.html",
+      "source_page_url": "https://www.isro.gov.in/Careers.html",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from isro.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "isro_advt_no_ursc_04_2026_dated_24_10_2026_the_last_date_for_",
+      "notification_number": null,
+      "title": {
+        "en": "Advt No. URSC:04:2026 dated 24.10.2026: The last date for receipt of application and making payment is extended till 20.11.2026 (05.00 PM). Read More",
+        "hi": null
+      },
+      "organisation": "Indian Space Research Organisation (ISRO)",
+      "department": "Department of Space",
+      "source_site": "isro.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.isro.gov.in/URSCRecruitment13.html",
+      "official_apply_url": "https://www.isro.gov.in/Careers.html",
+      "source_page_url": "https://www.isro.gov.in/Careers.html",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from isro.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "isro_advt_no_isro_icrb_01_a_jpa_2026_dated_27_07_2026_final_r",
+      "notification_number": null,
+      "title": {
+        "en": "ADVT NO. ISRO:ICRB:01(A-JPA):2026 Dated 27.07.2026: - Final/Revised Response Sheets for the CBT Held on 21-09-2026 for Assistant/UDC and JPA/Stenographer Posts and Redressal of Objections Received Read More",
+        "hi": null
+      },
+      "organisation": "Indian Space Research Organisation (ISRO)",
+      "department": "Department of Space",
+      "source_site": "isro.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
+      "official_apply_url": "https://www.isro.gov.in/Careers.html",
+      "source_page_url": "https://www.isro.gov.in/Careers.html",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from isro.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "isro_advt_no_a_26011_1_2025_i_dated_15_10_2026_inviting_appli",
+      "notification_number": null,
+      "title": {
+        "en": "Advt. No. A.26011/1/2025-I, Dated:15.10.2026 - Inviting applications for filling up of Group-A and Group-B posts in Department of Space Secretariat, Bengaluru on deputation basis Read More",
+        "hi": null
+      },
+      "organisation": "Indian Space Research Organisation (ISRO)",
+      "department": "Department of Space",
+      "source_site": "isro.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.isro.gov.in/DOSRecruitment10.html",
+      "official_apply_url": "https://www.isro.gov.in/Careers.html",
+      "source_page_url": "https://www.isro.gov.in/Careers.html",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from isro.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "isro_revised_advt_no_ds_8c_12012_1_2026_sec_viii_dated_30_09_",
+      "notification_number": null,
+      "title": {
+        "en": "Revised: Advt. No. DS_8C-12012/1/2026-Sec.VIII dated 30/09/2026 - Inviting applications for the post of Director. Read More",
+        "hi": null
+      },
+      "organisation": "Indian Space Research Organisation (ISRO)",
+      "department": "Department of Space",
+      "source_site": "isro.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.isro.gov.in/NESACRecruitment24.html",
+      "official_apply_url": "https://www.isro.gov.in/Careers.html",
+      "source_page_url": "https://www.isro.gov.in/Careers.html",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from isro.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "isro_advt_no_lpsc_03_2026_dated_26_09_2026_recruitment_to_the",
+      "notification_number": null,
+      "title": {
+        "en": "Advt. No. LPSC/03/2026 dated 26.09.2026 - Recruitment to the post of Scientist / Engineer 'SC' Read More",
+        "hi": null
+      },
+      "organisation": "Indian Space Research Organisation (ISRO)",
+      "department": "Department of Space",
+      "source_site": "isro.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.isro.gov.in/LPSCRecruitment14.html",
+      "official_apply_url": "https://www.isro.gov.in/Careers.html",
+      "source_page_url": "https://www.isro.gov.in/Careers.html",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from isro.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "uppbpb_direct_recruitment",
+      "notification_number": null,
+      "title": {
+        "en": "Direct Recruitment",
+        "hi": null
+      },
+      "organisation": "UP Police Recruitment & Promotion Board (UPPRPB)",
+      "department": "Uttar Pradesh Police",
+      "source_site": "uppbpb.gov.in",
+      "source_type": "official",
+      "post_type": "police",
+      "level": "state",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "Uttar Pradesh"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
+      "official_apply_url": "https://uppbpb.gov.in",
+      "source_page_url": "https://uppbpb.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from uppbpb.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "uppbpb_recruitment_rules",
+      "notification_number": null,
+      "title": {
+        "en": "Recruitment Rules",
+        "hi": null
+      },
+      "organisation": "UP Police Recruitment & Promotion Board (UPPRPB)",
+      "department": "Uttar Pradesh Police",
+      "source_site": "uppbpb.gov.in",
+      "source_type": "official",
+      "post_type": "police",
+      "level": "state",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "Uttar Pradesh"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://uppbpb.gov.in/Home/Manual",
+      "official_apply_url": "https://uppbpb.gov.in",
+      "source_page_url": "https://uppbpb.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from uppbpb.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "uppbpb_examination",
+      "notification_number": null,
+      "title": {
+        "en": "Examination",
+        "hi": null
+      },
+      "organisation": "UP Police Recruitment & Promotion Board (UPPRPB)",
+      "department": "Uttar Pradesh Police",
+      "source_site": "uppbpb.gov.in",
+      "source_type": "official",
+      "post_type": "police",
+      "level": "state",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "Uttar Pradesh"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "javascript:void(0);",
+      "official_apply_url": "https://uppbpb.gov.in",
+      "source_page_url": "https://uppbpb.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from uppbpb.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "uppbpb_2026",
+      "notification_number": null,
+      "title": {
+        "en": "उपनिरीक्षक नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती -2026 की विज्ञप्ति का प्रकाशन ।",
+        "hi": null
+      },
+      "organisation": "UP Police Recruitment & Promotion Board (UPPRPB)",
+      "department": "Uttar Pradesh Police",
+      "source_site": "uppbpb.gov.in",
+      "source_type": "official",
+      "post_type": "police",
+      "level": "state",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "Uttar Pradesh"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/1-%20Application%20Form%20Vigyapti%20Dated-04.12.20261e36f29e-6d40-44e1-afef-f0d3ddc6d69f.pdf",
+      "official_apply_url": "https://uppbpb.gov.in",
+      "source_page_url": "https://uppbpb.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from uppbpb.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "uppbpb_",
+      "notification_number": null,
+      "title": {
+        "en": "आरक्षी नागरिक पुलिस, आरक्षी सशस्त्र पुलिस एवं आरक्षी पी०ए०सी० से आरक्षी चालक के पद पर चयन हेतु चालन दक्षता परीक्षा के सम्बन्ध में अभ्यर्थियों हेतु आवश्यक सूचना",
+        "hi": null
+      },
+      "organisation": "UP Police Recruitment & Promotion Board (UPPRPB)",
+      "department": "Uttar Pradesh Police",
+      "source_site": "uppbpb.gov.in",
+      "source_type": "official",
+      "post_type": "police",
+      "level": "state",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "Uttar Pradesh"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/MT_notice_website600048d1-6b7c-4f10-9fe5-d9c0f2dd0169.pdf",
+      "official_apply_url": "https://uppbpb.gov.in",
+      "source_page_url": "https://uppbpb.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from uppbpb.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "uppbpb_2025",
+      "notification_number": null,
+      "title": {
+        "en": "उत्तर प्रदेश पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती-2025 के अन्तर्गत प्रसामान्यीकृत अंकों के प्रकाशन के सम्बन्ध में सूचना |",
+        "hi": null
+      },
+      "organisation": "UP Police Recruitment & Promotion Board (UPPRPB)",
+      "department": "Uttar Pradesh Police",
+      "source_site": "uppbpb.gov.in",
+      "source_type": "official",
+      "post_type": "police",
+      "level": "state",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "Uttar Pradesh"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/CONST%2025%20VIGGYAPTI%2016-11-2026e9f869c6-bb93-4210-acb5-e17dabd0d0c4.pdf",
+      "official_apply_url": "https://uppbpb.gov.in",
+      "source_page_url": "https://uppbpb.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from uppbpb.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "uppbpb_latest_notice_2026",
+      "notification_number": null,
+      "title": {
+        "en": "LATEST NOTICE: उ०प्र० पुलिस में आरक्षी नागरिक पुलिस एवं समकक्ष पदों पर सीधी भर्ती-2026 के सम्बन्ध में सूचना / विज्ञप्ति",
+        "hi": null
+      },
+      "organisation": "UP Police Recruitment & Promotion Board (UPPRPB)",
+      "department": "Uttar Pradesh Police",
+      "source_site": "uppbpb.gov.in",
+      "source_type": "official",
+      "post_type": "police",
+      "level": "state",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "Uttar Pradesh"
+      ],
+      "notification_date": "2026-12-12",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
+      "official_apply_url": "https://uppbpb.gov.in",
+      "source_page_url": "https://uppbpb.gov.in",
+      "last_verified_at": "2026-12-12T15:13:11.704Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from uppbpb.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
     {
       "id": "upsc_cse_2027",
       "notification_number": "CSE-05/2027-EXAM",
@@ -19,7 +1963,9 @@
       "level": "central",
       "vacancies": 1056,
       "vacancies_text": "1,056 (Approx.)",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-12-01",
       "application_start": "2026-12-02",
       "last_date": "2027-02-18",
@@ -48,11 +1994,26 @@
       "source_page_url": "https://upsc.gov.in/examinations",
       "last_verified_at": "2026-12-12T02:00:00+05:30",
       "status": "open",
-      "helpline": { "phone": "011-23385271", "email": "feedback-upsc@gov.in" },
+      "helpline": {
+        "phone": "011-23385271",
+        "email": "feedback-upsc@gov.in"
+      },
       "apply_steps": [
-        { "step": 1, "en": "Complete One Time Registration (OTR) at upsconline.nic.in.", "hi": "upsconline.nic.in पर वन-टाइम रजिस्ट्रेशन (OTR) पूरा करें।" },
-        { "step": 2, "en": "Fill Part-I & Part-II Civil Services Prelims application form.", "hi": "सिविल सेवा प्रारंभिक परीक्षा फॉर्म भाग-1 व भाग-2 भरें।" },
-        { "step": 3, "en": "Pay ₹100 fee (if applicable) and download confirmation slip.", "hi": "शुल्क (यदि लागू हो) जमा कर रसीद डाउनलोड करें।" }
+        {
+          "step": 1,
+          "en": "Complete One Time Registration (OTR) at upsconline.nic.in.",
+          "hi": "upsconline.nic.in पर वन-टाइम रजिस्ट्रेशन (OTR) पूरा करें।"
+        },
+        {
+          "step": 2,
+          "en": "Fill Part-I & Part-II Civil Services Prelims application form.",
+          "hi": "सिविल सेवा प्रारंभिक परीक्षा फॉर्म भाग-1 व भाग-2 भरें।"
+        },
+        {
+          "step": 3,
+          "en": "Pay ₹100 fee (if applicable) and download confirmation slip.",
+          "hi": "शुल्क (यदि लागू हो) जमा कर रसीद डाउनलोड करें।"
+        }
       ],
       "eligibility": {
         "age": {
@@ -64,7 +2025,9 @@
             "sc": 5,
             "st": 5,
             "ews": 0,
-            "pwd": { "default": 10 },
+            "pwd": {
+              "default": 10
+            },
             "ex_serviceman": 5,
             "widow_divorced_women": 0
           }
@@ -79,7 +2042,9 @@
         },
         "gender": "any",
         "marital_status_allowed": [],
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "category_reservation": null,
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": false,
@@ -100,7 +2065,12 @@
           "en": "Final-year degree candidates can appear in Prelims if proof of passing is submitted before Mains.",
           "hi": "अंतिम वर्ष के छात्र प्रारंभिक परीक्षा दे सकते हैं बशर्ते मुख्य परीक्षा से पहले डिग्री उत्तीर्ण प्रमाण दें।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste", "doc_udid"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste",
+          "doc_udid"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -119,7 +2089,9 @@
       "level": "central",
       "vacancies": 17727,
       "vacancies_text": "17,727",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-11-20",
       "application_start": "2026-11-21",
       "last_date": "2026-12-18",
@@ -148,11 +2120,26 @@
       "source_page_url": "https://ssc.gov.in",
       "last_verified_at": "2026-12-12T02:00:00+05:30",
       "status": "closing_soon",
-      "helpline": { "phone": "011-24363343", "email": null },
+      "helpline": {
+        "phone": "011-24363343",
+        "email": null
+      },
       "apply_steps": [
-        { "step": 1, "en": "Create or log in with SSC OTR at ssc.gov.in.", "hi": "ssc.gov.in पर SSC OTR से लॉगिन करें।" },
-        { "step": 2, "en": "Capture live webcam photo and upload signature.", "hi": "लाइव वेबकैम फोटो और हस्ताक्षर अपलोड करें।" },
-        { "step": 3, "en": "Select exam cities and submit fee.", "hi": "परीक्षा शहर चुनें और शुल्क जमा करें।" }
+        {
+          "step": 1,
+          "en": "Create or log in with SSC OTR at ssc.gov.in.",
+          "hi": "ssc.gov.in पर SSC OTR से लॉगिन करें।"
+        },
+        {
+          "step": 2,
+          "en": "Capture live webcam photo and upload signature.",
+          "hi": "लाइव वेबकैम फोटो और हस्ताक्षर अपलोड करें।"
+        },
+        {
+          "step": 3,
+          "en": "Select exam cities and submit fee.",
+          "hi": "परीक्षा शहर चुनें और शुल्क जमा करें।"
+        }
       ],
       "eligibility": {
         "age": {
@@ -164,7 +2151,9 @@
             "sc": 5,
             "st": 5,
             "ews": 0,
-            "pwd": { "default": 10 },
+            "pwd": {
+              "default": 10
+            },
             "ex_serviceman": 3,
             "widow_divorced_women": 3
           }
@@ -179,7 +2168,9 @@
         },
         "gender": "any",
         "marital_status_allowed": [],
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "category_reservation": null,
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": false,
@@ -192,7 +2183,11 @@
           "en": "Post-wise upper age varies between 27, 30, and 32 years; check post table in notification.",
           "hi": "पद के अनुसार अधिकतम आयु 27, 30 या 32 वर्ष है; अधिसूचना तालिका देखें।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -211,7 +2206,9 @@
       "level": "central",
       "vacancies": 3712,
       "vacancies_text": "3,712",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-11-28",
       "application_start": "2026-11-28",
       "last_date": "2027-01-05",
@@ -248,7 +2245,9 @@
             "sc": 5,
             "st": 5,
             "ews": 0,
-            "pwd": { "default": 10 },
+            "pwd": {
+              "default": 10
+            },
             "ex_serviceman": 3,
             "widow_divorced_women": 8
           }
@@ -263,7 +2262,9 @@
         },
         "gender": "any",
         "marital_status_allowed": [],
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": false,
         "physical_standards": null,
@@ -274,7 +2275,11 @@
           "en": "Skill / typing test required after Tier-II (35 wpm English or 30 wpm Hindi).",
           "hi": "टियर-II के बाद टाइपिंग टेस्ट (अंग्रेज़ी 35 wpm या हिन्दी 30 wpm) आवश्यक।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -293,7 +2298,9 @@
       "level": "central",
       "vacancies": 4455,
       "vacancies_text": "4,455",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-11-25",
       "application_start": "2026-11-26",
       "last_date": "2026-12-27",
@@ -332,7 +2339,9 @@
             "sc": 5,
             "st": 5,
             "ews": 0,
-            "pwd": { "default": 10 },
+            "pwd": {
+              "default": 10
+            },
             "ex_serviceman": 5,
             "widow_divorced_women": 0
           }
@@ -347,7 +2356,9 @@
         },
         "gender": "any",
         "marital_status_allowed": [],
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": false,
         "physical_standards": null,
@@ -358,7 +2369,11 @@
           "en": "Degree result must be declared on or before closing date.",
           "hi": "आवेदन की अंतिम तिथि तक स्नातक परीक्षा परिणाम घोषित होना आवश्यक है।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -377,7 +2392,9 @@
       "level": "central",
       "vacancies": 13735,
       "vacancies_text": "13,735",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-12-05",
       "application_start": "2026-12-06",
       "last_date": "2027-01-07",
@@ -414,7 +2431,9 @@
             "sc": 5,
             "st": 5,
             "ews": 0,
-            "pwd": { "default": 10 },
+            "pwd": {
+              "default": 10
+            },
             "ex_serviceman": 3,
             "widow_divorced_women": 7
           }
@@ -429,7 +2448,9 @@
         },
         "gender": "any",
         "marital_status_allowed": [],
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": false,
         "physical_standards": null,
@@ -440,7 +2461,11 @@
           "en": "Candidate must be able to read, write, and understand the specified local language of the applied state.",
           "hi": "जिस राज्य के लिए आवेदन करें, उसकी स्थानीय भाषा पढ़ना, लिखना व समझना आवश्यक है।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -459,7 +2484,9 @@
       "level": "central",
       "vacancies": 120,
       "vacancies_text": "120",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-12-03",
       "application_start": "2026-12-04",
       "last_date": "2027-01-12",
@@ -494,7 +2521,9 @@
             "sc": 5,
             "st": 5,
             "ews": 0,
-            "pwd": { "default": 10 },
+            "pwd": {
+              "default": 10
+            },
             "ex_serviceman": 5,
             "widow_divorced_women": 0
           }
@@ -509,7 +2538,9 @@
         },
         "gender": "any",
         "marital_status_allowed": [],
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": false,
         "physical_standards": null,
@@ -527,7 +2558,11 @@
           "en": "Minimum 60% in Graduation (50% for SC/ST/PwBD). Convert CGPA strictly per university formula.",
           "hi": "स्नातक में न्यूनतम 60% अंक (SC/ST/दिव्यांग हेतु 50%) आवश्यक; CGPA विश्वविद्यालय नियम से बदलें।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -546,13 +2581,22 @@
       "level": "central",
       "vacancies": 102,
       "vacancies_text": "102",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-12-02",
       "application_start": "2026-12-03",
       "last_date": "2027-01-04",
       "exam_date": "2027-02-14",
       "application_mode": "online",
-      "application_fee": { "general": 800, "ews": 800, "obc": 800, "sc": 150, "st": 150, "pwd": 150 },
+      "application_fee": {
+        "general": 800,
+        "ews": 800,
+        "obc": 800,
+        "sc": 150,
+        "st": 150,
+        "pwd": 150
+      },
       "salary_or_pay_level": {
         "text_en": "₹1,00,000 / month gross emoluments",
         "text_hi": "₹1,00,000 / माह कुल वेतन",
@@ -569,7 +2613,16 @@
           "min_age": 21,
           "max_age": 30,
           "age_as_on_date": "2027-01-01",
-          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "ews": 0, "pwd": { "default": 10 }, "ex_serviceman": 5 }
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": {
+              "default": 10
+            },
+            "ex_serviceman": 5
+          }
         },
         "qualification": {
           "minimum_level": "graduate",
@@ -580,7 +2633,9 @@
           "final_year_allowed": false
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": false,
         "physical_standards": null,
@@ -591,7 +2646,11 @@
           "en": "Bachelor's degree with minimum 60% marks (55% for SC/ST/PwBD).",
           "hi": "स्नातक में न्यूनतम 60% अंक (SC/ST/दिव्यांग हेतु 55%)।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -610,7 +2669,9 @@
       "level": "central",
       "vacancies": 11558,
       "vacancies_text": "11,558",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-11-18",
       "application_start": "2026-11-19",
       "last_date": "2026-12-16",
@@ -644,7 +2705,17 @@
           "min_age": 18,
           "max_age": 33,
           "age_as_on_date": "2027-01-01",
-          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "ews": 0, "pwd": { "default": 10 }, "ex_serviceman": 3, "widow_divorced_women": 5 }
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": {
+              "default": 10
+            },
+            "ex_serviceman": 3,
+            "widow_divorced_women": 5
+          }
         },
         "qualification": {
           "minimum_level": "12th",
@@ -655,7 +2726,9 @@
           "final_year_allowed": false
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": false,
         "physical_standards": null,
@@ -666,7 +2739,11 @@
           "en": "12th pass posts age 18–30; Graduate level posts (Station Master, Goods Manager) age 18–33.",
           "hi": "12वीं स्तर पदों हेतु आयु 18–30 वर्ष; स्नातक स्तर पदों हेतु 18–33 वर्ष।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -685,12 +2762,22 @@
       "level": "central",
       "vacancies": 9970,
       "vacancies_text": "9,970",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-12-01",
       "application_start": "2026-12-02",
       "last_date": "2027-01-15",
       "application_mode": "online",
-      "application_fee": { "general": 500, "ews": 250, "obc": 500, "sc": 250, "st": 250, "pwd": 250, "female": 250 },
+      "application_fee": {
+        "general": 500,
+        "ews": 250,
+        "obc": 500,
+        "sc": 250,
+        "st": 250,
+        "pwd": 250,
+        "female": 250
+      },
       "salary_or_pay_level": {
         "text_en": "Pay Level 2 (₹35,000 – ₹50,000 / month incl. running allowance)",
         "text_hi": "पे लेवल 2 (₹35,000 – ₹50,000 / माह रनिंग भत्ते सहित)",
@@ -707,18 +2794,37 @@
           "min_age": 18,
           "max_age": 30,
           "age_as_on_date": "2027-07-01",
-          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "ews": 0, "pwd": { "default": 0 }, "ex_serviceman": 3 }
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": {
+              "default": 0
+            },
+            "ex_serviceman": 3
+          }
         },
         "qualification": {
           "minimum_level": "iti",
-          "allowed_streams": ["iti", "diploma", "engineering", "fitter", "electrician", "mechanical", "electronics"],
+          "allowed_streams": [
+            "iti",
+            "diploma",
+            "engineering",
+            "fitter",
+            "electrician",
+            "mechanical",
+            "electronics"
+          ],
           "minimum_percentage": null,
           "cgpa_conversion_formula": null,
           "required_certifications": [],
           "final_year_allowed": false
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": false,
         "physical_standards": {
@@ -732,7 +2838,11 @@
           "en": "Matriculation + ITI in relevant trade OR 3-year Diploma / Degree in Engineering; A-1 vision standard required.",
           "hi": "10वीं + संबंधित ट्रेड में ITI या इंजीनियरिंग डिप्लोमा/डिग्री; बिना चश्मे 6/6 दृष्टि आवश्यक।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -751,12 +2861,22 @@
       "level": "central",
       "vacancies": 21413,
       "vacancies_text": "21,413",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-12-04",
       "application_start": "2026-12-05",
       "last_date": "2027-01-10",
       "application_mode": "online",
-      "application_fee": { "general": 100, "ews": 100, "obc": 100, "sc": 0, "st": 0, "pwd": 0, "female": 0 },
+      "application_fee": {
+        "general": 100,
+        "ews": 100,
+        "obc": 100,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0,
+        "female": 0
+      },
       "salary_or_pay_level": {
         "text_en": "₹10,000 – ₹29,380 / month TRCA slab",
         "text_hi": "₹10,000 – ₹29,380 / माह वेतन",
@@ -773,7 +2893,15 @@
           "min_age": 18,
           "max_age": 40,
           "age_as_on_date": "2027-01-10",
-          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "ews": 0, "pwd": { "default": 10 } }
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": {
+              "default": 10
+            }
+          }
         },
         "qualification": {
           "minimum_level": "10th",
@@ -784,7 +2912,9 @@
           "final_year_allowed": false
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": false,
         "physical_standards": null,
@@ -795,7 +2925,11 @@
           "en": "Merit-based selection on 10th marks (no written exam); local language studied up to 10th + cycling/computer knowledge.",
           "hi": "10वीं अंकों की मेरिट से चयन (कोई परीक्षा नहीं); 10वीं तक स्थानीय भाषा व साइकिल चलाना आवश्यक।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -814,12 +2948,20 @@
       "level": "central",
       "vacancies": 25000,
       "vacancies_text": "25,000+ (All India AROs)",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-11-30",
       "application_start": "2026-12-01",
       "last_date": "2027-01-20",
       "application_mode": "online",
-      "application_fee": { "general": 250, "ews": 250, "obc": 250, "sc": 250, "st": 250 },
+      "application_fee": {
+        "general": 250,
+        "ews": 250,
+        "obc": 250,
+        "sc": 250,
+        "st": 250
+      },
       "salary_or_pay_level": {
         "text_en": "₹30,000 – ₹40,000 / month + ₹10.04 Lakh Seva Nidhi after 4 yrs",
         "text_hi": "₹30,000 – ₹40,000 / माह + 4 वर्ष बाद ₹10.04 लाख सेवा निधि",
@@ -836,7 +2978,15 @@
           "min_age": 17.5,
           "max_age": 21,
           "age_as_on_date": "2027-04-01",
-          "relaxations": { "obc_ncl": 0, "sc": 0, "st": 0, "ews": 0, "pwd": { "default": 0 } }
+          "relaxations": {
+            "obc_ncl": 0,
+            "sc": 0,
+            "st": 0,
+            "ews": 0,
+            "pwd": {
+              "default": 0
+            }
+          }
         },
         "qualification": {
           "minimum_level": "10th",
@@ -847,8 +2997,12 @@
           "final_year_allowed": false
         },
         "gender": "any",
-        "marital_status_allowed": ["unmarried"],
-        "nationality_allowed": ["indian"],
+        "marital_status_allowed": [
+          "unmarried"
+        ],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": false,
         "physical_standards": {
@@ -867,7 +3021,11 @@
           "en": "Unmarried Indian citizens; minimum 45% aggregate in 10th (33% per subject). Regional height relaxations apply.",
           "hi": "अविवाहित भारतीय नागरिक; 10वीं में न्यूनतम 45% अंक व शारीरिक मानक आवश्यक।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_domicile"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_domicile"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -886,12 +3044,20 @@
       "level": "central",
       "vacancies": 3000,
       "vacancies_text": "3,000+",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-12-06",
       "application_start": "2026-12-08",
       "last_date": "2027-01-14",
       "application_mode": "online",
-      "application_fee": { "general": 550, "ews": 550, "obc": 550, "sc": 550, "st": 550 },
+      "application_fee": {
+        "general": 550,
+        "ews": 550,
+        "obc": 550,
+        "sc": 550,
+        "st": 550
+      },
       "salary_or_pay_level": {
         "text_en": "₹30,000 – ₹40,000 / month + Seva Nidhi package",
         "text_hi": "₹30,000 – ₹40,000 / माह + सेवा निधि पैकेज",
@@ -904,18 +3070,31 @@
       "last_verified_at": "2026-12-12T02:00:00+05:30",
       "status": "open",
       "eligibility": {
-        "age": { "min_age": 17.5, "max_age": 21, "age_as_on_date": "2027-05-01", "relaxations": {} },
+        "age": {
+          "min_age": 17.5,
+          "max_age": 21,
+          "age_as_on_date": "2027-05-01",
+          "relaxations": {}
+        },
         "qualification": {
           "minimum_level": "12th",
-          "allowed_streams": ["science", "pcm", "engineering"],
+          "allowed_streams": [
+            "science",
+            "pcm",
+            "engineering"
+          ],
           "minimum_percentage": 50,
           "cgpa_conversion_formula": null,
           "required_certifications": [],
           "final_year_allowed": false
         },
         "gender": "any",
-        "marital_status_allowed": ["unmarried"],
-        "nationality_allowed": ["indian"],
+        "marital_status_allowed": [
+          "unmarried"
+        ],
+        "nationality_allowed": [
+          "indian"
+        ],
         "physical_standards": {
           "min_height_cm_male": 157,
           "min_height_cm_female": 152,
@@ -929,7 +3108,11 @@
           "en": "10+2 passed with Maths & Physics and one of Chemistry/Biology/Computer Science.",
           "hi": "गणित और भौतिकी के साथ 12वीं विज्ञान उत्तीर्ण।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_domicile"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_domicile"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -948,12 +3131,20 @@
       "level": "central",
       "vacancies": 3500,
       "vacancies_text": "3,500 (Approx.)",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-12-01",
       "application_start": "2026-12-03",
       "last_date": "2027-01-18",
       "application_mode": "online",
-      "application_fee": { "general": 550, "ews": 550, "obc": 550, "sc": 550, "st": 550 },
+      "application_fee": {
+        "general": 550,
+        "ews": 550,
+        "obc": 550,
+        "sc": 550,
+        "st": 550
+      },
       "salary_or_pay_level": {
         "text_en": "₹30,000 – ₹40,000 / month + Seva Nidhi",
         "text_hi": "₹30,000 – ₹40,000 / माह + सेवा निधि",
@@ -966,7 +3157,12 @@
       "last_verified_at": "2026-12-12T02:00:00+05:30",
       "status": "open",
       "eligibility": {
-        "age": { "min_age": 17.5, "max_age": 21, "age_as_on_date": "2027-01-01", "relaxations": {} },
+        "age": {
+          "min_age": 17.5,
+          "max_age": 21,
+          "age_as_on_date": "2027-01-01",
+          "relaxations": {}
+        },
         "qualification": {
           "minimum_level": "12th",
           "allowed_streams": [],
@@ -976,8 +3172,12 @@
           "final_year_allowed": false
         },
         "gender": "any",
-        "marital_status_allowed": ["unmarried"],
-        "nationality_allowed": ["indian"],
+        "marital_status_allowed": [
+          "unmarried"
+        ],
+        "nationality_allowed": [
+          "indian"
+        ],
         "physical_standards": {
           "min_height_cm_male": 152.5,
           "min_height_cm_female": 152,
@@ -985,13 +3185,18 @@
           "medical_standard_required": true
         },
         "attempts_limit": null,
-        "languages_required": ["english"],
+        "languages_required": [
+          "english"
+        ],
         "local_language_required": false,
         "other_conditions": {
           "en": "10+2 with 50% aggregate and 50% in English (or 3-year Engineering Diploma / 2-year Vocational).",
           "hi": "12वीं में कुल 50% व अंग्रेज़ी में 50% अंक (या 3-वर्षीय इंजीनियरिंग डिप्लोमा)।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -1010,12 +3215,23 @@
       "level": "central",
       "vacancies": 1901,
       "vacancies_text": "1,901",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-11-29",
       "application_start": "2026-12-01",
       "last_date": "2027-01-09",
       "application_mode": "online",
-      "application_fee": { "general": 100, "ews": 100, "obc": 100, "sc": 0, "st": 0, "pwd": 0, "female": 0, "ex_serviceman": 0 },
+      "application_fee": {
+        "general": 100,
+        "ews": 100,
+        "obc": 100,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0,
+        "female": 0,
+        "ex_serviceman": 0
+      },
       "salary_or_pay_level": {
         "text_en": "Pay Level 2–6 (₹30,000 – ₹62,000 / month)",
         "text_hi": "पे लेवल 2–6 (₹30,000 – ₹62,000 / माह)",
@@ -1032,18 +3248,34 @@
           "min_age": 18,
           "max_age": 28,
           "age_as_on_date": "2027-01-09",
-          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "pwd": { "default": 10 }, "ex_serviceman": 3 }
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "pwd": {
+              "default": 10
+            },
+            "ex_serviceman": 3
+          }
         },
         "qualification": {
           "minimum_level": "iti",
-          "allowed_streams": ["iti", "diploma", "science", "engineering", "vocational"],
+          "allowed_streams": [
+            "iti",
+            "diploma",
+            "science",
+            "engineering",
+            "vocational"
+          ],
           "minimum_percentage": null,
           "cgpa_conversion_formula": null,
           "required_certifications": [],
           "final_year_allowed": false
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "physical_standards": null,
         "attempts_limit": null,
         "languages_required": [],
@@ -1052,7 +3284,11 @@
           "en": "ITI for Technician-A; B.Sc or 3-year Engineering Diploma for STA-B.",
           "hi": "टेक्नीशियन-A हेतु ITI; STA-B हेतु B.Sc या 3-वर्षीय इंजीनियरिंग डिप्लोमा।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -1071,12 +3307,22 @@
       "level": "central",
       "vacancies": 303,
       "vacancies_text": "303",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-12-03",
       "application_start": "2026-12-04",
       "last_date": "2027-01-16",
       "application_mode": "online",
-      "application_fee": { "general": 250, "ews": 250, "obc": 250, "sc": 0, "st": 0, "pwd": 0, "female": 0 },
+      "application_fee": {
+        "general": 250,
+        "ews": 250,
+        "obc": 250,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0,
+        "female": 0
+      },
       "salary_or_pay_level": {
         "text_en": "Pay Level 10 (₹56,100 basic, ~₹95,000 / month gross)",
         "text_hi": "पे लेवल 10 (~₹95,000 / माह सकल वेतन)",
@@ -1093,11 +3339,26 @@
           "min_age": 18,
           "max_age": 28,
           "age_as_on_date": "2027-01-16",
-          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "pwd": { "default": 10 }, "ex_serviceman": 5 }
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "pwd": {
+              "default": 10
+            },
+            "ex_serviceman": 5
+          }
         },
         "qualification": {
           "minimum_level": "graduate",
-          "allowed_streams": ["engineering", "b.tech", "b.e.", "cse", "ece", "mechanical"],
+          "allowed_streams": [
+            "engineering",
+            "b.tech",
+            "b.e.",
+            "cse",
+            "ece",
+            "mechanical"
+          ],
           "minimum_percentage": 65,
           "cgpa_conversion_formula": {
             "multiplier": 10,
@@ -1109,7 +3370,9 @@
           "final_year_allowed": false
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "physical_standards": null,
         "attempts_limit": null,
         "languages_required": [],
@@ -1118,7 +3381,11 @@
           "en": "BE/B.Tech in First Class with minimum 65% marks or CGPA 6.84/10.",
           "hi": "BE/B.Tech में न्यूनतम 65% अंक या CGPA 6.84/10 आवश्यक।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -1137,12 +3404,22 @@
       "level": "state",
       "vacancies": 220,
       "vacancies_text": "220",
-      "job_location_states": ["Uttar Pradesh"],
+      "job_location_states": [
+        "Uttar Pradesh"
+      ],
       "notification_date": "2026-12-01",
       "application_start": "2026-12-02",
       "last_date": "2027-01-19",
       "application_mode": "online",
-      "application_fee": { "general": 125, "ews": 125, "obc": 125, "sc": 65, "st": 65, "pwd": 25, "ex_serviceman": 65 },
+      "application_fee": {
+        "general": 125,
+        "ews": 125,
+        "obc": 125,
+        "sc": 65,
+        "st": 65,
+        "pwd": 25,
+        "ex_serviceman": 65
+      },
       "salary_or_pay_level": {
         "text_en": "Pay Level 10 (₹56,100 – ₹1,77,500)",
         "text_hi": "पे लेवल 10 (₹56,100 – ₹1,77,500)",
@@ -1164,7 +3441,9 @@
             "sc": 5,
             "st": 5,
             "ews": 0,
-            "pwd": { "default": 15 },
+            "pwd": {
+              "default": 15
+            },
             "ex_serviceman": 5
           }
         },
@@ -1177,7 +3456,9 @@
           "final_year_allowed": false
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": true,
         "physical_standards": null,
@@ -1188,7 +3469,12 @@
           "en": "Out-of-state candidates can apply under General category; UP domicile required for OBC/SC/ST/EWS reservation & age relaxation.",
           "hi": "अन्य राज्यों के अभ्यर्थी सामान्य वर्ग में आवेदन कर सकते हैं; आरक्षण हेतु यूपी निवास आवश्यक।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_domicile", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_domicile",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -1207,12 +3493,21 @@
       "level": "state",
       "vacancies": 4700,
       "vacancies_text": "4,700",
-      "job_location_states": ["Uttar Pradesh"],
+      "job_location_states": [
+        "Uttar Pradesh"
+      ],
       "notification_date": "2026-11-26",
       "application_start": "2026-11-28",
       "last_date": "2026-12-26",
       "application_mode": "online",
-      "application_fee": { "general": 25, "ews": 25, "obc": 25, "sc": 25, "st": 25, "pwd": 25 },
+      "application_fee": {
+        "general": 25,
+        "ews": 25,
+        "obc": 25,
+        "sc": 25,
+        "st": 25,
+        "pwd": 25
+      },
       "salary_or_pay_level": {
         "text_en": "Pay Level 3 (₹21,700 – ₹69,100)",
         "text_hi": "पे लेवल 3 (₹21,700 – ₹69,100)",
@@ -1229,29 +3524,47 @@
           "min_age": 18,
           "max_age": 40,
           "age_as_on_date": "2027-07-01",
-          "relaxations": { "obc_ncl": 5, "sc": 5, "st": 5, "pwd": { "default": 15 }, "ex_serviceman": 3 }
+          "relaxations": {
+            "obc_ncl": 5,
+            "sc": 5,
+            "st": 5,
+            "pwd": {
+              "default": 15
+            },
+            "ex_serviceman": 3
+          }
         },
         "qualification": {
           "minimum_level": "12th",
           "allowed_streams": [],
           "minimum_percentage": null,
           "cgpa_conversion_formula": null,
-          "required_certifications": ["ccc"],
+          "required_certifications": [
+            "ccc"
+          ],
           "final_year_allowed": false
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": "Uttar Pradesh",
         "domicile_required_for_category_relaxation": true,
         "physical_standards": null,
         "attempts_limit": null,
-        "languages_required": ["hindi"],
+        "languages_required": [
+          "hindi"
+        ],
         "local_language_required": true,
         "other_conditions": {
           "en": "Valid UPSSSC PET scorecard + 12th pass + NIELIT CCC computer certificate required.",
           "hi": "UPSSSC PET स्कोरकार्ड + 12वीं पास + NIELIT CCC कंप्यूटर प्रमाण पत्र आवश्यक।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_domicile"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_domicile"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -1270,12 +3583,20 @@
       "level": "state",
       "vacancies": 19220,
       "vacancies_text": "19,220",
-      "job_location_states": ["Uttar Pradesh"],
+      "job_location_states": [
+        "Uttar Pradesh"
+      ],
       "notification_date": "2026-12-01",
       "application_start": "2026-12-02",
       "last_date": "2027-01-11",
       "application_mode": "online",
-      "application_fee": { "general": 400, "ews": 400, "obc": 400, "sc": 400, "st": 400 },
+      "application_fee": {
+        "general": 400,
+        "ews": 400,
+        "obc": 400,
+        "sc": 400,
+        "st": 400
+      },
       "salary_or_pay_level": {
         "text_en": "Pay Level 3 (₹21,700 basic, ~₹32,000 / month)",
         "text_hi": "पे लेवल 3 (~₹32,000 / माह वेतन)",
@@ -1298,7 +3619,10 @@
             "st": 5,
             "ews": 0,
             "ex_serviceman": 3,
-            "domicile_state_relaxation": { "state": "Uttar Pradesh", "years": 0 }
+            "domicile_state_relaxation": {
+              "state": "Uttar Pradesh",
+              "years": 0
+            }
           }
         },
         "qualification": {
@@ -1310,7 +3634,9 @@
           "final_year_allowed": false
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": true,
         "physical_standards": {
@@ -1322,13 +3648,20 @@
           "medical_standard_required": true
         },
         "attempts_limit": null,
-        "languages_required": ["hindi"],
+        "languages_required": [
+          "hindi"
+        ],
         "local_language_required": true,
         "other_conditions": {
           "en": "Female max age is 25 yrs. Height 168 cm (Male), 152 cm (Female); Chest 79–84 cm (Male).",
           "hi": "महिला अधिकतम आयु 25 वर्ष। लंबाई पुरुष 168 सेमी, महिला 152 सेमी; सीना 79–84 सेमी।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_domicile", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_domicile",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -1347,12 +3680,22 @@
       "level": "state",
       "vacancies": 26500,
       "vacancies_text": "26,500",
-      "job_location_states": ["Bihar"],
+      "job_location_states": [
+        "Bihar"
+      ],
       "notification_date": "2026-12-02",
       "application_start": "2026-12-04",
       "last_date": "2027-01-08",
       "application_mode": "online",
-      "application_fee": { "general": 750, "ews": 750, "obc": 750, "sc": 200, "st": 200, "pwd": 200, "female": 200 },
+      "application_fee": {
+        "general": 750,
+        "ews": 750,
+        "obc": 750,
+        "sc": 200,
+        "st": 200,
+        "pwd": 200,
+        "female": 200
+      },
       "salary_or_pay_level": {
         "text_en": "₹25,000 – ₹32,000 basic (~₹40,000 – ₹52,000 / month gross)",
         "text_hi": "₹40,000 – ₹52,000 / माह कुल वेतन",
@@ -1369,18 +3712,30 @@
           "min_age": 18,
           "max_age": 37,
           "age_as_on_date": "2027-08-01",
-          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "pwd": { "default": 10 }, "widow_divorced_women": 3 }
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "pwd": {
+              "default": 10
+            },
+            "widow_divorced_women": 3
+          }
         },
         "qualification": {
           "minimum_level": "graduate",
           "allowed_streams": [],
           "minimum_percentage": 50,
           "cgpa_conversion_formula": null,
-          "required_certifications": ["ctet"],
+          "required_certifications": [
+            "ctet"
+          ],
           "final_year_allowed": false
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "domicile_state_required": null,
         "domicile_required_for_category_relaxation": true,
         "physical_standards": null,
@@ -1391,7 +3746,11 @@
           "en": "Requires B.Ed / D.El.Ed along with CTET or Bihar STET qualification.",
           "hi": "B.Ed / D.El.Ed के साथ CTET या बिहार STET उत्तीर्ण होना आवश्यक।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -1410,12 +3769,21 @@
       "level": "central",
       "vacancies": 100000,
       "vacancies_text": "1,00,000+",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-11-22",
       "application_start": "2026-11-22",
       "last_date": "2026-12-31",
       "application_mode": "online",
-      "application_fee": { "general": 0, "ews": 0, "obc": 0, "sc": 0, "st": 0, "pwd": 0 },
+      "application_fee": {
+        "general": 0,
+        "ews": 0,
+        "obc": 0,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0
+      },
       "salary_or_pay_level": {
         "text_en": "₹5,000 / month stipend + ₹6,000 one-time grant",
         "text_hi": "₹5,000 / माह स्टाइपेंड + ₹6,000 एकमुश्त अनुदान",
@@ -1432,7 +3800,14 @@
           "min_age": 21,
           "max_age": 24,
           "age_as_on_date": "2026-12-31",
-          "relaxations": { "obc_ncl": 0, "sc": 0, "st": 0, "pwd": { "default": 0 } }
+          "relaxations": {
+            "obc_ncl": 0,
+            "sc": 0,
+            "st": 0,
+            "pwd": {
+              "default": 0
+            }
+          }
         },
         "qualification": {
           "minimum_level": "10th",
@@ -1443,7 +3818,9 @@
           "final_year_allowed": false
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "physical_standards": null,
         "attempts_limit": null,
         "languages_required": [],
@@ -1452,7 +3829,11 @@
           "en": "Family annual income must not exceed ₹8 lakh; not in full-time employment or education; no immediate family member is a permanent govt employee.",
           "hi": "पारिवारिक आय ₹8 लाख से अधिक न हो; पूर्णकालिक नौकरी/पढ़ाई या परिवार में सरकारी नौकरी न हो।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_bank"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_bank"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -1471,12 +3852,21 @@
       "level": "central",
       "vacancies": 50000,
       "vacancies_text": "50,000+ active seats",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-11-15",
       "application_start": "2026-11-15",
       "last_date": "2027-03-31",
       "application_mode": "online",
-      "application_fee": { "general": 0, "ews": 0, "obc": 0, "sc": 0, "st": 0, "pwd": 0 },
+      "application_fee": {
+        "general": 0,
+        "ews": 0,
+        "obc": 0,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0
+      },
       "salary_or_pay_level": {
         "text_en": "₹7,000 – ₹15,000 / month stipend",
         "text_hi": "₹7,000 – ₹15,000 / माह स्टाइपेंड",
@@ -1493,7 +3883,14 @@
           "min_age": 18,
           "max_age": 28,
           "age_as_on_date": "2027-01-01",
-          "relaxations": { "obc_ncl": 3, "sc": 5, "st": 5, "pwd": { "default": 10 } }
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "pwd": {
+              "default": 10
+            }
+          }
         },
         "qualification": {
           "minimum_level": "10th",
@@ -1504,7 +3901,9 @@
           "final_year_allowed": false
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "physical_standards": null,
         "attempts_limit": null,
         "languages_required": [],
@@ -1513,7 +3912,11 @@
           "en": "Paid on-the-job training across Railways, PSUs, Banks, and private factories.",
           "hi": "रेलवे, पीएसयू, बैंक व निजी कंपनियों में सवेतन प्रशिक्षण।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_bank"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_bank"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -1532,12 +3935,26 @@
       "level": "private",
       "vacancies": 2500,
       "vacancies_text": "2,500+",
-      "job_location_states": ["Karnataka", "Maharashtra", "Telangana", "Uttar Pradesh", "Tamil Nadu", "Delhi"],
+      "job_location_states": [
+        "Karnataka",
+        "Maharashtra",
+        "Telangana",
+        "Uttar Pradesh",
+        "Tamil Nadu",
+        "Delhi"
+      ],
       "notification_date": "2026-12-01",
       "application_start": "2026-12-01",
       "last_date": "2026-12-29",
       "application_mode": "online",
-      "application_fee": { "general": 0, "ews": 0, "obc": 0, "sc": 0, "st": 0, "pwd": 0 },
+      "application_fee": {
+        "general": 0,
+        "ews": 0,
+        "obc": 0,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0
+      },
       "salary_or_pay_level": {
         "text_en": "₹3.5 – ₹7.5 LPA (₹29,000 – ₹62,500 / month)",
         "text_hi": "₹3.5 – ₹7.5 लाख वार्षिक पैकेज",
@@ -1550,26 +3967,47 @@
       "last_verified_at": "2026-12-12T02:00:00+05:30",
       "status": "open",
       "eligibility": {
-        "age": { "min_age": 20, "max_age": 30, "age_as_on_date": "2026-12-29", "relaxations": {} },
+        "age": {
+          "min_age": 20,
+          "max_age": 30,
+          "age_as_on_date": "2026-12-29",
+          "relaxations": {}
+        },
         "qualification": {
           "minimum_level": "diploma",
-          "allowed_streams": ["engineering", "science", "vocational", "b.tech", "b.sc", "cse", "bca", "mca"],
+          "allowed_streams": [
+            "engineering",
+            "science",
+            "vocational",
+            "b.tech",
+            "b.sc",
+            "cse",
+            "bca",
+            "mca"
+          ],
           "minimum_percentage": 60,
           "cgpa_conversion_formula": null,
           "required_certifications": [],
           "final_year_allowed": true
         },
         "gender": "any",
-        "nationality_allowed": ["indian"],
+        "nationality_allowed": [
+          "indian"
+        ],
         "physical_standards": null,
         "attempts_limit": null,
-        "languages_required": ["english"],
+        "languages_required": [
+          "english"
+        ],
         "local_language_required": false,
         "other_conditions": {
           "en": "Never pay any interview or placement fee for private sector jobs on NCS.",
           "hi": "निजी नौकरी के इंटरव्यू के लिए कभी कोई शुल्क न दें।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet"
+        ],
         "eligibility_confidence": "structured"
       }
     },
@@ -1588,12 +4026,21 @@
       "level": "central",
       "vacancies": null,
       "vacancies_text": "Qualifying Eligibility Exam (JRF + Asst. Prof)",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-12-05",
       "application_start": "2026-12-06",
       "last_date": "2027-01-10",
       "application_mode": "online",
-      "application_fee": { "general": 1150, "ews": 600, "obc": 600, "sc": 325, "st": 325, "pwd": 325 },
+      "application_fee": {
+        "general": 1150,
+        "ews": 600,
+        "obc": 600,
+        "sc": 325,
+        "st": 325,
+        "pwd": 325
+      },
       "salary_or_pay_level": {
         "text_en": "JRF Fellowship ₹37,000 – ₹42,000 / month + HRA",
         "text_hi": "JRF फेलोशिप ₹37,000 – ₹42,000 / माह + HRA",
@@ -1606,14 +4053,35 @@
       "last_verified_at": "2026-12-12T02:00:00+05:30",
       "status": "open",
       "eligibility": {
-        "age": { "min_age": null, "max_age": 30, "age_as_on_date": "2027-01-01", "relaxations": { "obc_ncl": 5, "sc": 5, "st": 5, "pwd": { "default": 5 } } },
-        "qualification": { "minimum_level": "post_graduate", "allowed_streams": [], "minimum_percentage": 55, "final_year_allowed": true },
+        "age": {
+          "min_age": null,
+          "max_age": 30,
+          "age_as_on_date": "2027-01-01",
+          "relaxations": {
+            "obc_ncl": 5,
+            "sc": 5,
+            "st": 5,
+            "pwd": {
+              "default": 5
+            }
+          }
+        },
+        "qualification": {
+          "minimum_level": "post_graduate",
+          "allowed_streams": [],
+          "minimum_percentage": 55,
+          "final_year_allowed": true
+        },
         "gender": "any",
         "other_conditions": {
           "en": "Subject-wise exemptions and Assistant Professor no-upper-age rules are inside the official Information Bulletin PDF.",
           "hi": "विषयवार छूट व सहायक प्रोफेसर आयु नियम आधिकारिक PDF बुलेटिन में देखें।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet", "doc_caste"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
         "eligibility_confidence": "needs_manual_review"
       }
     },
@@ -1632,12 +4100,17 @@
       "level": "central",
       "vacancies": null,
       "vacancies_text": "Department-wise notifications",
-      "job_location_states": ["all_india"],
+      "job_location_states": [
+        "all_india"
+      ],
       "notification_date": "2026-12-08",
       "application_start": "2026-12-08",
       "last_date": "2027-01-25",
       "application_mode": "both",
-      "application_fee": { "note_en": "Varies by participating ministry.", "note_hi": "संबंधित मंत्रालय के अनुसार।" },
+      "application_fee": {
+        "note_en": "Varies by participating ministry.",
+        "note_hi": "संबंधित मंत्रालय के अनुसार।"
+      },
       "salary_or_pay_level": {
         "text_en": "As per 7th CPC Pay Matrix (Level 1–7)",
         "text_hi": "7वें वेतन आयोग (लेवल 1–7) के अनुसार",
@@ -1654,7 +4127,10 @@
           "en": "Multi-department drive: verify exact post rules in the linked official department notice.",
           "hi": "विभिन्न विभागों की भर्ती: संबंधित विभाग की आधिकारिक सूचना अवश्य पढ़ें।"
         },
-        "documents_required": ["doc_identity", "doc_marksheet"],
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet"
+        ],
         "eligibility_confidence": "needs_manual_review"
       }
     }
