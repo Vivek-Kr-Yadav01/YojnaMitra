@@ -1,8 +1,101 @@
 {
-  "generated_at": "2026-12-16T11:59:14.230Z",
+  "generated_at": "2026-12-17T06:47:11.377Z",
   "schema_version": "1.0",
-  "total_archived": 1,
+  "total_archived": 2,
   "archived_jobs": [
+    {
+      "id": "rrb_ntpc_2026",
+      "notification_number": "CEN-05/2026-NTPC",
+      "title": {
+        "en": "RRB NTPC (Station Master, Goods Manager & Ticket Clerk)",
+        "hi": "रेलवे RRB NTPC (स्टेशन मास्टर व क्लर्क भर्ती)"
+      },
+      "organisation": "Railway Recruitment Boards (Indian Railways)",
+      "department": "Ministry of Railways",
+      "source_site": "rrbapply.gov.in",
+      "source_type": "official",
+      "post_type": "railway",
+      "level": "central",
+      "vacancies": 11558,
+      "vacancies_text": "11,558",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-11-18",
+      "application_start": "2026-11-19",
+      "last_date": "2026-12-16",
+      "exam_date": "2027-02-20",
+      "application_mode": "online",
+      "application_fee": {
+        "general": 500,
+        "ews": 250,
+        "obc": 500,
+        "sc": 250,
+        "st": 250,
+        "pwd": 250,
+        "female": 250,
+        "ex_serviceman": 250,
+        "note_en": "₹400 refunded for Gen/OBC and ₹250 full refund for SC/ST/EBC/Female after CBT-1.",
+        "note_hi": "CBT-1 में उपस्थित होने पर सामान्य/OBC को ₹400 व SC/ST/EBC/महिला को ₹250 रिफंड।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "₹32,000 – ₹60,000 / month (Pay Level 2–6)",
+        "text_hi": "₹32,000 – ₹60,000 / माह (लेवल 2–6)",
+        "min_monthly_inr": 32000,
+        "max_monthly_inr": 60000
+      },
+      "official_notification_url": "https://www.rrbapply.gov.in",
+      "official_apply_url": "https://www.rrbapply.gov.in",
+      "source_page_url": "https://www.rrbapply.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "expired",
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 33,
+          "age_as_on_date": "2027-01-01",
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": {
+              "default": 10
+            },
+            "ex_serviceman": 3,
+            "widow_divorced_women": 5
+          }
+        },
+        "qualification": {
+          "minimum_level": "12th",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": [
+          "indian"
+        ],
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "12th pass posts age 18–30; Graduate level posts (Station Master, Goods Manager) age 18–33.",
+          "hi": "12वीं स्तर पदों हेतु आयु 18–30 वर्ष; स्नातक स्तर पदों हेतु 18–33 वर्ष।"
+        },
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
+        "eligibility_confidence": "structured"
+      }
+    },
     {
       "id": "ssc_mts_2026_expired",
       "notification_number": "SSC-MTS-2026",
