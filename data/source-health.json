@@ -1,173 +1,173 @@
 {
-  "updated_at": "2026-12-17T06:47:11.377Z",
+  "updated_at": "2026-12-18T06:02:16.777Z",
   "sources": {
     "upsc": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "blocked_manual_entry",
       "lastError": "HTTP 403 access restricted (needs manual entry)"
     },
     "ncs": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-17T06:47:11.377Z",
+      "lastSuccessAt": "2026-12-18T06:02:16.777Z",
       "lastStatus": "ok",
       "lastError": null
     },
     "employment_news": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "ssc": {
-      "consecutiveFailures": 0,
+      "consecutiveFailures": 1,
       "lastSuccessAt": "2026-12-17T06:47:11.377Z",
-      "lastStatus": "ok",
-      "lastError": null
+      "lastStatus": "error",
+      "lastError": "fetch failed"
     },
     "nta": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "rozgar_mela": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "pm_internship": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "HTTP 404"
     },
     "apprenticeship_india": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "blocked_manual_entry",
       "lastError": "HTTP 403 access restricted (needs manual entry)"
     },
     "ibps": {
-      "consecutiveFailures": 5,
-      "lastSuccessAt": "2026-12-12T15:13:11.704Z",
-      "lastStatus": "error",
-      "lastError": "fetch failed"
-    },
-    "sbi": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-17T06:47:11.377Z",
+      "lastSuccessAt": "2026-12-18T06:02:16.777Z",
       "lastStatus": "ok",
       "lastError": null
     },
+    "sbi": {
+      "consecutiveFailures": 1,
+      "lastSuccessAt": "2026-12-17T06:47:11.377Z",
+      "lastStatus": "error",
+      "lastError": "HTTP 404"
+    },
     "rbi": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-17T06:47:11.377Z",
+      "lastSuccessAt": "2026-12-18T06:02:16.777Z",
       "lastStatus": "ok",
       "lastError": null
     },
     "nabard": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "rrb": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "india_post": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "HTTP 404"
     },
     "indian_army": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "indian_navy": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "indian_air_force": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "drdo": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "isro": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-17T06:47:11.377Z",
+      "lastSuccessAt": "2026-12-18T06:02:16.777Z",
       "lastStatus": "ok",
       "lastError": null
     },
     "uppsc": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "HTTP 404"
     },
     "upsssc": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "uppbpb": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2026-12-17T06:47:11.377Z",
+      "lastSuccessAt": "2026-12-18T06:02:16.777Z",
       "lastStatus": "ok",
       "lastError": null
     },
     "bpsc": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "agg_freejobalert": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "blocked_manual_entry",
       "lastError": "HTTP 403 access restricted (needs manual entry)"
     },
     "agg_sarkariresult": {
-      "consecutiveFailures": 6,
-      "lastSuccessAt": null,
-      "lastStatus": "blocked_manual_entry",
-      "lastError": "HTTP 403 access restricted (needs manual entry)"
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-12-18T06:02:16.777Z",
+      "lastStatus": "ok",
+      "lastError": null
     },
     "agg_rojgarresult": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "blocked_manual_entry",
       "lastError": "HTTP 403 access restricted (needs manual entry)"
     },
     "agg_jagranjosh": {
-      "consecutiveFailures": 6,
+      "consecutiveFailures": 7,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "HTTP 404"
     },
     "agg_adda247": {
-      "consecutiveFailures": 6,
-      "lastSuccessAt": null,
-      "lastStatus": "blocked_manual_entry",
-      "lastError": "HTTP 403 access restricted (needs manual entry)"
+      "consecutiveFailures": 0,
+      "lastSuccessAt": "2026-12-18T06:02:16.777Z",
+      "lastStatus": "ok",
+      "lastError": null
     }
   }
 }
