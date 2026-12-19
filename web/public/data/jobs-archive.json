@@ -1,8 +1,125 @@
 {
-  "generated_at": "2026-12-18T06:02:16.777Z",
+  "generated_at": "2026-12-19T05:49:59.531Z",
   "schema_version": "1.0",
-  "total_archived": 2,
+  "total_archived": 3,
   "archived_jobs": [
+    {
+      "id": "ssc_cgl_2026",
+      "notification_number": "SSC-CGL-2026",
+      "title": {
+        "en": "SSC Combined Graduate Level (CGL) Group B & C",
+        "hi": "SSC संयुक्त स्नातक स्तरीय (CGL) ग्रुप B व C भर्ती"
+      },
+      "organisation": "Staff Selection Commission (SSC)",
+      "department": "Central Ministries / Income Tax / CBI / MEA",
+      "source_site": "ssc.gov.in",
+      "source_type": "official",
+      "post_type": "government",
+      "level": "central",
+      "vacancies": 17727,
+      "vacancies_text": "17,727",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-11-20",
+      "application_start": "2026-11-21",
+      "last_date": "2026-12-18",
+      "exam_date": "2027-02-10",
+      "application_mode": "online",
+      "application_fee": {
+        "general": 100,
+        "ews": 100,
+        "obc": 100,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0,
+        "female": 0,
+        "ex_serviceman": 0,
+        "note_en": "₹100 for Gen/OBC/EWS male; free for Women, SC, ST, PwD & ESM.",
+        "note_hi": "सामान्य/OBC/EWS पुरुष ₹100; महिला, SC, ST, दिव्यांग व पूर्व सैनिक निःशुल्क।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "Pay Level 4–8 (₹45,000 – ₹85,000 / month gross)",
+        "text_hi": "पे लेवल 4–8 (₹45,000 – ₹85,000 / माह सकल)",
+        "min_monthly_inr": 45000,
+        "max_monthly_inr": 85000
+      },
+      "official_notification_url": "https://ssc.gov.in",
+      "official_apply_url": "https://ssc.gov.in",
+      "source_page_url": "https://ssc.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "expired",
+      "helpline": {
+        "phone": "011-24363343",
+        "email": null
+      },
+      "apply_steps": [
+        {
+          "step": 1,
+          "en": "Create or log in with SSC OTR at ssc.gov.in.",
+          "hi": "ssc.gov.in पर SSC OTR से लॉगिन करें।"
+        },
+        {
+          "step": 2,
+          "en": "Capture live webcam photo and upload signature.",
+          "hi": "लाइव वेबकैम फोटो और हस्ताक्षर अपलोड करें।"
+        },
+        {
+          "step": 3,
+          "en": "Select exam cities and submit fee.",
+          "hi": "परीक्षा शहर चुनें और शुल्क जमा करें।"
+        }
+      ],
+      "eligibility": {
+        "age": {
+          "min_age": 18,
+          "max_age": 32,
+          "age_as_on_date": "2027-01-01",
+          "relaxations": {
+            "obc_ncl": 3,
+            "sc": 5,
+            "st": 5,
+            "ews": 0,
+            "pwd": {
+              "default": 10
+            },
+            "ex_serviceman": 3,
+            "widow_divorced_women": 3
+          }
+        },
+        "qualification": {
+          "minimum_level": "graduate",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "marital_status_allowed": [],
+        "nationality_allowed": [
+          "indian"
+        ],
+        "category_reservation": null,
+        "domicile_state_required": null,
+        "domicile_required_for_category_relaxation": false,
+        "area_type_required": null,
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Post-wise upper age varies between 27, 30, and 32 years; check post table in notification.",
+          "hi": "पद के अनुसार अधिकतम आयु 27, 30 या 32 वर्ष है; अधिसूचना तालिका देखें।"
+        },
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_caste"
+        ],
+        "eligibility_confidence": "structured"
+      }
+    },
     {
       "id": "rrb_ntpc_2026",
       "notification_number": "CEN-05/2026-NTPC",
