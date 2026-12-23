@@ -1,244 +1,250 @@
 {
-  "updated_at": "2026-12-22T07:11:00.515Z",
+  "updated_at": "2026-12-23T06:45:58.401Z",
   "failing_three_runs": [
     {
       "sourceId": "upsc",
-      "error": "fetch failed",
-      "consecutiveFailures": 11
+      "error": "HTTP 403 access restricted (needs manual entry)",
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "employment_news",
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "ssc",
       "error": "fetch failed",
-      "consecutiveFailures": 5
+      "consecutiveFailures": 6
     },
     {
       "sourceId": "nta",
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "rozgar_mela",
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "pm_internship",
       "error": "HTTP 404",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "apprenticeship_india",
       "error": "HTTP 403 access restricted (needs manual entry)",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "sbi",
       "error": "HTTP 404",
-      "consecutiveFailures": 5
+      "consecutiveFailures": 6
     },
     {
       "sourceId": "nabard",
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "rrb",
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "india_post",
       "error": "HTTP 404",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "indian_army",
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "indian_navy",
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "indian_air_force",
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "drdo",
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "uppsc",
-      "error": "fetch failed",
-      "consecutiveFailures": 11
+      "error": "HTTP 404",
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "upsssc",
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "bpsc",
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "agg_freejobalert",
       "error": "HTTP 403 access restricted (needs manual entry)",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "agg_rojgarresult",
       "error": "HTTP 403 access restricted (needs manual entry)",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "agg_jagranjosh",
       "error": "HTTP 404",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     }
   ],
   "manual_entry_needed": [
     {
       "sourceId": "upsc",
-      "blocked": false,
-      "error": "fetch failed",
-      "consecutiveFailures": 11
+      "blocked": true,
+      "error": "HTTP 403 access restricted (needs manual entry)",
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "employment_news",
       "blocked": false,
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "ssc",
       "blocked": false,
       "error": "fetch failed",
-      "consecutiveFailures": 5
+      "consecutiveFailures": 6
     },
     {
       "sourceId": "nta",
       "blocked": false,
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "rozgar_mela",
       "blocked": false,
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "pm_internship",
       "blocked": false,
       "error": "HTTP 404",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "apprenticeship_india",
       "blocked": true,
       "error": "HTTP 403 access restricted (needs manual entry)",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "sbi",
       "blocked": false,
       "error": "HTTP 404",
-      "consecutiveFailures": 5
+      "consecutiveFailures": 6
     },
     {
       "sourceId": "nabard",
       "blocked": false,
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "rrb",
       "blocked": false,
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "india_post",
       "blocked": false,
       "error": "HTTP 404",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "indian_army",
       "blocked": false,
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "indian_navy",
       "blocked": false,
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "indian_air_force",
       "blocked": false,
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "drdo",
       "blocked": false,
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "uppsc",
       "blocked": false,
-      "error": "fetch failed",
-      "consecutiveFailures": 11
+      "error": "HTTP 404",
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "upsssc",
       "blocked": false,
       "error": "fetch failed",
-      "consecutiveFailures": 11
-    },
-    {
-      "sourceId": "uppbpb",
-      "blocked": false,
-      "error": "fetch failed",
-      "consecutiveFailures": 1
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "bpsc",
       "blocked": false,
       "error": "fetch failed",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "agg_freejobalert",
       "blocked": true,
       "error": "HTTP 403 access restricted (needs manual entry)",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
+    },
+    {
+      "sourceId": "agg_sarkariresult",
+      "blocked": true,
+      "error": "HTTP 403 access restricted (needs manual entry)",
+      "consecutiveFailures": 1
     },
     {
       "sourceId": "agg_rojgarresult",
       "blocked": true,
       "error": "HTTP 403 access restricted (needs manual entry)",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
     },
     {
       "sourceId": "agg_jagranjosh",
       "blocked": false,
       "error": "HTTP 404",
-      "consecutiveFailures": 11
+      "consecutiveFailures": 12
+    },
+    {
+      "sourceId": "agg_adda247",
+      "blocked": true,
+      "error": "HTTP 403 access restricted (needs manual entry)",
+      "consecutiveFailures": 1
     }
   ]
 }
