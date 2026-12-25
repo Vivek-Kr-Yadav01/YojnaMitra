@@ -1,4 +1,4 @@
-const CACHE_NAME = 'yojanamitra-offline-v1';
+const CACHE_NAME = 'yojanamitra-offline-v2';
 const CORE_ASSETS = ['./', './index.html', './manifest.webmanifest', './data/jobs.json'];
 
 self.addEventListener('install', (event) => {
