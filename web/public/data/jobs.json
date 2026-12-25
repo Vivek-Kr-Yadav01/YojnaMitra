@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-24T06:54:29.815Z",
+  "generated_at": "2026-12-25T07:13:42.413Z",
   "schema_version": "1.0",
   "sources_checked": 28,
-  "total_jobs": 90,
+  "total_jobs": 93,
   "jobs": [
     {
       "id": "ncs_registration_flowchart",
@@ -22,7 +22,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -39,7 +39,7 @@
       "official_notification_url": "https://www.ncs.gov.in/assets/pdf/Jobseeker%20registration%20flowchart%201.pdf",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -76,7 +76,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -93,7 +93,7 @@
       "official_notification_url": "https://www.ncs.gov.in/e-migrate",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -130,7 +130,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -147,7 +147,7 @@
       "official_notification_url": "https://www.ncs.gov.in/career-center",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -184,7 +184,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -201,7 +201,7 @@
       "official_notification_url": "https://www.ncs.gov.in/assets/pdf/Employer%20registration%20flowchart%201.pdf",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -238,7 +238,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -255,7 +255,7 @@
       "official_notification_url": "https://www.ncs.gov.in/assets/pdf/Indian%20Staffing%20Federation%20(ISF%20Registration%20Flow).pdf",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -292,7 +292,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -309,7 +309,7 @@
       "official_notification_url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551880912.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-08-12T16%3A19%3A41Z&amp;se=2028-08-12T16%3A24%3A41Z&amp;sr=b&amp;sp=r&amp;sig=mJKe5wHm8M9qExCLEUcuWTncDPnrlUP%2F4u8oKl85HuY%3D",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -346,7 +346,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -363,7 +363,7 @@
       "official_notification_url": "https://www.ncs.gov.in/internationalResources",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -400,7 +400,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -417,7 +417,7 @@
       "official_notification_url": "https://www.ncs.gov.in/careerSchemes",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -454,7 +454,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -471,7 +471,7 @@
       "official_notification_url": "https://www.ncs.gov.in/career-counsellors",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -486,6 +486,546 @@
         ],
         "other_conditions": {
           "en": "Extracted automatically from ncs.gov.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_crp_csa_xvi",
+      "notification_number": null,
+      "title": {
+        "en": "CRP-CSA-XVI",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-25",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_canara_bank_engagement_to_the_posts_of_internal_ombudsma",
+      "notification_number": null,
+      "title": {
+        "en": "Canara Bank Engagement to the posts of Internal Ombudsman and Chief Digital Officer on Contract Basis Registration From 24-Dec-2026",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-25",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/cabocdonov26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_rcf_recruitment_for_the_post_of_officer_finance_e1_grade",
+      "notification_number": null,
+      "title": {
+        "en": "RCF Recruitment for the post of Officer (Finance) E1 Grade Registration From 24-Dec-2026",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-25",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/rcffodec26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_rcf_recruitment_of_operator_chemical_trainee_registratio",
+      "notification_number": null,
+      "title": {
+        "en": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-25",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/rcflocedec26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_nabard_recruitment_to_the_post_of_assistant_manager_regi",
+      "notification_number": null,
+      "title": {
+        "en": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-25",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_ippbl_recruitment_of_junior_associate_no_scale_and_assis",
+      "notification_number": null,
+      "title": {
+        "en": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-25",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/ippblmay26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_rcf_recruitment_of_various_posts_registration_from_19_de",
+      "notification_number": null,
+      "title": {
+        "en": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-25",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/rcflvapdec26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_bom_recruitment_of_generalist_officers_in_scale_ii_regis",
+      "notification_number": null,
+      "title": {
+        "en": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-25",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/bomgeooct26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_crnssbl_recruitment_of_junior_officers_clerical_grade_re",
+      "notification_number": null,
+      "title": {
+        "en": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-25",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/crnssbloct26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
+        },
+        "eligibility_confidence": "needs_manual_review"
+      }
+    },
+    {
+      "id": "ibps_nsel_direct_recruitment_of_various_posts_registration_fr",
+      "notification_number": null,
+      "title": {
+        "en": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
+        "hi": null
+      },
+      "organisation": "Institute of Banking Personnel Selection (IBPS)",
+      "department": "Public Sector Banks / RRBs",
+      "source_site": "ibps.in",
+      "source_type": "official",
+      "post_type": "bank",
+      "level": "central",
+      "vacancies": null,
+      "vacancies_text": "See official notification",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-12-25",
+      "application_start": null,
+      "last_date": null,
+      "exam_date": null,
+      "application_mode": "online",
+      "application_fee": {
+        "general": null,
+        "note_en": "Check official notification PDF for category-wise fee.",
+        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
+      },
+      "salary_or_pay_level": {
+        "text_en": "As per official pay matrix / notification",
+        "min_monthly_inr": null
+      },
+      "official_notification_url": "https://ibpsreg.ibps.in/nseclnove26/",
+      "official_apply_url": "https://www.ibps.in",
+      "source_page_url": "https://www.ibps.in",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
+      "status": "open",
+      "eligibility": {
+        "nationality_allowed": [
+          "indian"
+        ],
+        "documents_required": [
+          "aadhaar_id_proof",
+          "photo_signature",
+          "marksheets_10th_12th",
+          "degree_certificate",
+          "caste_certificate"
+        ],
+        "other_conditions": {
+          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
         },
         "eligibility_confidence": "needs_manual_review"
       }
@@ -508,7 +1048,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -525,7 +1065,7 @@
       "official_notification_url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -562,7 +1102,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -579,7 +1119,7 @@
       "official_notification_url": "https://www.isro.gov.in/URSCRecruitment13.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -616,7 +1156,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -633,7 +1173,7 @@
       "official_notification_url": "https://www.isro.gov.in/NESACRecruitment25.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -670,7 +1210,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -687,7 +1227,7 @@
       "official_notification_url": "https://www.isro.gov.in/DOSRecruitment11.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -724,7 +1264,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -741,7 +1281,7 @@
       "official_notification_url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -778,7 +1318,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -795,7 +1335,7 @@
       "official_notification_url": "https://www.isro.gov.in/ICRB_Recruitment12.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -832,7 +1372,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -849,7 +1389,7 @@
       "official_notification_url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -886,7 +1426,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -903,7 +1443,7 @@
       "official_notification_url": "https://www.isro.gov.in/NESACRecruitment24.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -940,7 +1480,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -957,7 +1497,7 @@
       "official_notification_url": "https://www.isro.gov.in/LPSCRecruitment14.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -994,7 +1534,7 @@
       "job_location_states": [
         "Uttar Pradesh"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1011,7 +1551,7 @@
       "official_notification_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "official_apply_url": "https://uppbpb.gov.in",
       "source_page_url": "https://uppbpb.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1048,7 +1588,7 @@
       "job_location_states": [
         "Uttar Pradesh"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1065,7 +1605,7 @@
       "official_notification_url": "https://uppbpb.gov.in/Home/Manual",
       "official_apply_url": "https://uppbpb.gov.in",
       "source_page_url": "https://uppbpb.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1102,7 +1642,7 @@
       "job_location_states": [
         "Uttar Pradesh"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1119,7 +1659,7 @@
       "official_notification_url": "javascript:void(0);",
       "official_apply_url": "https://uppbpb.gov.in",
       "source_page_url": "https://uppbpb.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1156,7 +1696,7 @@
       "job_location_states": [
         "Uttar Pradesh"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1173,7 +1713,7 @@
       "official_notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
       "official_apply_url": "https://uppbpb.gov.in",
       "source_page_url": "https://uppbpb.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1210,7 +1750,7 @@
       "job_location_states": [
         "Uttar Pradesh"
       ],
-      "notification_date": "2026-12-24",
+      "notification_date": "2026-12-25",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1227,7 +1767,7 @@
       "official_notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
       "official_apply_url": "https://uppbpb.gov.in",
       "source_page_url": "https://uppbpb.gov.in",
-      "last_verified_at": "2026-12-24T06:54:29.815Z",
+      "last_verified_at": "2026-12-25T07:13:42.413Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1444,384 +1984,6 @@
       "official_apply_url": "https://www.ibps.in",
       "source_page_url": "https://www.ibps.in",
       "last_verified_at": "2026-12-23T06:45:58.401Z",
-      "status": "open",
-      "eligibility": {
-        "nationality_allowed": [
-          "indian"
-        ],
-        "documents_required": [
-          "aadhaar_id_proof",
-          "photo_signature",
-          "marksheets_10th_12th",
-          "degree_certificate",
-          "caste_certificate"
-        ],
-        "other_conditions": {
-          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
-        },
-        "eligibility_confidence": "needs_manual_review"
-      }
-    },
-    {
-      "id": "ibps_rcf_recruitment_of_operator_chemical_trainee_registratio",
-      "notification_number": null,
-      "title": {
-        "en": "RCF Recruitment of Operator (Chemical) Trainee Registration From 23-Dec-26",
-        "hi": null
-      },
-      "organisation": "Institute of Banking Personnel Selection (IBPS)",
-      "department": "Public Sector Banks / RRBs",
-      "source_site": "ibps.in",
-      "source_type": "official",
-      "post_type": "bank",
-      "level": "central",
-      "vacancies": null,
-      "vacancies_text": "See official notification",
-      "job_location_states": [
-        "all_india"
-      ],
-      "notification_date": "2026-12-23",
-      "application_start": null,
-      "last_date": null,
-      "exam_date": null,
-      "application_mode": "online",
-      "application_fee": {
-        "general": null,
-        "note_en": "Check official notification PDF for category-wise fee.",
-        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
-      },
-      "salary_or_pay_level": {
-        "text_en": "As per official pay matrix / notification",
-        "min_monthly_inr": null
-      },
-      "official_notification_url": "https://ibpsreg.ibps.in/rcflocedec26/",
-      "official_apply_url": "https://www.ibps.in",
-      "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-23T06:45:58.401Z",
-      "status": "open",
-      "eligibility": {
-        "nationality_allowed": [
-          "indian"
-        ],
-        "documents_required": [
-          "aadhaar_id_proof",
-          "photo_signature",
-          "marksheets_10th_12th",
-          "degree_certificate",
-          "caste_certificate"
-        ],
-        "other_conditions": {
-          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
-        },
-        "eligibility_confidence": "needs_manual_review"
-      }
-    },
-    {
-      "id": "ibps_nabard_recruitment_to_the_post_of_assistant_manager_regi",
-      "notification_number": null,
-      "title": {
-        "en": "NABARD Recruitment to the post of Assistant Manager Registration From 23-Dec-26",
-        "hi": null
-      },
-      "organisation": "Institute of Banking Personnel Selection (IBPS)",
-      "department": "Public Sector Banks / RRBs",
-      "source_site": "ibps.in",
-      "source_type": "official",
-      "post_type": "bank",
-      "level": "central",
-      "vacancies": null,
-      "vacancies_text": "See official notification",
-      "job_location_states": [
-        "all_india"
-      ],
-      "notification_date": "2026-12-23",
-      "application_start": null,
-      "last_date": null,
-      "exam_date": null,
-      "application_mode": "online",
-      "application_fee": {
-        "general": null,
-        "note_en": "Check official notification PDF for category-wise fee.",
-        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
-      },
-      "salary_or_pay_level": {
-        "text_en": "As per official pay matrix / notification",
-        "min_monthly_inr": null
-      },
-      "official_notification_url": "https://ibpsreg.ibps.in/nabrdamdec26/",
-      "official_apply_url": "https://www.ibps.in",
-      "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-23T06:45:58.401Z",
-      "status": "open",
-      "eligibility": {
-        "nationality_allowed": [
-          "indian"
-        ],
-        "documents_required": [
-          "aadhaar_id_proof",
-          "photo_signature",
-          "marksheets_10th_12th",
-          "degree_certificate",
-          "caste_certificate"
-        ],
-        "other_conditions": {
-          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
-        },
-        "eligibility_confidence": "needs_manual_review"
-      }
-    },
-    {
-      "id": "ibps_ippbl_recruitment_of_junior_associate_no_scale_and_assis",
-      "notification_number": null,
-      "title": {
-        "en": "IPPBL Recruitment of Junior Associate (No Scale) and Assistant Manager (Scale-I) Registration From 21-Dec-26",
-        "hi": null
-      },
-      "organisation": "Institute of Banking Personnel Selection (IBPS)",
-      "department": "Public Sector Banks / RRBs",
-      "source_site": "ibps.in",
-      "source_type": "official",
-      "post_type": "bank",
-      "level": "central",
-      "vacancies": null,
-      "vacancies_text": "See official notification",
-      "job_location_states": [
-        "all_india"
-      ],
-      "notification_date": "2026-12-23",
-      "application_start": null,
-      "last_date": null,
-      "exam_date": null,
-      "application_mode": "online",
-      "application_fee": {
-        "general": null,
-        "note_en": "Check official notification PDF for category-wise fee.",
-        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
-      },
-      "salary_or_pay_level": {
-        "text_en": "As per official pay matrix / notification",
-        "min_monthly_inr": null
-      },
-      "official_notification_url": "https://ibpsreg.ibps.in/ippblmay26/",
-      "official_apply_url": "https://www.ibps.in",
-      "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-23T06:45:58.401Z",
-      "status": "open",
-      "eligibility": {
-        "nationality_allowed": [
-          "indian"
-        ],
-        "documents_required": [
-          "aadhaar_id_proof",
-          "photo_signature",
-          "marksheets_10th_12th",
-          "degree_certificate",
-          "caste_certificate"
-        ],
-        "other_conditions": {
-          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
-        },
-        "eligibility_confidence": "needs_manual_review"
-      }
-    },
-    {
-      "id": "ibps_rcf_recruitment_of_various_posts_registration_from_19_de",
-      "notification_number": null,
-      "title": {
-        "en": "RCF Recruitment of Various Posts Registration From 19-Dec-26",
-        "hi": null
-      },
-      "organisation": "Institute of Banking Personnel Selection (IBPS)",
-      "department": "Public Sector Banks / RRBs",
-      "source_site": "ibps.in",
-      "source_type": "official",
-      "post_type": "bank",
-      "level": "central",
-      "vacancies": null,
-      "vacancies_text": "See official notification",
-      "job_location_states": [
-        "all_india"
-      ],
-      "notification_date": "2026-12-23",
-      "application_start": null,
-      "last_date": null,
-      "exam_date": null,
-      "application_mode": "online",
-      "application_fee": {
-        "general": null,
-        "note_en": "Check official notification PDF for category-wise fee.",
-        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
-      },
-      "salary_or_pay_level": {
-        "text_en": "As per official pay matrix / notification",
-        "min_monthly_inr": null
-      },
-      "official_notification_url": "https://ibpsreg.ibps.in/rcflvapdec26/",
-      "official_apply_url": "https://www.ibps.in",
-      "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-23T06:45:58.401Z",
-      "status": "open",
-      "eligibility": {
-        "nationality_allowed": [
-          "indian"
-        ],
-        "documents_required": [
-          "aadhaar_id_proof",
-          "photo_signature",
-          "marksheets_10th_12th",
-          "degree_certificate",
-          "caste_certificate"
-        ],
-        "other_conditions": {
-          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
-        },
-        "eligibility_confidence": "needs_manual_review"
-      }
-    },
-    {
-      "id": "ibps_bom_recruitment_of_generalist_officers_in_scale_ii_regis",
-      "notification_number": null,
-      "title": {
-        "en": "BOM Recruitment of Generalist Officers in Scale II Registration From 16-Dec-26",
-        "hi": null
-      },
-      "organisation": "Institute of Banking Personnel Selection (IBPS)",
-      "department": "Public Sector Banks / RRBs",
-      "source_site": "ibps.in",
-      "source_type": "official",
-      "post_type": "bank",
-      "level": "central",
-      "vacancies": null,
-      "vacancies_text": "See official notification",
-      "job_location_states": [
-        "all_india"
-      ],
-      "notification_date": "2026-12-23",
-      "application_start": null,
-      "last_date": null,
-      "exam_date": null,
-      "application_mode": "online",
-      "application_fee": {
-        "general": null,
-        "note_en": "Check official notification PDF for category-wise fee.",
-        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
-      },
-      "salary_or_pay_level": {
-        "text_en": "As per official pay matrix / notification",
-        "min_monthly_inr": null
-      },
-      "official_notification_url": "https://ibpsreg.ibps.in/bomgeooct26/",
-      "official_apply_url": "https://www.ibps.in",
-      "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-23T06:45:58.401Z",
-      "status": "open",
-      "eligibility": {
-        "nationality_allowed": [
-          "indian"
-        ],
-        "documents_required": [
-          "aadhaar_id_proof",
-          "photo_signature",
-          "marksheets_10th_12th",
-          "degree_certificate",
-          "caste_certificate"
-        ],
-        "other_conditions": {
-          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
-        },
-        "eligibility_confidence": "needs_manual_review"
-      }
-    },
-    {
-      "id": "ibps_crnssbl_recruitment_of_junior_officers_clerical_grade_re",
-      "notification_number": null,
-      "title": {
-        "en": "CRNSSBL Recruitment of Junior Officers (Clerical Grade) Registration From 12-Dec-2026",
-        "hi": null
-      },
-      "organisation": "Institute of Banking Personnel Selection (IBPS)",
-      "department": "Public Sector Banks / RRBs",
-      "source_site": "ibps.in",
-      "source_type": "official",
-      "post_type": "bank",
-      "level": "central",
-      "vacancies": null,
-      "vacancies_text": "See official notification",
-      "job_location_states": [
-        "all_india"
-      ],
-      "notification_date": "2026-12-23",
-      "application_start": null,
-      "last_date": null,
-      "exam_date": null,
-      "application_mode": "online",
-      "application_fee": {
-        "general": null,
-        "note_en": "Check official notification PDF for category-wise fee.",
-        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
-      },
-      "salary_or_pay_level": {
-        "text_en": "As per official pay matrix / notification",
-        "min_monthly_inr": null
-      },
-      "official_notification_url": "https://ibpsreg.ibps.in/crnssbloct26/",
-      "official_apply_url": "https://www.ibps.in",
-      "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-23T06:45:58.401Z",
-      "status": "open",
-      "eligibility": {
-        "nationality_allowed": [
-          "indian"
-        ],
-        "documents_required": [
-          "aadhaar_id_proof",
-          "photo_signature",
-          "marksheets_10th_12th",
-          "degree_certificate",
-          "caste_certificate"
-        ],
-        "other_conditions": {
-          "en": "Extracted automatically from ibps.in. Open official notification to check age, qualification, and deadline."
-        },
-        "eligibility_confidence": "needs_manual_review"
-      }
-    },
-    {
-      "id": "ibps_nsel_direct_recruitment_of_various_posts_registration_fr",
-      "notification_number": null,
-      "title": {
-        "en": "NSEL Direct Recruitment of Various Posts Registration From 09-Dec-2026",
-        "hi": null
-      },
-      "organisation": "Institute of Banking Personnel Selection (IBPS)",
-      "department": "Public Sector Banks / RRBs",
-      "source_site": "ibps.in",
-      "source_type": "official",
-      "post_type": "bank",
-      "level": "central",
-      "vacancies": null,
-      "vacancies_text": "See official notification",
-      "job_location_states": [
-        "all_india"
-      ],
-      "notification_date": "2026-12-22",
-      "application_start": null,
-      "last_date": null,
-      "exam_date": null,
-      "application_mode": "online",
-      "application_fee": {
-        "general": null,
-        "note_en": "Check official notification PDF for category-wise fee.",
-        "note_hi": "श्रेणी-वार शुल्क के लिए आधिकारिक अधिसूचना देखें।"
-      },
-      "salary_or_pay_level": {
-        "text_en": "As per official pay matrix / notification",
-        "min_monthly_inr": null
-      },
-      "official_notification_url": "https://ibpsreg.ibps.in/nseclnove26/",
-      "official_apply_url": "https://www.ibps.in",
-      "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-22T07:11:00.515Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
