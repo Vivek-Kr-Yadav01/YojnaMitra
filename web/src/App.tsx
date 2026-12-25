@@ -1,7 +1,10 @@
-import { Briefcase, CheckSquare, Compass, Sparkles, User } from 'lucide-react';
-import { useState } from 'react';
+import { Bookmark, Briefcase, Home, Landmark, User } from 'lucide-react';
+import { useEffect, useState } from 'react';
+import { Footer } from './components/Footer';
+import { TopNavbar, type NavRoute } from './components/TopNavbar';
 import { AppStrings } from './data/appStrings';
-import { tr } from './i18n';
+import type { JobFeedEnvelope } from './domain/jobTypes';
+import { AboutScreen } from './screens/AboutScreen';
 import { AuthWelcomeScreen } from './screens/AuthWelcomeScreen';
 import { HomeDashboardScreen } from './screens/HomeDashboardScreen';
 import { JobFinderScreen } from './screens/JobFinderScreen';
@@ -17,7 +20,6 @@ import {
 import { TrackerAndSavedScreen } from './screens/TrackerAndSavedScreen';
 import { useYojanaStore } from './state/useYojanaStore';
 
-type MainTab = 'discover' | 'jobs' | 'tracker' | 'mitra' | 'profile';
 type SubScreen = 'none' | 'detail' | 'edit_profile' | 'notifications' | 'rule_tester' | 'admin_studio';
 
 function getInitialDeepLinkedJobId(): string | null {
@@ -29,20 +31,57 @@ function getInitialDeepLinkedJobId(): string | null {
 export function App() {
   const store = useYojanaStore();
   const [deepLinkedJobId] = useState<string | null>(getInitialDeepLinkedJobId);
-  const [mainTab, setMainTab] = useState<MainTab>(() => (deepLinkedJobId ? 'jobs' : 'discover'));
-  const [guestJobsMode, setGuestJobsMode] = useState<boolean>(() => Boolean(deepLinkedJobId));
+  const [activeRoute, setActiveRoute] = useState<NavRoute>(() => (deepLinkedJobId ? 'jobs' : 'home'));
+  const [guestBrowseMode, setGuestBrowseMode] = useState<boolean>(() => Boolean(deepLinkedJobId));
   const [subScreen, setSubScreen] = useState<SubScreen>('none');
-  const [wizardInitialStep, setWizardInitialStep] = useState<number>(0);
   const [selectedOppId, setSelectedOppId] = useState<string | null>(null);
+  const [jobsFeedCount, setJobsFeedCount] = useState<number>(24);
 
   const { persisted } = store;
   const lang = persisted.language;
 
-  const openProfileWizardAt = (stepIdx = 0) => {
-    setWizardInitialStep(stepIdx);
+  useEffect(() => {
+    fetch('./data/jobs.json')
+      .then((r) => (r.ok ? r.json() : null))
+      .then((data: JobFeedEnvelope | null) => {
+        if (data && Array.isArray(data.jobs)) {
+          setJobsFeedCount(data.jobs.filter((j) => j.status !== 'expired').length);
+        }
+      })
+      .catch(() => {
+        // fallback retains seeded count
+      });
+  }, []);
+
+  const openProfileDetails = () => {
     setSubScreen('edit_profile');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
   };
 
+  const navigateTo = (route: NavRoute) => {
+    setSubScreen('none');
+    if (route === 'schemes') {
+      store.setSelectedType('GOVT_SCHEME');
+    } else if (route === 'scholarships') {
+      store.setSelectedType('SCHOLARSHIP');
+    }
+    setActiveRoute(route);
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+    if (route === 'categories') {
+      window.setTimeout(() => {
+        document.getElementById('categories-section')?.scrollIntoView({ behavior: 'smooth' });
+      }, 60);
+    }
+  };
+
+  const openOpportunityDetail = (oppId: string) => {
+    store.markRecentlyViewed(oppId);
+    setSelectedOppId(oppId);
+    setSubScreen('detail');
+    window.scrollTo({ top: 0, behavior: 'smooth' });
+  };
+
+  // Subscreen: Details Entry / Edit Profile
   if (subScreen === 'edit_profile') {
     return (
       <>
@@ -50,25 +89,16 @@ export function App() {
           initialProfile={persisted.profile}
           language={lang}
           isFirstTimeOnboarding={!persisted.profile.onboardingCompleted}
-          initialStep={wizardInitialStep}
           onLanguageChange={store.setLanguage}
           onSaveProfile={(updated) => {
             if (!persisted.signedIn) {
-              store.signInCitizen(updated.fullName || 'Citizen', '', updated);
+              store.signInCitizen(updated.fullName || 'Citizen', updated.mobile || '', updated);
             } else {
               store.saveProfile(updated);
             }
-            setGuestJobsMode(false);
+            setGuestBrowseMode(false);
             setSubScreen('none');
-            setMainTab((prev) => (prev === 'jobs' ? 'jobs' : 'discover'));
-          }}
-          onSaveLater={() => {
-            store.showToast(
-              lang === 'hi'
-                ? 'प्रगति ब्राउज़र में सहेजी गई। आप कभी भी यहीं से जारी रख सकते हैं।'
-                : 'Progress saved in your browser. You can resume anytime.'
-            );
-            setSubScreen('none');
+            setActiveRoute((prev) => (prev === 'jobs' ? 'jobs' : 'home'));
           }}
           onCancel={() => setSubScreen('none')}
         />
@@ -81,63 +111,19 @@ export function App() {
     );
   }
 
-  if (guestJobsMode && (!persisted.signedIn || !persisted.profile.onboardingCompleted)) {
+  // Unauthenticated Guest Browse (e.g. direct ?job=... deep link or Explore Guest CTA)
+  if (!persisted.signedIn && !guestBrowseMode) {
     return (
       <>
-        <main className="app-main" style={{ marginInlineStart: 0 }}>
-          <JobFinderScreen
-            language={lang}
-            profile={persisted.profile}
-            initialJobId={deepLinkedJobId}
-            onSelectLanguage={store.setLanguage}
-            onEditProfile={(stepIdx) => openProfileWizardAt(stepIdx ?? 0)}
-            onDeleteAllData={() => {
-              store.deleteAllUserData();
-              setGuestJobsMode(false);
-            }}
-            onToast={store.showToast}
-          />
-        </main>
-        {store.toast && (
-          <div className="toast-banner" role="status" aria-live="polite">
-            {store.toast}
-          </div>
-        )}
-      </>
-    );
-  }
-
-  if (!persisted.signedIn) {
-    return (
-      <AuthWelcomeScreen
-        language={lang}
-        onSelectLanguage={store.setLanguage}
-        onContinueCitizen={() => store.signInCitizen('Citizen', '')}
-        onUseQuickDemo={(preset) => store.signInCitizen(preset.fullName, '', preset)}
-        onBrowseJobsGuest={() => {
-          setGuestJobsMode(true);
-          setMainTab('jobs');
-        }}
-      />
-    );
-  }
-
-  if (!persisted.profile.onboardingCompleted) {
-    return (
-      <>
-        <ProfileWizardScreen
-          initialProfile={persisted.profile}
+        <AuthWelcomeScreen
           language={lang}
-          isFirstTimeOnboarding
-          onLanguageChange={store.setLanguage}
-          onSaveProfile={(updated) => store.saveProfile(updated)}
-          onSaveLater={() => {
-            store.showToast(
-              lang === 'hi'
-                ? 'प्रगति ब्राउज़र में सहेजी गई। आप कभी भी यहीं से जारी रख सकते हैं।'
-                : 'Progress saved in your browser. You can resume anytime.'
-            );
-            store.signOut();
+          onSelectLanguage={store.setLanguage}
+          onContinueCitizen={(fullName, mobile) => {
+            store.signInCitizen(fullName, mobile);
+          }}
+          onBrowseJobsGuest={() => {
+            setGuestBrowseMode(true);
+            setActiveRoute('home');
           }}
         />
         {store.toast && (
@@ -149,27 +135,63 @@ export function App() {
     );
   }
 
+  // First-time onboarding after OTP verification (only when signed in & not guest)
+  if (persisted.signedIn && !persisted.profile.onboardingCompleted && !guestBrowseMode) {
+    return (
+      <>
+        <ProfileWizardScreen
+          initialProfile={persisted.profile}
+          language={lang}
+          isFirstTimeOnboarding
+          onLanguageChange={store.setLanguage}
+          onSaveProfile={(updated) => {
+            store.saveProfile(updated);
+            setActiveRoute('home');
+          }}
+        />
+        {store.toast && (
+          <div className="toast-banner" role="status" aria-live="polite">
+            {store.toast}
+          </div>
+        )}
+      </>
+    );
+  }
+
+  // Subscreen: 8-Section Scheme Details View
   if (subScreen === 'detail' && selectedOppId) {
     const matched = store.allMatched.find((m) => m.opportunity.id === selectedOppId);
     if (matched) {
+      const relatedOpportunities = store.allMatched
+        .filter(
+          (m) =>
+            m.opportunity.id !== matched.opportunity.id &&
+            (m.opportunity.type === matched.opportunity.type ||
+              m.opportunity.sectorTag === matched.opportunity.sectorTag) &&
+            m.result.status !== 'NOT_ELIGIBLE'
+        )
+        .slice(0, 3);
+
       return (
         <>
           <OpportunityDetailScreen
             matched={matched}
+            relatedOpportunities={relatedOpportunities}
             language={lang}
             isSaved={persisted.savedIds.includes(matched.opportunity.id)}
             trackedApp={persisted.applications[matched.opportunity.id]}
             simplifyStatus={store.simplifyStates[matched.opportunity.id] ?? { kind: 'idle' }}
             onBack={() => setSubScreen('none')}
+            onOpenRelated={(relId) => openOpportunityDetail(relId)}
             onToggleSave={() => store.toggleSaved(matched.opportunity)}
             onToggleDocument={(docId) => store.toggleDocumentChecked(matched.opportunity.id, docId)}
             onUpdateStatus={(st) => store.updateApplicationStatus(matched.opportunity.id, st)}
-            onEditProfile={() => setSubScreen('edit_profile')}
+            onEditProfile={openProfileDetails}
             onRequestSimplify={() => store.simplifyOpportunity(matched.opportunity)}
             onAskMitraAi={() => {
               store.setFocusedOppId(matched.opportunity.id);
               setSubScreen('none');
-              setMainTab('mitra');
+              setActiveRoute('mitra');
             }}
             onShareToast={store.showToast}
           />
@@ -189,10 +211,7 @@ export function App() {
         notifications={store.notifications}
         language={lang}
         onMarkRead={store.markNotificationRead}
-        onOpenOpportunity={(oppId) => {
-          setSelectedOppId(oppId);
-          setSubScreen('detail');
-        }}
+        onOpenOpportunity={(oppId) => openOpportunityDetail(oppId)}
         onBack={() => setSubScreen('none')}
       />
     );
@@ -203,10 +222,7 @@ export function App() {
       <EligibilityTesterScreen
         catalog={store.combinedCatalog}
         language={lang}
-        onOpenOpportunity={(oppId) => {
-          setSelectedOppId(oppId);
-          setSubScreen('detail');
-        }}
+        onOpenOpportunity={(oppId) => openOpportunityDetail(oppId)}
         onBack={() => setSubScreen('none')}
       />
     );
@@ -219,19 +235,20 @@ export function App() {
         onPublish={(opp) => {
           store.publishCustomOpportunity(opp);
           setSubScreen('none');
-          setMainTab('discover');
+          setActiveRoute('schemes');
         }}
         onBack={() => setSubScreen('none')}
       />
     );
   }
 
-  const navItems: Array<{ id: MainTab; label: string; Icon: typeof Compass }> = [
-    { id: 'discover', label: AppStrings.navHome(lang), Icon: Compass },
-    { id: 'jobs', label: tr(lang, 'jobFinder.navTab'), Icon: Briefcase },
-    { id: 'tracker', label: AppStrings.navApplications(lang), Icon: CheckSquare },
-    { id: 'mitra', label: AppStrings.navMitraAi(lang), Icon: Sparkles },
-    { id: 'profile', label: AppStrings.navMore(lang), Icon: User }
+  const unreadCount = store.notifications.filter((n) => !n.read).length;
+  const mobileNavItems: Array<{ id: NavRoute; label: string; Icon: typeof Home }> = [
+    { id: 'home', label: AppStrings.t(lang, 'Home', 'होम'), Icon: Home },
+    { id: 'schemes', label: AppStrings.t(lang, 'Schemes', 'योजनाएँ'), Icon: Landmark },
+    { id: 'jobs', label: AppStrings.t(lang, 'Jobs', 'नौकरियाँ'), Icon: Briefcase },
+    { id: 'tracker', label: AppStrings.t(lang, 'Saved', 'सेव'), Icon: Bookmark },
+    { id: 'profile', label: AppStrings.t(lang, 'Profile', 'प्रोफ़ाइल'), Icon: User }
   ];
 
   const focusedOpportunity =
@@ -239,110 +256,98 @@ export function App() {
 
   return (
     <div className="app-shell">
-      {/* Desktop Left Sidebar */}
-      <aside className="app-sidebar" aria-label="Primary navigation">
-        <div style={{ display: 'flex', alignItems: 'center', gap: 10, padding: '4px 6px 16px' }}>
-          <img
-            src="./images/yojana-icon.jpg"
-            alt="YojanaMitra"
-            width={40}
-            height={40}
-            style={{ borderRadius: 10, objectFit: 'cover', display: 'block' }}
-          />
-          <div>
-            <div className="font-display" style={{ fontWeight: 800, fontSize: '1.08rem' }}>
-              YojanaMitra
-            </div>
-            <div style={{ fontSize: '0.78rem', color: 'var(--ink-secondary)' }}>
-              योजनामित्र • भारत
-            </div>
-          </div>
-        </div>
+      <TopNavbar
+        activeRoute={activeRoute}
+        language={lang}
+        darkMode={persisted.darkMode}
+        unreadCount={unreadCount}
+        savedCount={persisted.savedIds.length}
+        userName={persisted.profile.fullName}
+        onNavigate={navigateTo}
+        onQuickSearch={() => {
+          setActiveRoute('schemes');
+          window.scrollTo({ top: 0, behavior: 'smooth' });
+        }}
+        onToggleLanguage={store.setLanguage}
+        onToggleDarkMode={store.toggleDarkMode}
+        onOpenNotifications={() => setSubScreen('notifications')}
+      />
 
-        {navItems.map((item) => {
-          const Icon = item.Icon;
-          const active = mainTab === item.id;
-          return (
-            <button
-              key={item.id}
-              type="button"
-              className="sidebar-nav-btn"
-              aria-current={active ? 'page' : undefined}
-              onClick={() => setMainTab(item.id)}
-            >
-              <Icon size={20} aria-hidden="true" />
-              <span>{item.label}</span>
-            </button>
-          );
-        })}
-      </aside>
-
-      {/* Main Content */}
       <main className="app-main">
-        {mainTab === 'discover' && (
+        {(activeRoute === 'home' ||
+          activeRoute === 'categories' ||
+          activeRoute === 'schemes' ||
+          activeRoute === 'scholarships') && (
           <HomeDashboardScreen
+            viewMode={activeRoute === 'home' || activeRoute === 'categories' ? 'home' : 'listing'}
             language={lang}
-            darkMode={persisted.darkMode}
             profile={persisted.profile}
+            allMatched={store.allMatched}
             filteredMatches={store.filteredMatches}
             closingSoon={store.closingSoon}
-            eligibleSchemeCount={store.eligibleSchemeCount}
-            eligibleScholarshipCount={store.eligibleScholarshipCount}
-            eligibleJobCount={store.eligibleJobCount}
+            jobsFeedCount={jobsFeedCount}
             savedIds={persisted.savedIds}
+            recentlyViewedIds={persisted.recentlyViewedIds}
+            searchHistory={persisted.searchHistory}
             notifications={store.notifications}
             selectedType={store.selectedType}
             selectedLevel={store.selectedLevel}
             eligibleOnly={store.eligibleOnly}
             searchQuery={store.searchQuery}
             sortOption={store.sortOption}
-            onSelectLanguage={store.setLanguage}
-            onToggleDarkMode={store.toggleDarkMode}
+            onNavigate={navigateTo}
             onSelectType={store.setSelectedType}
             onSelectLevel={store.setSelectedLevel}
             onToggleEligibleOnly={() => store.setEligibleOnly((v) => !v)}
             onSearchChange={store.setSearchQuery}
+            onCommitSearch={store.recordSearchHistory}
+            onClearSearchHistory={store.clearSearchHistory}
             onSelectSort={store.setSortOption}
-            onOpportunityClick={(oppId) => {
-              setSelectedOppId(oppId);
-              setSubScreen('detail');
-            }}
+            onOpportunityClick={openOpportunityDetail}
             onToggleSave={store.toggleSaved}
-            onEditProfileClick={() => openProfileWizardAt(0)}
+            onEditProfileClick={openProfileDetails}
             onNotificationsClick={() => setSubScreen('notifications')}
-            onOpenMitraAi={() => setMainTab('mitra')}
+            onOpenMitraAi={() => navigateTo('mitra')}
           />
         )}
 
-        {mainTab === 'jobs' && (
+        {activeRoute === 'jobs' && (
           <JobFinderScreen
             language={lang}
             profile={persisted.profile}
             initialJobId={deepLinkedJobId}
             onSelectLanguage={store.setLanguage}
-            onEditProfile={(stepIdx) => openProfileWizardAt(stepIdx ?? 0)}
-            onDeleteAllData={store.deleteAllUserData}
+            onEditProfile={openProfileDetails}
+            onDeleteAllData={() => {
+              store.deleteAllUserData();
+              setGuestBrowseMode(false);
+            }}
             onToast={store.showToast}
           />
         )}
 
-        {mainTab === 'tracker' && (
+        {activeRoute === 'about' && (
+          <AboutScreen
+            language={lang}
+            onNavigate={navigateTo}
+            onEditDetails={openProfileDetails}
+          />
+        )}
+
+        {activeRoute === 'tracker' && (
           <TrackerAndSavedScreen
             language={lang}
             allMatched={store.allMatched}
             savedIds={persisted.savedIds}
             applications={persisted.applications}
-            onOpportunityClick={(oppId) => {
-              setSelectedOppId(oppId);
-              setSubScreen('detail');
-            }}
+            onOpportunityClick={openOpportunityDetail}
             onToggleSave={store.toggleSaved}
             onUpdateApplication={store.updateApplicationStatus}
             onRemoveApplication={store.removeApplication}
           />
         )}
 
-        {mainTab === 'mitra' && (
+        {activeRoute === 'mitra' && (
           <MitraChatScreen
             language={lang}
             messages={store.chatMessages}
@@ -354,40 +359,48 @@ export function App() {
           />
         )}
 
-        {mainTab === 'profile' && (
+        {activeRoute === 'profile' && (
           <SettingsAndMoreScreen
             language={lang}
             darkMode={persisted.darkMode}
             profile={persisted.profile}
-            userEmail={persisted.userEmail}
+            userEmail={persisted.profile.mobile ? `+91 ${persisted.profile.mobile}` : persisted.userEmail}
             notifications={store.notifications}
             geminiApiKey={persisted.geminiApiKey}
             onSelectLanguage={store.setLanguage}
             onToggleDarkMode={store.toggleDarkMode}
-            onEditProfile={() => setSubScreen('edit_profile')}
+            onEditProfile={openProfileDetails}
             onOpenNotifications={() => setSubScreen('notifications')}
             onOpenRuleTester={() => setSubScreen('rule_tester')}
             onOpenAdminStudio={() => setSubScreen('admin_studio')}
             onSetGeminiKey={store.setGeminiApiKey}
             onExportDataJson={store.exportUserDataJson}
-            onDeleteAccountData={store.deleteAllUserData}
-            onSignOut={store.signOut}
+            onDeleteAccountData={() => {
+              store.deleteAllUserData();
+              setGuestBrowseMode(false);
+            }}
+            onSignOut={() => {
+              store.signOut();
+              setGuestBrowseMode(false);
+            }}
           />
         )}
       </main>
 
+      <Footer language={lang} onNavigate={navigateTo} />
+
       {/* Mobile Bottom Navigation */}
       <nav className="app-bottom-nav" aria-label="Bottom navigation">
-        {navItems.map((item) => {
+        {mobileNavItems.map((item) => {
           const Icon = item.Icon;
-          const active = mainTab === item.id;
+          const active = activeRoute === item.id;
           return (
             <button
               key={item.id}
               type="button"
               className="nav-item-btn"
               aria-current={active ? 'page' : undefined}
-              onClick={() => setMainTab(item.id)}
+              onClick={() => navigateTo(item.id)}
             >
               <span className="nav-item-pill">
                 <Icon size={20} aria-hidden="true" />

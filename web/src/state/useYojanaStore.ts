@@ -43,6 +43,8 @@ interface PersistedState {
   darkMode: boolean;
   profile: UserProfile;
   savedIds: string[];
+  recentlyViewedIds: string[];
+  searchHistory: string[];
   applications: Record<string, TrackedApplication>;
   customOpportunities: Opportunity[];
   readNotificationIds: string[];
@@ -58,6 +60,8 @@ const DEFAULT_PERSISTED: PersistedState = {
   darkMode: false,
   profile: createEmptyProfile(),
   savedIds: [],
+  recentlyViewedIds: [],
+  searchHistory: [],
   applications: {},
   customOpportunities: [],
   readNotificationIds: [],
@@ -79,6 +83,8 @@ function loadState(): PersistedState {
       language: parsed.language ?? detectDefaultLanguage(),
       profile: hydratedProfile,
       savedIds: Array.isArray(parsed.savedIds) ? parsed.savedIds : [],
+      recentlyViewedIds: Array.isArray(parsed.recentlyViewedIds) ? parsed.recentlyViewedIds : [],
+      searchHistory: Array.isArray(parsed.searchHistory) ? parsed.searchHistory : [],
       applications: parsed.applications ?? {},
       customOpportunities: Array.isArray(parsed.customOpportunities)
         ? parsed.customOpportunities
@@ -283,19 +289,40 @@ export function useYojanaStore() {
     setPersisted((prev) => ({ ...prev, darkMode: !prev.darkMode }));
   }, []);
 
-  const signInCitizen = useCallback((name: string, email: string, presetProfile?: UserProfile) => {
+  const signInCitizen = useCallback((name: string, mobileOrEmail: string, presetProfile?: UserProfile) => {
     setPersisted((prev) => ({
       ...prev,
       signedIn: true,
-      userEmail: email.trim(),
+      userEmail: mobileOrEmail.trim(),
       profile: presetProfile
         ? { ...presetProfile, preferredLanguage: prev.language, consentAccepted: true, onboardingCompleted: true }
         : {
             ...prev.profile,
-            fullName: prev.profile.fullName || name.trim() || 'Citizen',
+            fullName: name.trim() || prev.profile.fullName || 'Citizen',
+            mobile: /^\d{10}$/.test(mobileOrEmail.trim()) ? mobileOrEmail.trim() : prev.profile.mobile,
             preferredLanguage: prev.language
           }
     }));
+  }, []);
+
+  const markRecentlyViewed = useCallback((oppId: string) => {
+    setPersisted((prev) => {
+      const next = [oppId, ...prev.recentlyViewedIds.filter((id) => id !== oppId)].slice(0, 8);
+      return { ...prev, recentlyViewedIds: next };
+    });
+  }, []);
+
+  const recordSearchHistory = useCallback((query: string) => {
+    const trimmed = query.trim();
+    if (trimmed.length < 2) return;
+    setPersisted((prev) => {
+      const next = [trimmed, ...prev.searchHistory.filter((q) => q.toLowerCase() !== trimmed.toLowerCase())].slice(0, 6);
+      return { ...prev, searchHistory: next };
+    });
+  }, []);
+
+  const clearSearchHistory = useCallback(() => {
+    setPersisted((prev) => ({ ...prev, searchHistory: [] }));
   }, []);
 
   const signOut = useCallback(() => {
@@ -578,6 +605,9 @@ export function useYojanaStore() {
     setGeminiApiKey,
     exportUserDataJson,
     deleteAllUserData,
+    markRecentlyViewed,
+    recordSearchHistory,
+    clearSearchHistory,
     chatMessages,
     chatStatus,
     focusedOppId,

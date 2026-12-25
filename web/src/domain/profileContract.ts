@@ -116,6 +116,7 @@ export interface ExtractedProfilePayload {
   };
 
   location: {
+    village?: string;
     state: string;
     district: string;
     area_type: AreaTypeCode | '';
@@ -257,6 +258,7 @@ export function createEmptyExtractedProfile(
       special_statuses: []
     },
     location: {
+      village: '',
       state: '',
       district: '',
       area_type: '',
@@ -415,6 +417,7 @@ export function migrateLegacyToExtracted(legacy: UserProfile): ExtractedProfileP
     },
     location: {
       ...base.location,
+      village: legacy.village ?? '',
       state: legacy.state,
       district: legacy.district,
       area_type:
@@ -583,6 +586,7 @@ export function extractedToLegacyUserProfile(
       special.has('single_mother') ||
       payload.personal_basics.marital_status === 'widowed',
 
+    village: payload.location.village ?? '',
     state: payload.location.state,
     district: payload.location.district,
     areaType:

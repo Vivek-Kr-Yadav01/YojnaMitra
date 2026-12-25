@@ -109,6 +109,7 @@ export interface UserProfile {
   fullName: string;
   dobIso: string;
   gender: string;
+  village?: string;
   state: string;
   district: string;
   areaType: string;
@@ -157,6 +158,7 @@ export function createEmptyProfile(overrides: Partial<UserProfile> = {}): UserPr
     fullName: '',
     dobIso: '',
     gender: '',
+    village: '',
     state: '',
     district: '',
     areaType: '',

@@ -460,7 +460,7 @@ export function JobFinderScreen({
       {hasSavedProfile ? (
         <section className="profile-strip-card" aria-label={tr(language, 'jobFinder.profileStripTitle')}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 10, flexWrap: 'wrap' }}>
-            <UserCheck size={20} style={{ color: 'var(--civic-navy)' }} aria-hidden="true" />
+            <UserCheck size={20} style={{ color: 'var(--primary)' }} aria-hidden="true" />
             <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
               <strong style={{ marginRight: 4 }}>{tr(language, 'jobFinder.profileStripTitle')}:</strong>
               <span className="pill-chip">
@@ -470,12 +470,26 @@ export function JobFinderScreen({
                     : `${computedAge} yrs`
                   : '—'}
               </span>
+              {extractedProfile.personal_basics.gender && (
+                <span className="pill-chip">
+                  {tr(language, `options.gender.${extractedProfile.personal_basics.gender}`)}
+                </span>
+              )}
               <span className="pill-chip">
                 {extractedProfile.category_and_social_status.caste
                   ? extractedProfile.category_and_social_status.caste.toUpperCase()
                   : '—'}
               </span>
-              <span className="pill-chip">{extractedProfile.location.state || '—'}</span>
+              <span className="pill-chip">
+                {[extractedProfile.location.village, extractedProfile.location.district, extractedProfile.location.state]
+                  .filter(Boolean)
+                  .join(', ') || '—'}
+              </span>
+              {extractedProfile.location.area_type && (
+                <span className="pill-chip">
+                  {tr(language, `options.area_type.${extractedProfile.location.area_type}`)}
+                </span>
+              )}
               <span className="pill-chip">
                 {extractedProfile.education.highest_qualification
                   ? tr(language, `options.qualification.${extractedProfile.education.highest_qualification}`)

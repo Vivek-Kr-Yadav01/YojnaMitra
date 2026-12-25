@@ -2,11 +2,18 @@ import {
   ArrowLeft,
   BadgeCheck,
   Bookmark,
-  Briefcase,
+  Calendar,
   CheckCircle2,
+  ChevronRight,
+  ClipboardCheck,
   ExternalLink,
+  FileText,
+  Gift,
   HelpCircle,
+  Layers,
+  ListChecks,
   Share2,
+  ShieldCheck,
   Sparkles,
   XCircle
 } from 'lucide-react';
@@ -26,15 +33,17 @@ import {
   type TrackedApplication
 } from '../domain/types';
 import type { AiStatus } from '../state/useYojanaStore';
-import { DisclaimerStrip, MatchStatusBadge } from '../components/YojanaComponents';
+import { DisclaimerStrip, MatchStatusBadge, OpportunityCard } from '../components/YojanaComponents';
 
 export function OpportunityDetailScreen({
   matched,
+  relatedOpportunities,
   language,
   isSaved,
   trackedApp,
   simplifyStatus,
   onBack,
+  onOpenRelated,
   onToggleSave,
   onToggleDocument,
   onUpdateStatus,
@@ -44,11 +53,13 @@ export function OpportunityDetailScreen({
   onShareToast
 }: {
   matched: MatchedOpportunity;
+  relatedOpportunities: MatchedOpportunity[];
   language: AppLanguage;
   isSaved: boolean;
   trackedApp?: TrackedApplication;
   simplifyStatus: AiStatus;
   onBack: () => void;
+  onOpenRelated: (oppId: string) => void;
   onToggleSave: () => void;
   onToggleDocument: (docId: string) => void;
   onUpdateStatus: (status: ApplicationStatus) => void;
@@ -118,60 +129,51 @@ export function OpportunityDetailScreen({
   const failReasons = language === 'hi' ? res.failedReasonsHi : res.failedReasonsEn;
   const offlineInfo = localizedOfflineInfo(opp, language);
 
+  const typeLabel =
+    opp.type === 'SCHOLARSHIP'
+      ? AppStrings.t(language, 'Scholarships', 'छात्रवृत्ति')
+      : opp.type === 'JOB'
+      ? AppStrings.t(language, 'Jobs', 'नौकरी')
+      : AppStrings.t(language, 'Government Schemes', 'सरकारी योजनाएँ');
+
   return (
     <div style={{ minBlockSize: '100dvb', display: 'flex', flexDirection: 'column', background: 'var(--bg)' }}>
       {/* Top Bar */}
-      <header
-        style={{
-          position: 'sticky',
-          insetBlockStart: 0,
-          zIndex: 25,
-          background: 'var(--surface)',
-          borderBlockEnd: '1px solid var(--outline)',
-          padding: '10px 16px'
-        }}
-      >
-        <div
-          style={{
-            maxInlineSize: 820,
-            marginInline: 'auto',
-            display: 'flex',
-            alignItems: 'center',
-            justifyContent: 'space-between',
-            gap: 10
-          }}
-        >
+      <header className="top-navbar">
+        <div className="top-navbar-inner" style={{ maxInlineSize: 980 }}>
           <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
             <button
               type="button"
-              className="icon-btn"
+              className="btn-secondary"
+              style={{ minBlockSize: 40, padding: '6px 12px' }}
               onClick={onBack}
-              aria-label={AppStrings.t(language, 'Back', 'वापस')}
             >
-              <ArrowLeft size={20} aria-hidden="true" />
+              <ArrowLeft size={17} aria-hidden="true" />
+              <span>{AppStrings.t(language, 'Back', 'वापस')}</span>
             </button>
-            <span className="font-display" style={{ fontWeight: 700, fontSize: '1rem' }}>
-              {opp.sectorTag}
-            </span>
+            <span className="pill-chip">{opp.sectorTag}</span>
           </div>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 4 }}>
+
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6 }}>
             <button
               type="button"
-              className="icon-btn"
+              className="btn-secondary"
+              style={{ minBlockSize: 40, padding: '6px 12px' }}
               aria-label={AppStrings.shareWhatsapp(language)}
               onClick={handleShare}
             >
-              <Share2 size={19} aria-hidden="true" />
+              <Share2 size={16} aria-hidden="true" />
+              <span>{AppStrings.t(language, 'Share', 'शेयर')}</span>
             </button>
             <button
               type="button"
-              className="icon-btn"
-              aria-label={isSaved ? AppStrings.savedAction(language) : AppStrings.saveAction(language)}
+              className="btn-secondary"
+              style={{ minBlockSize: 40, padding: '6px 12px', color: isSaved ? 'var(--primary)' : 'var(--ink)' }}
               aria-pressed={isSaved}
               onClick={onToggleSave}
-              style={{ color: isSaved ? 'var(--saffron)' : 'var(--ink)' }}
             >
-              <Bookmark size={20} fill={isSaved ? 'currentColor' : 'none'} aria-hidden="true" />
+              <Bookmark size={16} fill={isSaved ? 'currentColor' : 'none'} aria-hidden="true" />
+              <span>{isSaved ? AppStrings.savedAction(language) : AppStrings.saveAction(language)}</span>
             </button>
           </div>
         </div>
@@ -180,96 +182,169 @@ export function OpportunityDetailScreen({
       <main
         style={{
           flex: 1,
-          maxInlineSize: 820,
+          maxInlineSize: 980,
           width: '100%',
           marginInline: 'auto',
-          padding: 16,
+          padding: '20px 16px 36px',
           display: 'flex',
           flexDirection: 'column',
-          gap: 16
+          gap: 18
         }}
       >
-        {/* 1. Header & Benefit Box */}
-        <section style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+        {/* Breadcrumb Navigation */}
+        <nav className="breadcrumb-nav" aria-label="Breadcrumb">
+          <button type="button" className="breadcrumb-link" onClick={onBack}>
+            {AppStrings.t(language, 'Home', 'होम')}
+          </button>
+          <ChevronRight size={14} aria-hidden="true" />
+          <button type="button" className="breadcrumb-link" onClick={onBack}>
+            {typeLabel}
+          </button>
+          <ChevronRight size={14} aria-hidden="true" />
+          <span aria-current="page" style={{ color: 'var(--ink)', fontWeight: 600 }}>
+            {localizedTitle(opp, language)}
+          </span>
+        </nav>
+
+        {/* 1. OVERVIEW SECTION */}
+        <section className="card" aria-labelledby="sec-overview" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: 8, alignItems: 'center' }}>
             <MatchStatusBadge status={res.status} language={language} />
             <span className="badge-benefit">{localizedBenefitAmount(opp, language)}</span>
+            <span className="pill-chip">{opp.level}</span>
           </div>
-          <h1 className="font-display" style={{ fontSize: '1.45rem', fontWeight: 800, lineHeight: 1.25 }}>
+
+          <h1 id="sec-overview" className="font-display" style={{ fontSize: 'clamp(1.35rem, 2.6vw, 1.85rem)', fontWeight: 800, lineHeight: 1.25 }}>
             {localizedTitle(opp, language)}
           </h1>
-          <p style={{ color: 'var(--ink-secondary)', fontSize: '0.94rem' }}>
+
+          <p style={{ color: 'var(--ink-secondary)', fontSize: '0.95rem', fontWeight: 500 }}>
             {localizedProvider(opp, language)}
           </p>
-          <p style={{ fontSize: '1.02rem' }}>{localizedSummary(opp, language)}</p>
 
+          <p style={{ fontSize: '1.02rem', lineHeight: 1.65 }}>
+            {localizedSummary(opp, language)}
+          </p>
+
+          {/* AI Plain-Language Explainer */}
           <div
             style={{
-              padding: 14,
-              borderRadius: 16,
-              background: 'color-mix(in srgb, var(--civic-navy-container) 45%, var(--surface))'
+              borderBlockStart: '1px solid var(--outline)',
+              paddingBlockStart: 12,
+              display: 'flex',
+              flexDirection: 'column',
+              gap: 8
             }}
           >
-            <strong style={{ color: 'var(--primary)', display: 'block', marginBottom: 4 }}>
-              {AppStrings.t(language, 'Key Benefits', 'मुख्य लाभ')}
-            </strong>
-            <p style={{ fontSize: '0.94rem' }}>{localizedBenefits(opp, language)}</p>
+            <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8, flexWrap: 'wrap' }}>
+              <div style={{ display: 'flex', alignItems: 'center', gap: 7 }}>
+                <Sparkles size={17} style={{ color: 'var(--primary)' }} aria-hidden="true" />
+                <strong style={{ fontSize: '0.92rem' }}>
+                  {AppStrings.t(language, 'Quick 4-Point Summary', 'सरल 4-बिंदु सारांश')}
+                </strong>
+              </div>
+              {(simplifyStatus.kind === 'idle' || simplifyStatus.kind === 'error') && (
+                <button
+                  type="button"
+                  className="btn-outline-sm"
+                  onClick={onRequestSimplify}
+                >
+                  {AppStrings.t(language, 'Simplify Explanation', 'सरल भाषा में देखें')}
+                </button>
+              )}
+            </div>
+            {simplifyStatus.kind === 'loading' && (
+              <p style={{ fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>
+                {AppStrings.t(language, 'Generating summary...', 'सारांश तैयार हो रहा है...')}
+              </p>
+            )}
+            {simplifyStatus.kind === 'success' && (
+              <div style={{ whiteSpace: 'pre-wrap', fontSize: '0.92rem', background: 'var(--surface-variant)', padding: 12, borderRadius: 10, lineHeight: 1.6 }}>
+                {simplifyStatus.text}
+              </div>
+            )}
           </div>
         </section>
 
-        {/* 2. Deterministic Eligibility Card */}
+        {/* 2. BENEFITS SECTION */}
+        <section className="card" aria-labelledby="sec-benefits" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <Gift size={19} style={{ color: 'var(--emerald)' }} aria-hidden="true" />
+            <h2 id="sec-benefits" className="font-display" style={{ fontSize: '1.1rem', fontWeight: 800 }}>
+              {AppStrings.t(language, 'Benefits & Financial Assistance', 'मुख्य लाभ और सहायता')}
+            </h2>
+          </div>
+          <div
+            style={{
+              padding: 14,
+              borderRadius: 12,
+              background: 'var(--emerald-container)',
+              color: 'var(--on-emerald-container)'
+            }}
+          >
+            <strong style={{ display: 'block', marginBottom: 4, fontSize: '1rem' }}>
+              {localizedBenefitAmount(opp, language)}
+            </strong>
+            <p style={{ fontSize: '0.94rem', lineHeight: 1.6 }}>{localizedBenefits(opp, language)}</p>
+          </div>
+
+          {opp.jobDetails && (
+            <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 10, marginTop: 4 }}>
+              <JobRow label={AppStrings.t(language, 'Salary / Stipend', 'वेतन / मानदेय')} value={opp.jobDetails.salaryRange} />
+              <JobRow label={AppStrings.t(language, 'Vacancies', 'रिक्तियाँ')} value={opp.jobDetails.vacancies} />
+              <JobRow label={AppStrings.t(language, 'Qualification', 'योग्यता')} value={opp.jobDetails.qualificationText} />
+              <JobRow label={AppStrings.t(language, 'Age Limit', 'आयु सीमा')} value={opp.jobDetails.ageLimitText} />
+              <JobRow label={AppStrings.t(language, 'Application Fee', 'आवेदन शुल्क')} value={opp.jobDetails.applicationFee} />
+              <JobRow label={AppStrings.t(language, 'Selection Process', 'चयन प्रक्रिया')} value={opp.jobDetails.selectionProcess} />
+            </div>
+          )}
+        </section>
+
+        {/* 3. ELIGIBILITY CRITERIA SECTION */}
         <section
           className="card"
+          aria-labelledby="sec-eligibility"
           style={{
             background: cardTheme.bg,
-            borderColor: `color-mix(in srgb, ${cardTheme.fg} 40%, transparent)`,
+            borderColor: `color-mix(in srgb, ${cardTheme.fg} 35%, transparent)`,
             display: 'flex',
             flexDirection: 'column',
-            gap: 8
+            gap: 10
           }}
         >
-          <h2 className="font-display" style={{ fontSize: '1.06rem', fontWeight: 800, color: cardTheme.fg }}>
-            {cardTheme.title}
-          </h2>
+          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', flexWrap: 'wrap', gap: 8 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              <ShieldCheck size={19} style={{ color: cardTheme.fg }} aria-hidden="true" />
+              <h2 id="sec-eligibility" className="font-display" style={{ fontSize: '1.1rem', fontWeight: 800, color: cardTheme.fg }}>
+                {cardTheme.title}
+              </h2>
+            </div>
+            <button type="button" className="btn-outline-sm" onClick={onEditProfile}>
+              {AppStrings.t(language, 'Edit Details', 'विवरण बदलें')}
+            </button>
+          </div>
+
           {passReasons.map((r) => (
             <div key={r} style={{ display: 'flex', gap: 8, alignItems: 'flex-start' }}>
               <CheckCircle2 size={18} style={{ color: 'var(--eligible-fg)', flexShrink: 0, marginTop: 2 }} aria-hidden="true" />
               <span>{r}</span>
             </div>
           ))}
-          {res.missingFields.length > 0 && (
-            <>
-              {res.missingFields.map((field) => {
-                const label = language === 'hi' ? fieldDisplayHi(field) : fieldDisplayEn(field);
-                return (
-                  <div key={field} style={{ display: 'flex', gap: 8, alignItems: 'flex-start' }}>
-                    <HelpCircle size={18} style={{ color: 'var(--possible-fg)', flexShrink: 0, marginTop: 2 }} aria-hidden="true" />
-                    <span>
-                      {AppStrings.t(
-                        language,
-                        `Missing profile field: ${label}`,
-                        `प्रोफ़ाइल में अधूरा: ${label}`
-                      )}
-                    </span>
-                  </div>
-                );
-              })}
-              <div>
-                <button
-                  type="button"
-                  className="btn-secondary"
-                  style={{ minBlockSize: 40, padding: '6px 12px', marginTop: 4 }}
-                  onClick={onEditProfile}
-                >
+          {res.missingFields.map((field) => {
+            const label = language === 'hi' ? fieldDisplayHi(field) : fieldDisplayEn(field);
+            return (
+              <div key={field} style={{ display: 'flex', gap: 8, alignItems: 'flex-start' }}>
+                <HelpCircle size={18} style={{ color: 'var(--possible-fg)', flexShrink: 0, marginTop: 2 }} aria-hidden="true" />
+                <span>
                   {AppStrings.t(
                     language,
-                    'Update Profile to Confirm ->',
-                    'पुष्टि के लिए प्रोफ़ाइल भरें ->'
+                    `Check scheme condition: ${label} (verify against official rules)`,
+                    `आधिकारिक शर्त जाँचें: ${label}`
                   )}
-                </button>
+                </span>
               </div>
-            </>
-          )}
+            );
+          })}
           {failReasons.map((r) => (
             <div key={r} style={{ display: 'flex', gap: 8, alignItems: 'flex-start' }}>
               <XCircle size={18} style={{ color: 'var(--ineligible-fg)', flexShrink: 0, marginTop: 2 }} aria-hidden="true" />
@@ -278,83 +353,143 @@ export function OpportunityDetailScreen({
           ))}
         </section>
 
-        {/* 3. Grounded AI Simplifier */}
-        <section
-          className="card"
-          style={{
-            borderColor: 'color-mix(in srgb, var(--emerald) 45%, transparent)',
-            display: 'flex',
-            flexDirection: 'column',
-            gap: 10
-          }}
-        >
-          <div style={{ display: 'flex', justifyContent: 'space-between', alignItems: 'center', gap: 8 }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-              <Sparkles size={19} style={{ color: 'var(--emerald)' }} aria-hidden="true" />
-              <h2 className="font-display" style={{ fontSize: '1.02rem', fontWeight: 800 }}>
-                {AppStrings.t(language, 'Explain in Simple Words', 'सरल भाषा में समझें')}
-              </h2>
-            </div>
-            {(simplifyStatus.kind === 'idle' || simplifyStatus.kind === 'error') && (
-              <button
-                type="button"
-                className="btn-secondary"
-                style={{ minBlockSize: 38, padding: '6px 14px' }}
-                onClick={onRequestSimplify}
-              >
-                {AppStrings.t(language, 'Simplify', 'सरल करें')}
-              </button>
-            )}
+        {/* 4. REQUIRED DOCUMENTS SECTION */}
+        <section className="card" aria-labelledby="sec-docs" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <FileText size={19} style={{ color: 'var(--primary)' }} aria-hidden="true" />
+            <h2 id="sec-docs" className="font-display" style={{ fontSize: '1.1rem', fontWeight: 800 }}>
+              {AppStrings.requiredDocuments(language)}
+            </h2>
           </div>
-          {simplifyStatus.kind === 'idle' && (
-            <p style={{ fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>
-              {AppStrings.t(
-                language,
-                "Tap Simplify for a quick 4-point explanation generated strictly from this scheme's verified data.",
-                "इस योजना के सत्यापित विवरण से 4 आसान बिंदुओं में समझने के लिए 'सरल करें' दबाएँ।"
-              )}
+
+          {opp.requiredDocuments.length === 0 ? (
+            <p style={{ fontSize: '0.9rem', color: 'var(--ink-secondary)' }}>
+              {AppStrings.t(language, 'Refer to official notification PDF for document list.', 'दस्तावेज़ों की सूची के लिए आधिकारिक सूचना देखें।')}
             </p>
-          )}
-          {simplifyStatus.kind === 'loading' && (
-            <p style={{ fontSize: '0.9rem' }}>
-              {AppStrings.t(language, 'Simplifying...', 'सरल बना रहे हैं...')}
-            </p>
-          )}
-          {simplifyStatus.kind === 'success' && (
-            <div style={{ whiteSpace: 'pre-wrap', fontSize: '0.94rem', lineHeight: 1.55 }}>
-              {simplifyStatus.text}
+          ) : (
+            <div style={{ display: 'flex', flexDirection: 'column', gap: 8 }}>
+              {opp.requiredDocuments.map((doc) => {
+                const checked = checkedDocs.has(doc.id);
+                return (
+                  <div
+                    key={doc.id}
+                    style={{
+                      display: 'flex',
+                      gap: 12,
+                      alignItems: 'flex-start',
+                      padding: 12,
+                      borderRadius: 12,
+                      border: '1px solid var(--outline)'
+                    }}
+                  >
+                    <input
+                      id={`doc-${opp.id}-${doc.id}`}
+                      type="checkbox"
+                      checked={checked}
+                      onChange={() => onToggleDocument(doc.id)}
+                      style={{ width: 20, height: 20, marginTop: 2, accentColor: 'var(--primary)', flexShrink: 0 }}
+                    />
+                    <div style={{ flex: 1 }}>
+                      <label htmlFor={`doc-${opp.id}-${doc.id}`} style={{ fontWeight: 700, cursor: 'pointer', display: 'block' }}>
+                        {language === 'hi' ? doc.nameHi : doc.nameEn}
+                      </label>
+                      <p style={{ fontSize: '0.86rem', color: 'var(--ink-secondary)', marginTop: 2 }}>
+                        {language === 'hi' ? doc.howToGetHi : doc.howToGetEn}
+                      </p>
+                    </div>
+                  </div>
+                );
+              })}
             </div>
-          )}
-          {simplifyStatus.kind === 'error' && (
-            <p className="field-error">{simplifyStatus.message}</p>
           )}
         </section>
 
-        {/* 4. Jobs Specific Detail Card */}
-        {opp.jobDetails && (
-          <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
-              <Briefcase size={19} style={{ color: 'var(--primary)' }} aria-hidden="true" />
-              <h2 className="font-display" style={{ fontSize: '1.06rem', fontWeight: 800 }}>
-                {AppStrings.t(language, 'Recruitment & Exam Details', 'भर्ती एवं परीक्षा विवरण')}
-              </h2>
-            </div>
-            <JobRow label={AppStrings.t(language, 'Salary / Stipend', 'वेतन / स्टाइपेंड')} value={opp.jobDetails.salaryRange} />
-            <JobRow label={AppStrings.t(language, 'Vacancies', 'रिक्तियाँ')} value={opp.jobDetails.vacancies} />
-            <JobRow label={AppStrings.t(language, 'Qualification', 'योग्यता')} value={opp.jobDetails.qualificationText} />
-            <JobRow label={AppStrings.t(language, 'Age Limit', 'आयु सीमा')} value={opp.jobDetails.ageLimitText} />
-            <JobRow label={AppStrings.t(language, 'Application Fee', 'आवेदन शुल्क')} value={opp.jobDetails.applicationFee} />
-            <JobRow label={AppStrings.t(language, 'Exam Pattern', 'परीक्षा पैटर्न')} value={opp.jobDetails.examPattern} />
-            <JobRow label={AppStrings.t(language, 'Selection Process', 'चयन प्रक्रिया')} value={opp.jobDetails.selectionProcess} />
-            <JobRow label={AppStrings.t(language, 'Location', 'स्थान')} value={opp.jobDetails.location} />
-          </section>
-        )}
+        {/* 5. APPLICATION PROCESS SECTION */}
+        <section className="card" aria-labelledby="sec-process" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <ListChecks size={19} style={{ color: 'var(--primary)' }} aria-hidden="true" />
+            <h2 id="sec-process" className="font-display" style={{ fontSize: '1.1rem', fontWeight: 800 }}>
+              {AppStrings.howToApply(language)}
+            </h2>
+          </div>
 
-        {/* 5. Application Status Tracker Strip */}
-        <section className="card" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-          <h2 className="font-display" style={{ fontSize: '1.06rem', fontWeight: 800 }}>
-            {AppStrings.markApplied(language)}
-          </h2>
+          {opp.applicationSteps.map((step) => (
+            <div key={step.stepNumber} style={{ display: 'flex', gap: 12, alignItems: 'flex-start' }}>
+              <div
+                style={{
+                  width: 30,
+                  height: 30,
+                  borderRadius: '50%',
+                  background: 'var(--primary)',
+                  color: '#ffffff',
+                  display: 'grid',
+                  placeItems: 'center',
+                  fontWeight: 800,
+                  fontSize: '0.85rem',
+                  flexShrink: 0
+                }}
+              >
+                {step.stepNumber}
+              </div>
+              <div>
+                <strong style={{ display: 'block' }}>
+                  {language === 'hi' ? step.titleHi : step.titleEn}
+                </strong>
+                <p style={{ fontSize: '0.9rem', color: 'var(--ink-secondary)', marginTop: 2 }}>
+                  {language === 'hi' ? step.descriptionHi : step.descriptionEn}
+                </p>
+              </div>
+            </div>
+          ))}
+
+          {offlineInfo && (
+            <div style={{ padding: 12, borderRadius: 10, background: 'var(--surface-variant)' }}>
+              <strong style={{ display: 'block', fontSize: '0.88rem', marginBottom: 2 }}>
+                {AppStrings.t(language, 'Offline Application Option', 'ऑफ़लाइन आवेदन केंद्र')}
+              </strong>
+              <p style={{ fontSize: '0.86rem', color: 'var(--ink-secondary)' }}>{offlineInfo}</p>
+            </div>
+          )}
+        </section>
+
+        {/* 6. IMPORTANT DATES SECTION */}
+        <section className="card" aria-labelledby="sec-dates" style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <Calendar size={19} style={{ color: 'var(--primary)' }} aria-hidden="true" />
+            <h2 id="sec-dates" className="font-display" style={{ fontSize: '1.1rem', fontWeight: 800 }}>
+              {AppStrings.t(language, 'Important Dates & Verification', 'महत्वपूर्ण तिथियाँ और सत्यापन')}
+            </h2>
+          </div>
+
+          <div style={{ display: 'grid', gridTemplateColumns: 'repeat(auto-fit, minmax(210px, 1fr))', gap: 10 }}>
+            <JobRow
+              label={AppStrings.t(language, 'Application Deadline', 'आवेदन की अंतिम तिथि')}
+              value={opp.deadlineIso ?? AppStrings.t(language, 'Open Year-Round (Ongoing)', 'पूरे वर्ष खुला')}
+            />
+            <JobRow
+              label={AppStrings.t(language, 'Application Mode', 'आवेदन माध्यम')}
+              value={opp.applyMode}
+            />
+            <JobRow
+              label={AppStrings.t(language, 'Last Verified Date', 'अंतिम सत्यापन तिथि')}
+              value={opp.lastVerifiedDate}
+            />
+          </div>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 6, color: 'var(--ink-secondary)', fontSize: '0.85rem' }}>
+            <BadgeCheck size={16} style={{ color: 'var(--emerald)' }} aria-hidden="true" />
+            <span>{AppStrings.verifyNotice(language, opp.lastVerifiedDate)}</span>
+          </div>
+        </section>
+
+        {/* 7. OFFICIAL WEBSITE / APPLY NOW & TRACKER */}
+        <section className="card" aria-labelledby="sec-apply" style={{ display: 'flex', flexDirection: 'column', gap: 14 }}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+            <ClipboardCheck size={19} style={{ color: 'var(--primary)' }} aria-hidden="true" />
+            <h2 id="sec-apply" className="font-display" style={{ fontSize: '1.1rem', fontWeight: 800 }}>
+              {AppStrings.t(language, 'Official Portal & Application Status', 'आधिकारिक वेबसाइट और आवेदन स्थिति')}
+            </h2>
+          </div>
+
           <div className="chip-row">
             {(Object.keys(APPLICATION_STATUS_META) as ApplicationStatus[]).map((st) => {
               const meta = APPLICATION_STATUS_META[st];
@@ -371,165 +506,69 @@ export function OpportunityDetailScreen({
               );
             })}
           </div>
-        </section>
 
-        {/* 6. Interactive Document Checklist */}
-        {opp.requiredDocuments.length > 0 && (
-          <section style={{ display: 'flex', flexDirection: 'column', gap: 10 }}>
-            <h2 className="font-display" style={{ fontSize: '1.08rem', fontWeight: 800 }}>
-              {AppStrings.requiredDocuments(language)}
-            </h2>
-            {opp.requiredDocuments.map((doc) => {
-              const checked = checkedDocs.has(doc.id);
-              return (
-                <div
-                  key={doc.id}
-                  className="card"
-                  style={{ display: 'flex', gap: 12, alignItems: 'flex-start', padding: 14 }}
-                >
-                  <input
-                    id={`doc-${opp.id}-${doc.id}`}
-                    type="checkbox"
-                    checked={checked}
-                    onChange={() => onToggleDocument(doc.id)}
-                    style={{ width: 22, height: 22, marginTop: 2, accentColor: 'var(--primary)', flexShrink: 0 }}
-                  />
-                  <div style={{ flex: 1, display: 'flex', flexDirection: 'column', gap: 4 }}>
-                    <label
-                      htmlFor={`doc-${opp.id}-${doc.id}`}
-                      style={{ fontWeight: 700, cursor: 'pointer' }}
-                    >
-                      {language === 'hi' ? doc.nameHi : doc.nameEn}
-                    </label>
-                    <p style={{ fontSize: '0.88rem', color: 'var(--ink-secondary)' }}>
-                      {language === 'hi' ? doc.howToGetHi : doc.howToGetEn}
-                    </p>
-                    {doc.howToGetUrl && (
-                      <a
-                        href={doc.howToGetUrl}
-                        target="_blank"
-                        rel="noopener noreferrer"
-                        style={{
-                          color: 'var(--primary)',
-                          fontWeight: 700,
-                          fontSize: '0.86rem',
-                          textDecoration: 'none',
-                          display: 'inline-flex',
-                          alignItems: 'center',
-                          gap: 4
-                        }}
-                      >
-                        {AppStrings.t(language, 'How to get ->', 'कैसे बनवाएँ ->')}
-                      </a>
-                    )}
-                  </div>
-                </div>
-              );
-            })}
-          </section>
-        )}
-
-        {/* 7. Step-by-Step Guide */}
-        {opp.applicationSteps.length > 0 && (
-          <section style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
-            <h2 className="font-display" style={{ fontSize: '1.08rem', fontWeight: 800 }}>
-              {AppStrings.howToApply(language)}
-            </h2>
-            {opp.applicationSteps.map((step) => (
-              <div key={step.stepNumber} style={{ display: 'flex', gap: 12, alignItems: 'flex-start' }}>
-                <div
-                  style={{
-                    width: 30,
-                    height: 30,
-                    borderRadius: '50%',
-                    background: 'var(--primary)',
-                    color: 'var(--on-primary)',
-                    display: 'grid',
-                    placeItems: 'center',
-                    fontWeight: 800,
-                    fontSize: '0.86rem',
-                    flexShrink: 0
-                  }}
-                >
-                  {step.stepNumber}
-                </div>
-                <div>
-                  <strong style={{ display: 'block' }}>
-                    {language === 'hi' ? step.titleHi : step.titleEn}
-                  </strong>
-                  <p style={{ fontSize: '0.92rem', color: 'var(--ink-secondary)' }}>
-                    {language === 'hi' ? step.descriptionHi : step.descriptionEn}
-                  </p>
-                </div>
-              </div>
-            ))}
-          </section>
-        )}
-
-        {/* 8. Offline Info & Verification */}
-        {offlineInfo && (
-          <div style={{ padding: 14, borderRadius: 12, background: 'var(--surface-variant)' }}>
-            <strong style={{ display: 'block', marginBottom: 4 }}>
-              {AppStrings.t(language, 'Offline Application Desk', 'ऑफ़लाइन आवेदन केंद्र')}
-            </strong>
-            <p style={{ fontSize: '0.88rem' }}>{offlineInfo}</p>
+          <div style={{ display: 'flex', gap: 10, flexWrap: 'wrap' }}>
+            <a
+              href={opp.officialUrl}
+              target="_blank"
+              rel="noopener noreferrer"
+              className="btn-primary"
+              style={{ flex: 1, minInlineSize: 220 }}
+            >
+              <span>{AppStrings.officialApplyButton(language)}</span>
+              <ExternalLink size={17} aria-hidden="true" />
+            </a>
+            <button type="button" className="btn-secondary" onClick={onAskMitraAi}>
+              <Sparkles size={17} aria-hidden="true" />
+              <span>{AppStrings.t(language, 'Ask Mitra AI', 'मित्र AI से पूछें')}</span>
+            </button>
           </div>
-        )}
 
-        <div style={{ display: 'flex', flexDirection: 'column', gap: 6 }}>
-          <div style={{ display: 'flex', alignItems: 'center', gap: 6, color: 'var(--ink-secondary)', fontSize: '0.86rem' }}>
-            <BadgeCheck size={16} style={{ color: 'var(--emerald)', flexShrink: 0 }} aria-hidden="true" />
-            <span>{AppStrings.verifyNotice(language, opp.lastVerifiedDate)}</span>
-          </div>
           <a
             href={opp.sourceUrl}
             target="_blank"
             rel="noopener noreferrer"
-            style={{ color: 'var(--primary)', fontWeight: 700, fontSize: '0.88rem' }}
+            style={{ color: 'var(--ink-secondary)', fontSize: '0.84rem' }}
           >
-            {AppStrings.t(language, 'Source', 'स्रोत')}: {opp.sourceUrl}
+            {AppStrings.t(language, 'Official Reference Source', 'आधिकारिक स्रोत')}: {opp.sourceUrl}
           </a>
-        </div>
+        </section>
+
+        {/* 8. RELATED OPPORTUNITIES */}
+        {relatedOpportunities.length > 0 && (
+          <section aria-labelledby="sec-related" style={{ display: 'flex', flexDirection: 'column', gap: 12 }}>
+            <div style={{ display: 'flex', alignItems: 'center', gap: 8 }}>
+              <Layers size={19} style={{ color: 'var(--primary)' }} aria-hidden="true" />
+              <h2 id="sec-related" className="font-display" style={{ fontSize: '1.18rem', fontWeight: 800 }}>
+                {AppStrings.t(language, 'Related Opportunities', 'संबंधित योजनाएँ व अवसर')}
+              </h2>
+            </div>
+            <div className="cards-grid">
+              {relatedOpportunities.map((rel) => (
+                <OpportunityCard
+                  key={rel.opportunity.id}
+                  matched={rel}
+                  language={language}
+                  isSaved={false}
+                  onClick={() => onOpenRelated(rel.opportunity.id)}
+                  onToggleSave={() => onToggleSave()}
+                />
+              ))}
+            </div>
+          </section>
+        )}
 
         <DisclaimerStrip language={language} />
       </main>
-
-      {/* Sticky Bottom Action Bar */}
-      <div className="detail-sticky-bar">
-        <div
-          style={{
-            maxInlineSize: 820,
-            width: '100%',
-            marginInline: 'auto',
-            display: 'flex',
-            gap: 10
-          }}
-        >
-          <button type="button" className="btn-secondary" onClick={onAskMitraAi}>
-            <Sparkles size={18} aria-hidden="true" />
-            {AppStrings.t(language, 'Ask AI', 'AI से पूछें')}
-          </button>
-          <a
-            href={opp.officialUrl}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="btn-primary"
-            style={{ flex: 1 }}
-          >
-            {AppStrings.officialApplyButton(language)}
-            <ExternalLink size={18} aria-hidden="true" />
-          </a>
-        </div>
-      </div>
     </div>
   );
 }
 
 function JobRow({ label, value }: { label: string; value: string }) {
   return (
-    <div style={{ borderBlockEnd: '1px solid color-mix(in srgb, var(--outline) 45%, transparent)', paddingBlockEnd: 8 }}>
-      <div style={{ fontSize: '0.82rem', color: 'var(--ink-secondary)', fontWeight: 600 }}>{label}</div>
-      <div style={{ fontSize: '0.94rem', fontWeight: 600 }}>{value}</div>
+    <div style={{ border: '1px solid var(--outline)', borderRadius: 10, padding: '10px 12px' }}>
+      <div style={{ fontSize: '0.78rem', color: 'var(--ink-secondary)', fontWeight: 600 }}>{label}</div>
+      <div style={{ fontSize: '0.94rem', fontWeight: 700, marginTop: 2 }}>{value}</div>
     </div>
   );
 }
