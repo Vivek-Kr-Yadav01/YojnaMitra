@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-27T06:44:54.527Z",
+  "generated_at": "2026-12-28T07:36:13.310Z",
   "schema_version": "1.0",
   "sources_checked": 28,
-  "total_jobs": 92,
+  "total_jobs": 91,
   "jobs": [
     {
       "id": "ncs_registration_flowchart",
@@ -22,7 +22,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -39,7 +39,7 @@
       "official_notification_url": "https://www.ncs.gov.in/assets/pdf/Jobseeker%20registration%20flowchart%201.pdf",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -76,7 +76,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -93,7 +93,7 @@
       "official_notification_url": "https://www.ncs.gov.in/e-migrate",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -130,7 +130,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -147,7 +147,7 @@
       "official_notification_url": "https://www.ncs.gov.in/career-center",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -184,7 +184,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -201,7 +201,7 @@
       "official_notification_url": "https://www.ncs.gov.in/assets/pdf/Employer%20registration%20flowchart%201.pdf",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -238,7 +238,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -255,7 +255,7 @@
       "official_notification_url": "https://www.ncs.gov.in/assets/pdf/Indian%20Staffing%20Federation%20(ISF%20Registration%20Flow).pdf",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -292,7 +292,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -309,7 +309,7 @@
       "official_notification_url": "https://ncsdocsstorage.blob.core.windows.net/ncsdocsstorage/common%2Fwhatsnew%2Fnewsletter_1786551880912.pdf?sv=2023-11-03&amp;spr=https&amp;st=2026-08-12T16%3A19%3A41Z&amp;se=2028-08-12T16%3A24%3A41Z&amp;sr=b&amp;sp=r&amp;sig=mJKe5wHm8M9qExCLEUcuWTncDPnrlUP%2F4u8oKl85HuY%3D",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -346,7 +346,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -363,7 +363,7 @@
       "official_notification_url": "https://www.ncs.gov.in/internationalResources",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -400,7 +400,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -417,7 +417,7 @@
       "official_notification_url": "https://www.ncs.gov.in/careerSchemes",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -454,7 +454,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -471,7 +471,7 @@
       "official_notification_url": "https://www.ncs.gov.in/career-counsellors",
       "official_apply_url": "https://www.ncs.gov.in/Pages/ViewJobListings.aspx",
       "source_page_url": "https://www.ncs.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -508,7 +508,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -525,7 +525,7 @@
       "official_notification_url": "https://www.ibps.in/wp-content/uploads/Corrigendum-CRP-CSA_XVI_23.12.2026.pdf",
       "official_apply_url": "https://www.ibps.in",
       "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -562,7 +562,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -579,7 +579,7 @@
       "official_notification_url": "https://ibpsreg.ibps.in/cabocdonov26/",
       "official_apply_url": "https://www.ibps.in",
       "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -616,7 +616,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -633,7 +633,7 @@
       "official_notification_url": "https://ibpsreg.ibps.in/rcffodec26/",
       "official_apply_url": "https://www.ibps.in",
       "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -670,7 +670,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -687,7 +687,7 @@
       "official_notification_url": "https://ibpsreg.ibps.in/rcflocedec26/",
       "official_apply_url": "https://www.ibps.in",
       "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -724,7 +724,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -741,7 +741,7 @@
       "official_notification_url": "https://ibpsreg.ibps.in/nabrdamdec26/",
       "official_apply_url": "https://www.ibps.in",
       "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -778,7 +778,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -795,7 +795,7 @@
       "official_notification_url": "https://ibpsreg.ibps.in/ippblmay26/",
       "official_apply_url": "https://www.ibps.in",
       "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -832,7 +832,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -849,7 +849,7 @@
       "official_notification_url": "https://ibpsreg.ibps.in/rcflvapdec26/",
       "official_apply_url": "https://www.ibps.in",
       "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -886,7 +886,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -903,7 +903,7 @@
       "official_notification_url": "https://ibpsreg.ibps.in/bomgeooct26/",
       "official_apply_url": "https://www.ibps.in",
       "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -940,7 +940,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -957,7 +957,7 @@
       "official_notification_url": "https://ibpsreg.ibps.in/crnssbloct26/",
       "official_apply_url": "https://www.ibps.in",
       "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -994,7 +994,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1011,7 +1011,7 @@
       "official_notification_url": "https://www.isro.gov.in/ICRB_Recruitment13.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1048,7 +1048,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1065,7 +1065,7 @@
       "official_notification_url": "https://www.isro.gov.in/URSCRecruitment13.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1102,7 +1102,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1119,7 +1119,7 @@
       "official_notification_url": "https://www.isro.gov.in/NESACRecruitment25.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1156,7 +1156,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1173,7 +1173,7 @@
       "official_notification_url": "https://www.isro.gov.in/DOSRecruitment11.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1210,7 +1210,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1227,7 +1227,7 @@
       "official_notification_url": "https://www.isro.gov.in/ISTRACRecruitment4.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1264,7 +1264,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1281,7 +1281,7 @@
       "official_notification_url": "https://www.isro.gov.in/ICRB_Recruitment12.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1318,7 +1318,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1335,7 +1335,7 @@
       "official_notification_url": "https://www.isro.gov.in/ICRB_Recruitment11.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1372,7 +1372,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1389,7 +1389,7 @@
       "official_notification_url": "https://www.isro.gov.in/NESACRecruitment24.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1426,7 +1426,7 @@
       "job_location_states": [
         "all_india"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1443,7 +1443,7 @@
       "official_notification_url": "https://www.isro.gov.in/LPSCRecruitment14.html",
       "official_apply_url": "https://www.isro.gov.in/Careers.html",
       "source_page_url": "https://www.isro.gov.in/Careers.html",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1480,7 +1480,7 @@
       "job_location_states": [
         "Uttar Pradesh"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1497,7 +1497,7 @@
       "official_notification_url": "https://uppbpb.gov.in/Home/DirectRecruitment",
       "official_apply_url": "https://uppbpb.gov.in",
       "source_page_url": "https://uppbpb.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1534,7 +1534,7 @@
       "job_location_states": [
         "Uttar Pradesh"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1551,7 +1551,7 @@
       "official_notification_url": "https://uppbpb.gov.in/Home/Manual",
       "official_apply_url": "https://uppbpb.gov.in",
       "source_page_url": "https://uppbpb.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1588,7 +1588,7 @@
       "job_location_states": [
         "Uttar Pradesh"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1605,7 +1605,7 @@
       "official_notification_url": "javascript:void(0);",
       "official_apply_url": "https://uppbpb.gov.in",
       "source_page_url": "https://uppbpb.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1642,7 +1642,7 @@
       "job_location_states": [
         "Uttar Pradesh"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1659,7 +1659,7 @@
       "official_notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/Notice_Constable_2026eb1b9005-fc79-4111-bc25-4b935dc60727.pdf",
       "official_apply_url": "https://uppbpb.gov.in",
       "source_page_url": "https://uppbpb.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -1696,7 +1696,7 @@
       "job_location_states": [
         "Uttar Pradesh"
       ],
-      "notification_date": "2026-12-27",
+      "notification_date": "2026-12-28",
       "application_start": null,
       "last_date": null,
       "exam_date": null,
@@ -1713,7 +1713,7 @@
       "official_notification_url": "https://uppbpb.gov.in/FilesUploaded/Notice/vig_17122026468041f3-100b-42af-b723-4af0beba2241.pdf",
       "official_apply_url": "https://uppbpb.gov.in",
       "source_page_url": "https://uppbpb.gov.in",
-      "last_verified_at": "2026-12-27T06:44:54.527Z",
+      "last_verified_at": "2026-12-28T07:36:13.310Z",
       "status": "open",
       "eligibility": {
         "nationality_allowed": [
@@ -3997,100 +3997,6 @@
       }
     },
     {
-      "id": "ibps_po_2026",
-      "notification_number": "CRP-PO/MT-XVI",
-      "title": {
-        "en": "IBPS PO / Management Trainee (11 Public Sector Banks)",
-        "hi": "IBPS PO / मैनेजमेंट ट्रेनी (11 सरकारी बैंक)"
-      },
-      "organisation": "Institute of Banking Personnel Selection (IBPS)",
-      "department": "Public Sector Banks",
-      "source_site": "ibps.in",
-      "source_type": "official",
-      "post_type": "bank",
-      "level": "central",
-      "vacancies": 4455,
-      "vacancies_text": "4,455",
-      "job_location_states": [
-        "all_india"
-      ],
-      "notification_date": "2026-11-25",
-      "application_start": "2026-11-26",
-      "last_date": "2026-12-27",
-      "exam_date": "2027-02-08",
-      "application_mode": "online",
-      "application_fee": {
-        "general": 850,
-        "ews": 850,
-        "obc": 850,
-        "sc": 175,
-        "st": 175,
-        "pwd": 175,
-        "female": 850,
-        "ex_serviceman": 850,
-        "note_en": "₹850 for Gen/EWS/OBC; ₹175 for SC/ST/PwBD.",
-        "note_hi": "सामान्य/EWS/OBC ₹850; SC/ST/दिव्यांग ₹175।"
-      },
-      "salary_or_pay_level": {
-        "text_en": "₹65,000 – ₹72,000 / month + Bank Leased Accommodation",
-        "text_hi": "₹65,000 – ₹72,000 / माह + बैंक आवास भत्ता",
-        "min_monthly_inr": 65000,
-        "max_monthly_inr": 72000
-      },
-      "official_notification_url": "https://www.ibps.in",
-      "official_apply_url": "https://www.ibps.in",
-      "source_page_url": "https://www.ibps.in",
-      "last_verified_at": "2026-12-12T02:00:00+05:30",
-      "status": "closing_soon",
-      "eligibility": {
-        "age": {
-          "min_age": 20,
-          "max_age": 30,
-          "age_as_on_date": "2026-12-01",
-          "relaxations": {
-            "obc_ncl": 3,
-            "sc": 5,
-            "st": 5,
-            "ews": 0,
-            "pwd": {
-              "default": 10
-            },
-            "ex_serviceman": 5,
-            "widow_divorced_women": 0
-          }
-        },
-        "qualification": {
-          "minimum_level": "graduate",
-          "allowed_streams": [],
-          "minimum_percentage": null,
-          "cgpa_conversion_formula": null,
-          "required_certifications": [],
-          "final_year_allowed": false
-        },
-        "gender": "any",
-        "marital_status_allowed": [],
-        "nationality_allowed": [
-          "indian"
-        ],
-        "domicile_state_required": null,
-        "domicile_required_for_category_relaxation": false,
-        "physical_standards": null,
-        "attempts_limit": null,
-        "languages_required": [],
-        "local_language_required": false,
-        "other_conditions": {
-          "en": "Degree result must be declared on or before closing date.",
-          "hi": "आवेदन की अंतिम तिथि तक स्नातक परीक्षा परिणाम घोषित होना आवश्यक है।"
-        },
-        "documents_required": [
-          "doc_identity",
-          "doc_marksheet",
-          "doc_caste"
-        ],
-        "eligibility_confidence": "structured"
-      }
-    },
-    {
       "id": "sbi_clerk_2026",
       "notification_number": "CRPD/CR/2026-27/18",
       "title": {
@@ -4320,7 +4226,7 @@
       "official_apply_url": "https://www.nabard.org",
       "source_page_url": "https://www.nabard.org",
       "last_verified_at": "2026-12-12T02:00:00+05:30",
-      "status": "open",
+      "status": "closing_soon",
       "eligibility": {
         "age": {
           "min_age": 21,
