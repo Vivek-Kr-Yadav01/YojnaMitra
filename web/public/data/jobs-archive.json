@@ -1,8 +1,91 @@
 {
-  "generated_at": "2026-12-31T07:33:51.521Z",
+  "generated_at": "2027-01-01T07:46:56.407Z",
   "schema_version": "1.0",
-  "total_archived": 6,
+  "total_archived": 7,
   "archived_jobs": [
+    {
+      "id": "pm_internship_2026",
+      "notification_number": "MCA-PMIS-2026-B2",
+      "title": {
+        "en": "PM Internship Scheme (12-Month Paid Corporate Internship)",
+        "hi": "प्रधानमंत्री इंटर्नशिप योजना (12 माह सवेतन इंटर्नशिप)"
+      },
+      "organisation": "Ministry of Corporate Affairs (MCA)",
+      "department": "Top 500 Indian Companies",
+      "source_site": "pminternship.mca.gov.in",
+      "source_type": "official",
+      "post_type": "internship",
+      "level": "central",
+      "vacancies": 100000,
+      "vacancies_text": "1,00,000+",
+      "job_location_states": [
+        "all_india"
+      ],
+      "notification_date": "2026-11-22",
+      "application_start": "2026-11-22",
+      "last_date": "2026-12-31",
+      "application_mode": "online",
+      "application_fee": {
+        "general": 0,
+        "ews": 0,
+        "obc": 0,
+        "sc": 0,
+        "st": 0,
+        "pwd": 0
+      },
+      "salary_or_pay_level": {
+        "text_en": "₹5,000 / month stipend + ₹6,000 one-time grant",
+        "text_hi": "₹5,000 / माह स्टाइपेंड + ₹6,000 एकमुश्त अनुदान",
+        "min_monthly_inr": 5000,
+        "max_monthly_inr": 5500
+      },
+      "official_notification_url": "https://pminternship.mca.gov.in",
+      "official_apply_url": "https://pminternship.mca.gov.in",
+      "source_page_url": "https://pminternship.mca.gov.in",
+      "last_verified_at": "2026-12-12T02:00:00+05:30",
+      "status": "expired",
+      "eligibility": {
+        "age": {
+          "min_age": 21,
+          "max_age": 24,
+          "age_as_on_date": "2026-12-31",
+          "relaxations": {
+            "obc_ncl": 0,
+            "sc": 0,
+            "st": 0,
+            "pwd": {
+              "default": 0
+            }
+          }
+        },
+        "qualification": {
+          "minimum_level": "10th",
+          "allowed_streams": [],
+          "minimum_percentage": null,
+          "cgpa_conversion_formula": null,
+          "required_certifications": [],
+          "final_year_allowed": false
+        },
+        "gender": "any",
+        "nationality_allowed": [
+          "indian"
+        ],
+        "physical_standards": null,
+        "attempts_limit": null,
+        "languages_required": [],
+        "local_language_required": false,
+        "other_conditions": {
+          "en": "Family annual income must not exceed ₹8 lakh; not in full-time employment or education; no immediate family member is a permanent govt employee.",
+          "hi": "पारिवारिक आय ₹8 लाख से अधिक न हो; पूर्णकालिक नौकरी/पढ़ाई या परिवार में सरकारी नौकरी न हो।"
+        },
+        "documents_required": [
+          "doc_identity",
+          "doc_marksheet",
+          "doc_bank"
+        ],
+        "eligibility_confidence": "structured"
+      }
+    },
     {
       "id": "ncs_tech_fresher_2026",
       "notification_number": "NCS-IT-2026-Q4",
