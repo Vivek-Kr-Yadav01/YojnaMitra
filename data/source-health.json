@@ -1,170 +1,170 @@
 {
-  "updated_at": "2027-01-01T07:46:56.407Z",
+  "updated_at": "2027-01-02T07:22:35.917Z",
   "sources": {
     "upsc": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "blocked_manual_entry",
       "lastError": "HTTP 403 access restricted (needs manual entry)"
     },
     "ncs": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-01T07:46:56.407Z",
+      "lastSuccessAt": "2027-01-02T07:22:35.917Z",
       "lastStatus": "ok",
       "lastError": null
     },
     "employment_news": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "ssc": {
-      "consecutiveFailures": 15,
+      "consecutiveFailures": 16,
       "lastSuccessAt": "2026-12-17T06:47:11.377Z",
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "nta": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "rozgar_mela": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "pm_internship": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "blocked_manual_entry",
       "lastError": "HTTP 403 access restricted (needs manual entry)"
     },
     "apprenticeship_india": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "blocked_manual_entry",
       "lastError": "HTTP 403 access restricted (needs manual entry)"
     },
     "ibps": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-01T07:46:56.407Z",
+      "lastSuccessAt": "2027-01-02T07:22:35.917Z",
       "lastStatus": "ok",
       "lastError": null
     },
     "sbi": {
-      "consecutiveFailures": 15,
+      "consecutiveFailures": 16,
       "lastSuccessAt": "2026-12-17T06:47:11.377Z",
       "lastStatus": "error",
-      "lastError": "fetch failed"
+      "lastError": "HTTP 404"
     },
     "rbi": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-01T07:46:56.407Z",
+      "lastSuccessAt": "2027-01-02T07:22:35.917Z",
       "lastStatus": "ok",
       "lastError": null
     },
     "nabard": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "rrb": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "india_post": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "HTTP 404"
     },
     "indian_army": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "indian_navy": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "indian_air_force": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "drdo": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "isro": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-01T07:46:56.407Z",
+      "lastSuccessAt": "2027-01-02T07:22:35.917Z",
       "lastStatus": "ok",
       "lastError": null
     },
     "uppsc": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "HTTP 404"
     },
     "upsssc": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "uppbpb": {
       "consecutiveFailures": 0,
-      "lastSuccessAt": "2027-01-01T07:46:56.407Z",
+      "lastSuccessAt": "2027-01-02T07:22:35.917Z",
       "lastStatus": "ok",
       "lastError": null
     },
     "bpsc": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "fetch failed"
     },
     "agg_freejobalert": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "blocked_manual_entry",
       "lastError": "HTTP 403 access restricted (needs manual entry)"
     },
     "agg_sarkariresult": {
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 11,
       "lastSuccessAt": "2026-12-22T07:11:00.515Z",
       "lastStatus": "blocked_manual_entry",
       "lastError": "HTTP 403 access restricted (needs manual entry)"
     },
     "agg_rojgarresult": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "blocked_manual_entry",
       "lastError": "HTTP 403 access restricted (needs manual entry)"
     },
     "agg_jagranjosh": {
-      "consecutiveFailures": 21,
+      "consecutiveFailures": 22,
       "lastSuccessAt": null,
       "lastStatus": "error",
       "lastError": "HTTP 404"
     },
     "agg_adda247": {
-      "consecutiveFailures": 10,
+      "consecutiveFailures": 11,
       "lastSuccessAt": "2026-12-22T07:11:00.515Z",
       "lastStatus": "blocked_manual_entry",
       "lastError": "HTTP 403 access restricted (needs manual entry)"
